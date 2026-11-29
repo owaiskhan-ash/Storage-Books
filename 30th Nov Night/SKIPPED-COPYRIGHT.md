@@ -16,3 +16,7 @@ An Adventurer's Guide to Dinosaurs; One Magical Morning; Dora's Eggs.
 Batch 2: Little Red Riding Hood; Guess Who?; Mr. Noisy + Mr. Strong (combined image);
 I'm Just A Little Elf; Harry and the Dinosaurs go to School; Bella Gets Her Skates On;
 A Place for Pluto; The Princess and the Wizard.
+Batch 3: I Don't Want to go to Bed!; Tickly Christmas Wibbly Pig!; The Entertainer;
+Once Upon a Journey; PAW Patrol: Let's Find Adventure!; Piglet's Rainy Day;
+U is for Unicorn; My First Brain Quest ABCs; Carry Along Dinosaurs;
+We're Going on a Bear Hunt.
