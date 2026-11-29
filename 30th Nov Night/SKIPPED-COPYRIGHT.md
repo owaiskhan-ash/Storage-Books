@@ -26,3 +26,9 @@ This is the house that Jack built; Dr. Seuss's Sleep Softly Book; Santa's Sleigh
 Fingers & Toes.
 Batch 5: Jungle Gym; Touch and Feel ABC; Emergency!; Caterpillar's Wish;
 Baby Touch and Feel Farm.
+
+## Retry note (2026-11-29)
+At the user's request, all three titles above were retried once more with a
+detailed composition prompt (explicit scene layout, element placement, and
+background). All three were declined again by the content filter. They remain
+skipped and listed here.

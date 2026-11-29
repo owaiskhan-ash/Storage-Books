@@ -626,3 +626,15 @@ replaced.
 - **Typography:** Green glitter block title, blue series title
 - **Visual storytelling:** Ducklings huddled together
 - **Marketing scene:** Farmyard straw surface, floating feathers and straw strands
+
+---
+
+# Retry — Books 09, 12, 18 (2026-11-29)
+
+At the user's request, the three previously skipped Disney titles were retried
+once with a detailed composition prompt. All three were declined again by the
+content filter and remain skipped (see SKIPPED-COPYRIGHT.md):
+
+- **09 — Walt Disney's Mary Poppins (A Treasure Cove Story)** — declined again.
+- **12 — Walt Disney's The Big Bad Wolf and Li'l Wolf** — declined again.
+- **18 — Walt Disney presents Snow White** — declined again.
