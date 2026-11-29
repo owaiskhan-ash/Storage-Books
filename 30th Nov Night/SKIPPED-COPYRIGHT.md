@@ -24,3 +24,5 @@ Batch 4: Cheer Up, Chicken!; A is for Apple; Don't Push the Button!; Easter Surp
 If It's Christmas and You Know It; My First Word Book About School;
 This is the house that Jack built; Dr. Seuss's Sleep Softly Book; Santa's Sleigh;
 Fingers & Toes.
+Batch 5: Jungle Gym; Touch and Feel ABC; Emergency!; Caterpillar's Wish;
+Baby Touch and Feel Farm.

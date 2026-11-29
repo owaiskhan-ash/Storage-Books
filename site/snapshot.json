@@ -1378,7 +1378,7 @@
     {
       "path": "30th Nov Night/32-a-is-for-apple-marketing.jpg",
       "type": "blob",
-      "size": 83173
+      "size": 115076
     },
     {
       "path": "30th Nov Night/33-dont-push-the-button-marketing.jpg",
@@ -1421,14 +1421,39 @@
       "size": 115491
     },
     {
+      "path": "30th Nov Night/41-jungle-gym-marketing.jpg",
+      "type": "blob",
+      "size": 201304
+    },
+    {
+      "path": "30th Nov Night/42-touch-and-feel-abc-marketing.jpg",
+      "type": "blob",
+      "size": 154683
+    },
+    {
+      "path": "30th Nov Night/43-emergency-marketing.jpg",
+      "type": "blob",
+      "size": 158645
+    },
+    {
+      "path": "30th Nov Night/44-caterpillars-wish-marketing.jpg",
+      "type": "blob",
+      "size": 268898
+    },
+    {
+      "path": "30th Nov Night/45-baby-touch-and-feel-farm-marketing.jpg",
+      "type": "blob",
+      "size": 191804
+    },
+    {
       "path": "30th Nov Night/ANALYSIS.md",
       "type": "blob",
-      "size": 29747
+      "size": 33160
     },
     {
       "path": "30th Nov Night/SKIPPED-COPYRIGHT.md",
       "type": "blob",
-      "size": 1787
+      "size": 1886
     }
   ]
 }
