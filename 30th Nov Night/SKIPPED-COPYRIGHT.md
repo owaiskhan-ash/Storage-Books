@@ -20,3 +20,7 @@ Batch 3: I Don't Want to go to Bed!; Tickly Christmas Wibbly Pig!; The Entertain
 Once Upon a Journey; PAW Patrol: Let's Find Adventure!; Piglet's Rainy Day;
 U is for Unicorn; My First Brain Quest ABCs; Carry Along Dinosaurs;
 We're Going on a Bear Hunt.
+Batch 4: Cheer Up, Chicken!; A is for Apple; Don't Push the Button!; Easter Surprise;
+If It's Christmas and You Know It; My First Word Book About School;
+This is the house that Jack built; Dr. Seuss's Sleep Softly Book; Santa's Sleigh;
+Fingers & Toes.
