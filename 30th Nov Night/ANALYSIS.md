@@ -557,3 +557,72 @@ All 10 generated successfully on first attempt (no new skips).
 - **Typography:** Black handwritten title, green subtitle
 - **Visual storytelling:** Baby sitting among colored blocks
 - **Marketing scene:** Soft play mat surface, floating toy blocks and stars
+
+---
+
+# Batch 5 — Books 41–45 (+ fix for 32)
+
+**Fix — 32 A is for Apple:** Original photo was taken sideways; regenerated with the
+cover upright (title reading left-to-right). File `32-a-is-for-apple-marketing.jpg`
+replaced.
+
+## 41 — Jungle Gym
+- **Title:** Jungle Gym — Sam Williams, Noah's Park
+- **Genre:** Children's board book, playground adventure
+- **Theme:** Animal friends at the jungle gym
+- **Mood:** Playful, energetic, cheerful
+- **Dominant colors:** White, navy blue, red, yellow, orange
+- **Characters:** Brown koala in yellow shirt, white dog with red ears in striped
+  overalls, monkey hanging upside down, bees
+- **Symbols:** Red rope, yellow rope border, Noah's Park ark logo
+- **Typography:** Navy blue playful serif title, orange author name
+- **Visual storytelling:** Animals climbing and swinging on ropes
+- **Marketing scene:** Playground surface with rope, floating bees and rope coil
+
+## 42 — Touch and Feel ABC
+- **Title:** Touch and Feel ABC — Scholastic
+- **Genre:** Children's touch-and-feel alphabet board book
+- **Theme:** First letters with textures
+- **Mood:** Bright, educational, playful
+- **Dominant colors:** White, red, green, pink, orange
+- **Characters:** Green crocodile with open jaws, toy train
+- **Symbols:** Red apple, striped ball, black touch-and-feel patch
+- **Typography:** Orange serif "TOUCH and FEEL", large red/green/pink ABC letters
+- **Visual storytelling:** Crocodile snapping beneath giant ABC letters
+- **Marketing scene:** Clean white studio surface, floating apple, ball, toy train
+
+## 43 — Emergency!
+- **Title:** Emergency! — Usborne Chunky Jigsaw Books
+- **Genre:** Children's jigsaw puzzle board book, vehicles
+- **Theme:** Fire engine rescue, firefighters
+- **Mood:** Exciting, bold, action-packed
+- **Dominant colors:** Orange, red, blue, gray, yellow
+- **Characters:** Firefighters in yellow helmets inside red fire truck
+- **Symbols:** Ladder, "With four simple jigsaw puzzles" badge, Usborne balloon logo
+- **Typography:** Large blue rounded title
+- **Visual storytelling:** Fire truck speeding to an emergency
+- **Marketing scene:** City street surface, floating fire helmet and ladder
+
+## 44 — Caterpillar's Wish
+- **Title:** Glitter Bugs — Caterpillar's Wish
+- **Genre:** Children's glitter board book, nature story
+- **Theme:** A caterpillar's wish, garden bugs
+- **Mood:** Magical, sparkly, sweet
+- **Dominant colors:** Blue, yellow, purple, green, red
+- **Characters:** Blue glitter caterpillar, smiling glitter flowers, bee
+- **Symbols:** Glitter stars, mushrooms, border of bugs, frogs, butterflies
+- **Typography:** Yellow rounded title, white script series name
+- **Visual storytelling:** Caterpillar dreaming between two glitter flowers
+- **Marketing scene:** Garden ground with mushrooms, floating glitter stars, bee, butterfly
+
+## 45 — Baby Touch and Feel Farm
+- **Title:** Baby Touch and Feel Farm — DK
+- **Genre:** Children's touch-and-feel board book, farm animals
+- **Theme:** Farm animals for babies
+- **Mood:** Sweet, soft, gentle
+- **Dominant colors:** White, green, yellow, blue
+- **Characters:** Three fluffy yellow ducklings
+- **Symbols:** Green glitter spine border, blue glitter ground patch
+- **Typography:** Green glitter block title, blue series title
+- **Visual storytelling:** Ducklings huddled together
+- **Marketing scene:** Farmyard straw surface, floating feathers and straw strands
