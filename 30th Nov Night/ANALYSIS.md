@@ -433,3 +433,127 @@ All 10 generated successfully on first attempt (no new skips).
 - **Typography:** Multicolor serif, each word different color
 - **Visual storytelling:** Family striding across field on bear hunt
 - **Marketing scene:** Grassy field, floating leaves, paw prints
+
+---
+
+# Batch 4 — Books 31–40
+
+## 31 — Cheer Up, Chicken!
+- **Title:** Cheer Up, Chicken! — Melanie Joyce, Daniel Howarth
+- **Genre:** Children's picture book, farmyard story
+- **Theme:** Cheering up a sad chicken, farmyard friendship
+- **Mood:** Warm, funny, cheerful
+- **Dominant colors:** Red, orange, yellow, purple, blue
+- **Characters:** Orange/red chicken on straw nest; fox peeking over fence
+- **Symbols:** Egg badge "An egg-cellent tale of farmyard fun", straw nest
+- **Typography:** Bold red rounded serif title
+- **Visual storytelling:** Chicken standing proudly on nest while fox watches
+- **Marketing scene:** Golden straw nest, floating egg, straw strands, farmyard bokeh
+
+## 32 — A is for Apple
+- **Title:** A is for Apple — Slide and Seek board book
+- **Genre:** Children's board book, alphabet learning
+- **Theme:** First letters, sliding peek-through fun
+- **Mood:** Bright, playful, educational
+- **Dominant colors:** Red, yellow, blue, green
+- **Characters:** Yellow fish, red apple in window
+- **Symbols:** abc circles, sliding window, "Take a Peek! Slide and Seek!"
+- **Typography:** Bold red and blue playful letters
+- **Visual storytelling:** Apple peeking through sliding window with abc circles
+- **Marketing scene:** Clean white studio surface, floating apple and bubbles
+
+## 33 — Don't Push the Button!
+- **Title:** DON'T PUSH THE BUTTON! A Halloween Treat — Bill Cotter
+- **Genre:** Children's interactive Halloween book
+- **Theme:** Silly monster, forbidden red button
+- **Mood:** Spooky, silly, playful
+- **Dominant colors:** Black, orange, purple, red, gray
+- **Characters:** Purple monster holding jack-o'-lantern
+- **Symbols:** Red button box, jack-o'-lantern, stars
+- **Typography:** Bold white and orange block letters
+- **Visual storytelling:** Monster tempting reader with big red button
+- **Marketing scene:** Dark spooky floor, floating pumpkin and stars, Halloween night bokeh
+
+## 34 — Easter Surprise
+- **Title:** My First Lift and Learn Easter Surprise — handle board book
+- **Genre:** Children's lift-the-flap board book, Easter
+- **Theme:** Easter eggs, chick and bunny surprise
+- **Mood:** Sweet, springtime, cheerful
+- **Dominant colors:** Green, multicolor, white, black
+- **Characters:** Yellow chick, pink bunny, decorated eggs
+- **Symbols:** Grass border, decorated Easter eggs
+- **Typography:** Green multicolor playful title
+- **Visual storytelling:** Chick and bunny among decorated eggs in grass
+- **Marketing scene:** Grassy spring meadow, floating decorated eggs and flowers
+
+## 35 — If It's Christmas and You Know It
+- **Title:** If It's Christmas and You Know It — Hannah Eliot, Carol Herring
+- **Genre:** Children's Christmas board book, song
+- **Theme:** Christmas caroling, festive fun
+- **Mood:** Joyful, musical, festive
+- **Dominant colors:** Green, red, white, brown
+- **Characters:** Three caroling children (girl, elf, boy with glasses), red birds
+- **Symbols:** Candy canes, gingerbread men, music notes, snowflakes
+- **Typography:** Red glitter block letters on white banner
+- **Visual storytelling:** Children singing carols with songbooks
+- **Marketing scene:** Snowy Christmas surface, floating candy canes, gingerbread, music notes, snowflakes
+
+## 36 — My First Word Book About School
+- **Title:** Usborne My First Word Book About School
+- **Genre:** Children's first word book, school vocabulary
+- **Theme:** School words and everyday classroom life
+- **Mood:** Bright, friendly, educational
+- **Dominant colors:** Teal, cream, red, blue, green
+- **Characters:** None — illustrated word objects
+- **Symbols:** Clock, paints, teacher, crayons, globe, play, lunchbox, write, music, picture, cycle, book, backpack, count
+- **Typography:** White text in teal oval title
+- **Visual storytelling:** Grid of school word pictures
+- **Marketing scene:** Classroom desk surface, floating crayons, globe, backpack
+
+## 37 — This Is the House That Jack Built
+- **Title:** This is the house that Jack built — Pam Adams, Child's Play
+- **Genre:** Children's classic nursery rhyme book
+- **Theme:** Cumulative nursery rhyme, farmhouse characters
+- **Mood:** Gentle, classic, cozy
+- **Dominant colors:** Blue, pink, green, red, yellow
+- **Characters:** Jack on roof, cow, old woman with cat, maid at door
+- **Symbols:** Pink house with red roof, flowers
+- **Typography:** Dark blue serif title
+- **Visual storytelling:** House full of rhyme characters and flowers
+- **Marketing scene:** Garden path with flowers, floating flowers and small cow
+
+## 38 — Sleep Softly Book
+- **Title:** Dr. Seuss's Sleep Softly Book — Dr. Seuss Nursery, Random House
+- **Genre:** Children's bedtime board book
+- **Theme:** Sleepy Seuss creatures, bedtime
+- **Mood:** Sleepy, cozy, gentle
+- **Dominant colors:** Teal, yellow, white, pink
+- **Characters:** Yellow furry Seuss creatures yawning/sleeping
+- **Symbols:** Moon, stars, fuzzy belly patch, 50th Anniversary badge
+- **Typography:** White playful title on teal
+- **Visual storytelling:** Creatures snuggled under moon and stars
+- **Marketing scene:** Soft snowy night surface, floating stars and moon
+
+## 39 — Santa's Sleigh
+- **Title:** Santa's Sleigh — BRIMAX
+- **Genre:** Children's Christmas board book
+- **Theme:** Santa's Christmas Eve flight
+- **Mood:** Magical, festive, wondrous
+- **Dominant colors:** Dark blue, red, yellow, brown, white
+- **Characters:** Santa in sleigh pulled by 4 reindeer
+- **Symbols:** Crescent moon, snowy rooftops, stars
+- **Typography:** Yellow and red festive title
+- **Visual storytelling:** Sleigh soaring over snowy rooftops at night
+- **Marketing scene:** Snowy rooftop surface, floating snowflakes and crescent moon
+
+## 40 — Fingers & Toes
+- **Title:** Fingers & Toes — Emily Skwish, Brain Games for Babies!
+- **Genre:** Children's baby board book, early learning
+- **Theme:** Counting fingers and toes, play and learn
+- **Mood:** Sweet, gentle, playful
+- **Dominant colors:** Light green, pink, blue, yellow, peach
+- **Characters:** Smiling baby in diaper with colored blocks
+- **Symbols:** Colored toy blocks, stars
+- **Typography:** Black handwritten title, green subtitle
+- **Visual storytelling:** Baby sitting among colored blocks
+- **Marketing scene:** Soft play mat surface, floating toy blocks and stars
