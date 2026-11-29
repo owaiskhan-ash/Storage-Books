@@ -301,3 +301,135 @@ One photo (14) shows two books together, generated as one combined image.
 - **Typography:** Multicolor playful with glitter; white script for "The" and "and the"
 - **Visual storytelling:** Wizard casting spell on surprised princess
 - **Marketing scene:** Magical sparkly floor, floating stars, sparkles, wand, spell book
+
+---
+
+# Batch 3 — added 2026-11-29 (same folder, numbers 21–30)
+
+Third upload batch, same method: one attempt per photo, fast parallel generation,
+no duplicates, no compositing. Covers slightly brightened, strictly upright.
+All 10 generated successfully on first attempt (no new skips).
+
+## 21 — I Don't Want to go to Bed!
+- **Title:** I Don't Want to go to Bed! — Julie Sykes, Tim Warnes (Little Tiger)
+- **Genre:** Children's bedtime picture book
+- **Theme:** Tiger cub resisting bedtime, jungle night
+- **Mood:** Playful, stubborn-cute, cozy night
+- **Dominant colors:** Dark navy, green, orange, blue, red
+- **Characters:** Tiger cub on rock; jungle leaves
+- **Symbols:** Jungle leaves, stars, Little Tiger logo
+- **Typography:** Multicolor playful sans; "Bed!" in large orange-red
+- **Visual storytelling:** Tiger cub sprawled on rock, refusing bedtime
+- **Marketing scene:** Jungle rock, floating leaves, stars
+
+## 22 — Tickly Christmas Wibbly Pig!
+- **Title:** Tickly Christmas Wibbly Pig! — Mick Inkpen ("As seen on TV")
+- **Genre:** Children's Christmas picture book
+- **Theme:** Wibbly Pig in snow, Christmas
+- **Mood:** Sweet, cozy, wintry
+- **Dominant colors:** Soft white, pale blue, pink, green, red, yellow
+- **Characters:** Wibbly Pig in polka-dot scarf and mittens
+- **Symbols:** Snowflakes, pom-poms
+- **Typography:** Silver glittery handwritten
+- **Visual storytelling:** Pig bundled up, smiling in snowfall
+- **Marketing scene:** Snowy ground, floating snowflakes, pom-poms
+
+## 23 — The Entertainer
+- **Title:** The Entertainer — Emma Dodd
+- **Genre:** Children's picture book, party/dress-up
+- **Theme:** Bear entertaining costumed kids, party
+- **Mood:** Joyful, silly, celebratory
+- **Dominant colors:** Blue, yellow, pink, orange, green, purple
+- **Characters:** Large bear in bowler hat; kids in cowboy, red hood, bat costume,
+  princess dress; balloons
+- **Symbols:** Balloons, stars, bowler hat
+- **Typography:** White hand-drawn playful caps
+- **Visual storytelling:** Bear as entertainer surrounded by dressed-up kids
+- **Marketing scene:** Party stage floor, floating balloons, stars, bowler hat
+
+## 24 — Once Upon a Journey
+- **Title:** Once Upon a Journey — A Percy the Park Keeper Story, Nick Butterworth
+- **Genre:** Children's picture book, adventure
+- **Theme:** Percy driving car full of animals, journey
+- **Mood:** Cheerful, adventurous, whimsical
+- **Dominant colors:** Sky blue, yellow, green, red, white
+- **Characters:** Percy driving; rabbits, fox, mice, hedgehog, birds, crows;
+  car with sails
+- **Symbols:** Sails, car license plate, country hills
+- **Typography:** Elegant blue serif
+- **Visual storytelling:** Car packed with animals on countryside road
+- **Marketing scene:** Country road, floating small animals, leaves
+
+## 25 — PAW Patrol: Let's Find Adventure!
+- **Title:** PAW Patrol: Let's Find Adventure! (Nickelodeon, "Over 30 flaps to lift!")
+- **Genre:** Children's lift-the-flap board book, TV tie-in
+- **Theme:** Chase the police pup on adventure
+- **Mood:** Energetic, heroic, cheerful
+- **Dominant colors:** Sky blue, yellow, brown, purple, red
+- **Characters:** Chase the German Shepherd pup in police uniform, leaping from vehicle
+- **Symbols:** Paw Patrol shield, clouds, paw badge
+- **Typography:** Bold red-purple 3D block letters
+- **Visual storytelling:** Chase mid-leap toward reader, inviting adventure
+- **Marketing scene:** Sunny grassy hill, floating clouds, paw prints
+
+## 26 — Piglet's Rainy Day
+- **Title:** Piglet's Rainy Day — A Winnie-the-Pooh Storybook
+- **Genre:** Children's picture book, Pooh story
+- **Theme:** Piglet watching rain from doorway
+- **Mood:** Gentle, cozy, rainy-day calm
+- **Dominant colors:** Soft pink, cream, blue, yellow, red
+- **Characters:** Piglet in green striped top at door, red cloth in rain
+- **Symbols:** Rain streaks, doorway
+- **Typography:** Elegant pink-black serif
+- **Visual storytelling:** Piglet peering out at rain from shelter
+- **Marketing scene:** Wet wooden surface, floating raindrops, small umbrella
+
+## 27 — U is for Unicorn
+- **Title:** U is for Unicorn — A touch-and-feel alphabet book! (Busy Bees)
+- **Genre:** Children's touch-and-feel alphabet board book
+- **Theme:** Letter U, unicorn, alphabet learning
+- **Mood:** Sweet, sparkly, playful
+- **Dominant colors:** Pink, white, rainbow, yellow
+- **Characters:** White unicorn with rainbow horn, mane and tail; bee
+- **Symbols:** Stars, hearts, flowers, rainbow U
+- **Typography:** Multicolor playful sans, vertical "U is for Unicorn"
+- **Visual storytelling:** Unicorn with fluffy mane inviting touch
+- **Marketing scene:** Pink sparkly surface, floating stars, hearts, flowers
+
+## 28 — My First Brain Quest ABCs
+- **Title:** My First Brain Quest ABCs — A Question-and-Answer Book
+- **Genre:** Children's early-learning board book
+- **Theme:** ABCs, bears on bikes, language development
+- **Mood:** Bright, cheerful, educational
+- **Dominant colors:** Yellow, red, blue, green, brown
+- **Characters:** Large bear with backpack on bicycle; small bear cub on tricycle
+  blowing bubbles
+- **Symbols:** Bubbles, bicycles, Brain Quest orbit logo
+- **Typography:** Bold multicolor "ABCs"; blue "My First Brain Quest" box
+- **Visual storytelling:** Bears cycling, learning letters through play
+- **Marketing scene:** Bright yellow surface, floating bubbles, small letters
+
+## 29 — Carry Along Dinosaurs
+- **Title:** Carry Along Dinosaurs
+- **Genre:** Children's carry-along board book with dinosaur figures
+- **Theme:** Dinosaurs, prehistoric world, play
+- **Mood:** Adventurous, playful, colorful
+- **Dominant colors:** Blue, green, red, yellow, purple
+- **Characters:** Green T-rex (main); red, green, purple dinosaurs in carry case;
+  dragonflies
+- **Symbols:** Dinosaur footprints, lake, mountains, hibiscus flowers
+- **Typography:** Bold multicolor "Dinosaurs" with white outline
+- **Visual storytelling:** Dinosaur figures packed in carry-along case
+- **Marketing scene:** Prehistoric jungle floor, floating dinosaurs, ferns, flowers
+
+## 30 — We're Going on a Bear Hunt
+- **Title:** We're Going on a Bear Hunt — Michael Rosen, Helen Oxenbury
+- **Genre:** Children's picture book, classic adventure
+- **Theme:** Family bear hunt, bravery, nature
+- **Mood:** Adventurous, warm, watercolor gentle
+- **Dominant colors:** Soft blue, green, cream, red, yellow
+- **Characters:** Father with baby on shoulders; two children running with stick
+- **Symbols:** Red swirl path, grassy field, trees
+- **Typography:** Multicolor serif, each word different color
+- **Visual storytelling:** Family striding across field on bear hunt
+- **Marketing scene:** Grassy field, floating leaves, paw prints
