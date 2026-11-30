@@ -1,28 +1,30 @@
 # Skipped — not generated (1 attempt each, per instructions)
 
-The following book title could not be generated due to a copyright / content-filter issue.
-It was attempted exactly once and then skipped. No retry, no duplicate generation.
+Titles below were attempted exactly once, declined by the content filter, then skipped.
+No retries and no duplicate generations were made.
 
 | # | Book title | Reason |
 |---|------------|--------|
-| 04 | Disney Piglet's Big Movie (Disney Wonderful World of Reading) | Content filter declined the request on the first attempt — copyrighted Disney characters and franchise IP (Piglet / Winnie-the-Pooh, "Disney" and "Wonderful World of Reading" marks). No image was produced. |
+| 04 | Disney Piglet's Big Movie (Disney Wonderful World of Reading) | Content filter declined on first attempt — copyrighted Disney characters and franchise IP (Piglet / Winnie-the-Pooh, Disney and Wonderful World of Reading marks). No image produced. |
+| 20 | My First Winnie-the-Pooh (A. A. Milne, decorations by Ernest H. Shepard) | Content filter declined on first attempt — protected Pooh character design and E.H. Shepard illustration IP. No image produced. |
 
-## Generated successfully on the first attempt (9 of 10 in this batch)
-1. Follow the Sound: Mermaid (bookoli.)
-2. Will You Wear a BLUE Hat? (Scholastic Rookie Toddler)
-3. Neil Armswan (Wild Bios)
-5. Duck & Goose: Here Comes the Easter Bunny! (Tad Hills)
-6. The Night Before Christmas (Tony Mitton / Layn Marlow)
-7. Once Upon a Potty — girl (Alona Frankel)
-8. Hey Diddle Diddle and Other Nursery Rhymes — Stories in Stitches
-9. Pride and Prejudice — Lit for Little Hands
-10. Baby Einstein: First Look and Find
+## Batch 1 (01–10) — generated on first attempt
+Follow the Sound: Mermaid; Will You Wear a BLUE Hat?; Neil Armswan (Wild Bios); Duck & Goose:
+Here Comes the Easter Bunny!; The Night Before Christmas; Once Upon a Potty (girl); Hey Diddle
+Diddle — Stories in Stitches; Pride and Prejudice (Lit for Little Hands); Baby Einstein: First
+Look and Find. (9 of 10; 04 skipped.)
 
-Note: title 03 (Neil Armswan) contains a national flag on its cover, but the generation
-succeeded on the first attempt, so it is kept. Title 10 carries a "Baby Einstein" licensed
-brand mark, which the filter accepted because the artwork itself was rendered as generic
-cartoon animals.
+## Batch 2 (11–20) — generated on first attempt
+Where's My Hug?; Dinosaurs (Touch and Feel); Mommy's Big Helper; Highlights Hide-and-Seek on the
+Farm; My First Christmas (DK); Itsy Bitsy Spider (Child's Play); Hooray for Wonderful Me!; Pete
+the Kitty's Cozy Christmas; Animal Babies: Peek-a-Boo!. (9 of 10; 20 skipped.)
+
+Notes:
+- #17 rendered with the book lying on its side (orientation spec violated by the generator). A
+  corrected re-roll was blocked by the 10-images-per-turn cap and is queued for the next turn.
+- #15's tiny caption labels were re-spaced/re-ordered by the generator; artwork otherwise preserved.
+- Publisher/brand marks (Highlights, DK, Child's Play, Bookoli, Scholastic, Baby Einstein) were
+  accepted by the filter; only Disney-linked character IP was declined.
 
 ## Remaining batches
-This folder holds batch 1 of 10 (10 of 43 planned uploads). Later batches will be added to
-this same folder.
+43 uploads planned in 10 batches; batches 1–2 are in this folder (20 covers, 18 images).

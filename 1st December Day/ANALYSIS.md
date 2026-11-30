@@ -179,3 +179,139 @@ overlays, no watermarks, one single copy of the book.
   cover is already a round of the game inside
 - **Marketing scene:** Wooden story floor with green meadow mat; floating red robin, wooden
   magnifier, sunflower; blurred garden with picket fence
+
+---
+
+# Batch 2 (uploads 11–20) — generated 2026-11-30 (IST)
+
+Same pipeline as batch 1: orientation corrected on the source photo first (+90° clockwise for
+11, 12, 14, 15, 16, 17, 18, 19, 20; #13 was already upright), slight brightness lift, then one
+single image-to-image generation per book, all 10 fired in parallel. No duplicate generations,
+no compositing, 928x1152 (4:5), book upright and full-frontal, upper-left key light with a deep
+shadow, minimal glowing 3D props from that cover's own world, blurred atmospheric background,
+no text overlays or watermarks.
+
+## 11 — Where's My Hug? (A Lift-the-Flap Book)
+- **Title:** Where's My Hug? — A Lift-the-Flap Book, written by Sally Clark, illustrated by Estelle Corke
+- **Genre:** Toddler lift-the-flap novelty book
+- **Theme:** Affection, peekaboo play, comfort object
+- **Mood:** Snuggly, sunny, reassuring
+- **Dominant colors:** Sunny yellow, sky blue, tomato red stripes, warm tan
+- **Characters:** Smiling baby in red-and-white striped top lying on a yellow blanket hugging a brown teddy bear
+- **Symbols:** Curling paper flap corner, heart motif, soft quilt folds
+- **Typography:** Big red rounded caps "WHERE'S MY HUG?" with dark shadow; small black/blue credit blocks
+- **Visual storytelling:** The baby's outstretched arm IS the invitation — the hug is under a flap you lift
+- **Marketing scene:** Quilted nursery bedding; floating teddy, curled flap, red heart
+
+## 12 — Dinosaurs (Touch and Feel Book)
+- **Title:** Dinosaurs — A Touch and Feel Book
+- **Genre:** Toddler tactile/sensory board book
+- **Theme:** Dinosaurs, mother-and-baby pairing, touch-and-name learning
+- **Mood:** Bold, cheerful, playful-prehistoric
+- **Dominant colors:** Cobalt blue, tomato red, lime green, lemon yellow, black ground
+- **Characters:** Red spotted mommy dinosaur with white spiky frill and a fuzzy cream belly patch; green baby dinosaur
+- **Symbols:** Egg row along the bottom, footprint blossoms, raised-dot speckle sky, velvety touch panel
+- **Typography:** Black caps on a white scalloped plaque with yellow shadow; multi-color "TOUCH AND FEEL BOOK"
+- **Visual storytelling:** The die-cut fuzzy belly is the cover's own promise — touch the dinosaur
+- **Marketing scene:** Dark soil with footprints and hatching eggs; cracked egg with baby dino, footprint
+
+## 13 — Mommy's Big Helper (Touch & Feel)
+- **Title:** Mommy's Big Helper — Touch & Feel, 18m+
+- **Genre:** Toddler touch-and-feel routine/chores board book
+- **Theme:** Helping at home, washing up, being big
+- **Mood:** Bright, soapy, domestic warmth
+- **Dominant colors:** White with blue glitter dots, chartreuse band, orange bears, red accents
+- **Characters:** Two orange bears in smocks at a sink with a grey tap, suds, red teacup, pencil, soap bottle
+- **Symbols:** Bird-in-nest age badge, sponge/textured patches, scalloped wood-grain bottom edge
+- **Typography:** Rainbow playful caps "Big Helper", blue script "mommy's", black serif "Touch & Feel"
+- **Visual storytelling:** The messy sink scene shows the child as the capable helper, not the helped
+- **Marketing scene:** Kitchen counter with suds and drying rack; floating bubbles, bear, teacup
+
+## 14 — Highlights Hide-and-Seek on the Farm
+- **Title:** Highlights — Hide-and-Seek on the Farm: A Hidden Pictures® Lift-the-Flap Book (40 Flaps to Lift!)
+- **Genre:** Licensed activity / search-and-find lift-the-flap
+- **Theme:** Farm animals and vehicles, spotting and counting, active looking
+- **Mood:** Sunny, busy, game-day energy
+- **Dominant colors:** Barn red, grass green, sky blue, tractor blue, lemon yellow
+- **Characters:** Boy holding an orange hen, black-and-white border collie, blue tractor, sheep on the hill, pink butterflies
+- **Symbols:** Red Highlights flag logo, dog-eared "40 Flaps" corner, barn, white picket fence, second-hand price sticker
+- **Typography:** Red script Highlights wordmark; chunky red title; small black descriptor line
+- **Visual storytelling:** Everything on the cover hides something — the tractor and barn are flap shapes already
+- **Marketing scene:** Grassy field with straw bale and fence rail; floating hen, magnifier, butterfly
+
+## 15 — My First Christmas Board Book (DK)
+- **Title:** My First Christmas Board Book (DK)
+- **Genre:** First-words / labelling board book, Christmas
+- **Theme:** Christmas vocabulary and symbols, including the nativity
+- **Mood:** Bright, glossy, tactile learning
+- **Dominant colors:** White field, red keyline, candy multicolours, pine green, gold
+- **Characters:** Photo cut-outs: three kings, Santa, angels, snowman, donkey
+- **Symbols:** Present, tree, wreath, stocking, green bauble, raised foam letters, DK logo box
+- **Typography:** Glossy raised foam letters in mixed colours with small black caption labels
+- **Visual storytelling:** The cover is a labelled grid — the book's whole method shown at a glance
+- **Marketing scene:** White linen with pine garland and cinnamon; green bauble, gold star, snowman
+- **Note:** the generator re-flowed the caption order slightly and re-spaced some tiny labels
+
+## 16 — Itsy Bitsy Spider (Child's Play Classic)
+- **Title:** Itsy Bitsy Spider — illustrated by Nora Hilb (Child's Play® Classic, Books with Holes)
+- **Genre:** Nursery-rhyme board book with die-cut holes
+- **Theme:** Rain, persistence, the singalong rhyme
+- **Mood:** Showery cheer, giggly, colourful
+- **Dominant colors:** Teal, sunny yellow, lilac puddles, lime tufts, multicoloured spiders
+- **Characters:** Big brown polka-dot spider holding a rainbow umbrella; smaller orange, green, pink, yellow spiders at the edges
+- **Symbols:** White rain streaks, sun and cloud, puddle rings, cut-out holes, grass tufts
+- **Typography:** Yellow hand-drawn rounded title; small black publisher marks
+- **Visual storytelling:** The spider is mid-climb and unbothered by the rain — the rhyme's whole moral in one pose
+- **Marketing scene:** Wet paving with puddle reflection; spider with umbrella, raindrops, ripple
+
+## 17 — Hooray for Wonderful Me! ⚠️ needs re-roll
+- **Title:** Hooray for Wonderful Me! — Victoria Osteen, illustrated by Betsy Day (A Fun Touch-and-Feel Book!)
+- **Genre:** Self-esteem / body-positive touch-and-feel picture book
+- **Theme:** Joy in being yourself, playful outdoor childhood
+- **Mood:** Sun-drenched, buoyant, celebratory
+- **Dominant colors:** Leaf/lime green, sky blue, warm red, sandy tan
+- **Characters:** Grinning boy in a red-striped shirt on a rope swing with a scruffy tan dog beside him
+- **Symbols:** Rope swing, daffodils, orange butterfly, yellow oval badge
+- **Typography:** Purple script "Victoria" + spaced caps "OSTEEN"; big red slab "HOORAY FOR WONDERFUL ME!"
+- **Visual storytelling:** The mid-swing lift-off pose carries the title's shout of delight
+- **Marketing scene:** Grassy hillside with clover; scruffy puppy, butterfly, red heart
+- **STATUS:** the generator laid the book on its side in this render — violates the upright rule.
+  Re-roll was attempted but blocked by the 10-images-per-turn cap. This file should be replaced
+  with a corrected render before the images are used.
+
+## 18 — Pete the Kitty's Cozy Christmas
+- **Title:** Pete the Kitty's Cozy Christmas — A Touch-and-Feel Book, by Kimberly & James Dean
+- **Genre:** Touch-and-feel holiday board book (Pete the Cat spin-off line)
+- **Theme:** Christmas decorating, cozy rituals, calm joy
+- **Mood:** Snug, jingly, feel-good
+- **Dominant colors:** Grass green, black, cherry red, gold, sky-blue ribbons
+- **Characters:** Black cat with huge amber eyes in a red snowflake jumper, hanging a bauble
+- **Symbols:** Tree with gold bulbs and star topper, wrapped gifts, steaming mug, knitted sock, fallen baubles
+- **Typography:** White header caps; blue "Pete", red script "the Kitty's", yellow "Cozy Christmas"
+- **Visual storytelling:** One paw reaching for one ornament — the whole book is that quiet errand
+- **Marketing scene:** Wooden floor with stocking and pine; gold bauble, knitted swatch, star topper
+
+## 19 — Animal Babies: Peek-a-Boo!
+- **Title:** Animal Babies — Peek-a-Boo! (BB butterfly logo)
+- **Genre:** Baby touch-and-feel / peekaboo flap board book
+- **Theme:** Baby animals, face-to-face peekaboo, fur textures
+- **Mood:** Soft, pink, snuggly surprise
+- **Dominant colors:** Bubblegum pink, gingham white, warm tan/gold fur, cream
+- **Characters:** Real fluffy lion cub filling the cover, eyes showing through die-cut holes
+- **Symbols:** Pink-and-white gingham border, polka dots, raised foam lettering, die-cut "OO" windows
+- **Typography:** Blue outlined "Animal Babies"; huge pink dimensional "PEEK A BOO!"
+- **Visual storytelling:** The title's own letters are the flaps — reading the cover already plays the game
+- **Marketing scene:** Layered gingham and plush fur throw; foam letter, paw print, fabric bow
+
+## 20 — My First Winnie-the-Pooh *(skipped — see SKIPPED-COPYRIGHT.md)*
+- **Title:** My First Winnie-the-Pooh — A. A. Milne, decorations by Ernest H. Shepard
+- **Genre:** Classic literature early-reader edition (hardcover cloth-bound)
+- **Theme:** Friendship, gentle mischief, the Hundred Acre Wood
+- **Mood:** Quiet, honey-warm, nostalgic
+- **Dominant colors:** Sage green, lilac, butter yellow, cream, honey amber
+- **Characters:** Orange bear, boy in white shirt and red shorts, tiny pig, in grass
+- **Symbols:** All-over bee pattern, double frame, pen-and-wash vignette
+- **Typography:** Blue serif "MY FIRST Winnie-the-Pooh" between yellow credit panels
+- **Visual storytelling:** The spartan cloth frame and one small scene say "slow, read-aloud bedtime"
+- **Result:** Content filter declined the generation on the first attempt (Milne/Pooh character and
+  E.H. Shepard artwork are protected IP). Skipped after 1 attempt, not retried, no image produced.
