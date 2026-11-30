@@ -453,3 +453,142 @@ generations fired in parallel, no duplicates, no compositing, 928x1152 (4:5).
 - **Visual storytelling:** A grand public spectacle built around a silly private question — the joke is
   the scale mismatch
 - **Marketing scene:** Manicured lawn with bunting and a pennant; tiny crown, corgi, waving flag
+
+---
+
+# Batch 4 (uploads 31–40) — generated 2026-11-30 (IST)
+
+Orientation corrections on the source photos: +90° clockwise for 31, 32, 33, 34, 35, 36, 37, 38;
+39 and 40 were already upright. Then the usual pipeline — one attempt per book, all 10 generations
+fired in parallel, no duplicates, no compositing, 928x1152 (4:5), book upright and full-frontal,
+upper-left key light with a deep shadow, minimal glowing 3D props from that cover's world, cover
+palette, heavily blurred atmospheric background with bokeh and dust, no text overlays, no watermarks.
+
+## 31 — Abracadabra Recorder 5
+- **Title:** Abracadabra Recorder 5 — 2 part, 3 part and 4 part arrangements
+- **Genre:** Music tuition / school recorder tutor book
+- **Theme:** Group playing, ensemble parts, learning by repertoire
+- **Mood:** Whimsical, British-choirboy comic, gently absurd
+- **Dominant colors:** Bright yellow ground, cobalt blue title, black coats, red bow ties, white rabbits
+- **Characters:** Old bandmaster in a tall hat and spotted bow tie playing a recorder; a consorts of
+  white rabbits in tailcoats doing the same
+- **Symbols:** Woodwind instruments, music stands, black base band
+- **Typography:** Rounded blue serif title, small black descriptor line
+- **Visual storytelling:** The absurd rabbit consorts literally show "parts" — several players, one page
+- **Marketing scene:** Manuscript paper and crossed recorders on a music-room floor; rabbit in tailcoat,
+  music notes, a recorder; blurred concert hall
+
+## 32 — My Little Sister, Doris
+- **Title:** My Little Sister, Doris — Liz Pichon ("It isn't easy becoming a big brother…")
+- **Genre:** Picture book, new-sibling feelings
+- **Theme:** Jealousy and affection, becoming a big brother
+- **Mood:** Cheeky, scribbly, warm-hearted
+- **Dominant colors:** Crumpled-paper yellow, sky blue, leaf green, tomato red
+- **Characters:** A large sulky green crocodile and a tiny grinning baby crocodile
+- **Symbols:** Sticky-taped author note and child's drawings, red spotted ball, scribbled flowers
+- **Typography:** Red marker-style title, hand-written subtitle on the blue band
+- **Visual storytelling:** The scrawled taped-up doodles make the cover feel like the child's own wall
+- **Marketing scene:** Crayon-scribbled craft-paper floor; baby croc, torn notebook page, spotted ball
+
+## 33 — Bluey: The Show
+- **Title:** Bluey — The Show (Ladybird; badge "The perfect book for Mother's Day")
+- **Genre:** Licensed TV tie-in picture book
+- **Theme:** Imaginative family play, making a show for Mum
+- **Mood:** Sunny, domestic, game-day excitement
+- **Dominant colors:** Pastel pink panelling, sky blue, orange, grass green, brown
+- **Characters:** Blue heeler pup in a mask, orange heeler mum and little sister, dad with a backpack
+- **Symbols:** Hand-drawn "I love you Mum" card, cardboard props, balloons, wooden floor
+- **Typography:** Huge embossed grey "Bluey" logo; green chunky "THE SHOW"
+- **Visual storytelling:** Everyone is mid-performance in the hallway — the show is in the house
+- **Marketing scene:** Wooden floor, striped rug, blocks and a painted ticket; balloon, hand-drawn card,
+  cardboard binoculars
+
+## 34 — Disney The Lion King: Hakuna Matata *(skipped — see SKIPPED-COPYRIGHT.md)*
+- **Title:** Disney The Lion King — Hakuna Matata, by Brittany Rubiano, illustrated by Therese Larsson (Centum)
+- **Genre:** Licensed film tie-in picture book
+- **Theme:** Carefree philosophy, found family, the jungle away from home
+- **Mood:** Lolling, sun-soaked, comic warmth
+- **Dominant colors:** Deep jungle green, gold, lion orange, magenta and pink flowers
+- **Characters:** Lion cub sprawled happily with a warthog and a meerkat
+- **Symbols:** Jungle fronds, blossom, warm light break behind the leaves, scalloped bottom edge
+- **Typography:** Gold "Disney THE LION KING", cream brush "HAKUNA MATATA"
+- **Visual storytelling:** The pile of bodies lying about IS the lyric — no pose, no plot, just rest
+- **Result:** Content filter declined on the first attempt (Disney Lion King franchise IP). Skipped,
+  not retried, no image produced.
+
+## 35 — What the Ladybird Heard at the Seaside
+- **Title:** What the Ladybird Heard at the Seaside — Julia Donaldson, Lydia Monks
+- **Genre:** Rhyming picture book, seek-and-find with die-cut sticker
+- **Theme:** A seaside day, small creature outrunning two bumbling villains
+- **Mood:** Breezy, gull-crying, sticky-fingered fun
+- **Dominant colors:** Turquoise sea and sky, lighthouse red, sunny yellow, sea green, white
+- **Characters:** Ladybird on a dotted flight path, snorkelling children, thief and granny, dolphin,
+  seal, crab, mermaid, seagulls
+- **Symbols:** Red stitched author banner, "4 million books sold!" seal, bus, buckets and spades, sun
+- **Typography:** Patchwork multi-colour lettering with the big yellow "SEASIDE"
+- **Visual storytelling:** The flight-path dotted line already gives you the game to play on the page
+- **Marketing scene:** Shingle beach with rock pool, striped bucket and shells; ladybird, crab, seagull
+
+## 36 — Fireman Sam: My Colouring Book with Stickers
+- **Title:** Fireman Sam — My Colouring Book with Stickers
+- **Genre:** Licensed TV tie-in activity book (colouring + stickers), hang-tab format
+- **Theme:** Helping out, emergency jobs, dress-up play
+- **Mood:** Bracing, hi-vis, mission-ready
+- **Dominant colors:** Fire red, hi-vis yellow, navy blue, black-and-white chequered
+- **Characters:** 3D-rendered Sam in yellow helmet and navy uniform with a hose; small crew stickers
+- **Symbols:** Gear-and-flame badge, ladder bands, coiled hose, fire engine sticker sheet, hang tab
+- **Typography:** White and yellow chunky caps outlined in black
+- **Visual storytelling:** The shaped hang-tab makes the book itself a shop display — merchandise as cover
+- **Marketing scene:** Red-and-white tiled station floor; yellow helmet, hose coil, glossy sticker sheet
+
+## 37 — Saturday Night at the Dinosaur Stomp
+- **Title:** Saturday Night at the Dinosaur Stomp — Carol Diggory Shields, illustrated by Scott Nash
+- **Genre:** Rhyming dance-craze picture book (Walker Books)
+- **Theme:** Letting loose, weekend energy, prehistoric party
+- **Mood:** Wild, neon, stomping joyful chaos
+- **Dominant colors:** Night black, sand orange, lime green, hot pink stripes, yellow lettering
+- **Characters:** Grinning T-rex, raptor riding on its back, pink-and-black striped reptile sprawled
+  on the ground
+- **Symbols:** Firefly spotlights, stars, boulders, huge three-toed footprints, spine band with bear logo
+- **Typography:** Yellow hand-brushed "Saturday Night at the", green "Dinosaur STOMP"
+- **Visual storytelling:** Every body is mid-move on the cover, so you hear the beat before you read a word
+- **Marketing scene:** Dusty orange ground with pebbles and footprints; dancing raptor, fireflies, star
+
+## 38 — Hippopotamus
+- **Title:** Hippopotamus — Jeanne Willis, Tony Ross
+- **Genre:** Comic verse picture book
+- **Theme:** Clumsiness, big-body slapstick, not fitting in
+- **Mood:** Roaring, splashy, ridiculous
+- **Dominant colors:** Sky blue, watercolour grey, grass green, dotted pink
+- **Characters:** A grey hippo tumbling head over heels, mouth gaping, red tongue and yellow tusks
+- **Symbols:** Green bank and splashing waterhole, patch marks on the hide
+- **Typography:** "Hippo" in pink polka-dot caps and "Potamus" in cream caps on a rising curve
+- **Visual storytelling:** The entire joke is one airborne flap — the title word arcs the same way
+- **Marketing scene:** Riverbank by a splashing pond; baby hippo, splash droplets, pink puff
+- **Note:** #38's photo needed no crop; the watercolour edges stay soft in the render
+
+## 39 — More!
+- **Title:** More! — Tracey Corderoy, Tim Warnes (Little Tiger)
+- **Genre:** Toddler picture book about greed and sharing
+- **Theme:** Wanting everything, then learning enough is plenty
+- **Mood:** Shouty, huggy, sunny appetite
+- **Dominant colors:** Mustard yellow, cream speech bubble, black lettering, tan, sky blue, pink ears
+- **Characters:** Delighted tan puppy in a blue-striped shirt hugging an armful of bunnies, more tumbling
+  at its feet
+- **Symbols:** Oversized speech bubble, scattered bunnies, Little Tiger logo
+- **Typography:** Huge black hand-drawn "MORE!" as a shout inside the bubble
+- **Visual storytelling:** The shout IS the cover — the bubble takes two thirds of the design
+- **Marketing scene:** Sunny yellow meadow with a blue-striped blanket; pink-eared bunnies, fabric scrap,
+  paw print
+
+## 40 — Hubert Horatio Bartle Bobton-Trent
+- **Title:** Hubert Horatio Bartle Bobton-Trent — Lauren Child
+- **Genre:** Literary parody picture book (poetry/comic biography)
+- **Theme:** A ridiculous posh name, identity, public-school farce
+- **Mood:** Deadpan, dusty, aristocratic absurdity
+- **Dominant colors:** Sage grey, ornate deep green, teal serif, crimson damask, dusty pink
+- **Characters:** Spindly ink-drawn boy in shirt and red-striped tie; "Pater" and "Mater" in oval frames
+- **Symbols:** Baroque scrollwork borders, striped wallpaper, library stamp numbers, wax seals
+- **Typography:** Pink caps author over enormous teal serif stacked name
+- **Visual storytelling:** The cover is a family portrait gallery where the boy is the odd one out
+- **Marketing scene:** Manor hallway with green runner carpet; gilt oval frame, quill, wax-sealed envelope
