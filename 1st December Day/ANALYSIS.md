@@ -592,3 +592,63 @@ palette, heavily blurred atmospheric background with bokeh and dust, no text ove
 - **Typography:** Pink caps author over enormous teal serif stacked name
 - **Visual storytelling:** The cover is a family portrait gallery where the boy is the odd one out
 - **Marketing scene:** Manor hallway with green runner carpet; gilt oval frame, quill, wax-sealed envelope
+
+## 41 — Lemur Dreamer
+- **Title:** Lemur Dreamer — Courtney Dicmas
+- **Genre:** Bedtime picture book
+- **Theme:** Drifting off, playful weightlessness, night-time imagination
+- **Mood:** Drowsy, tender, quietly funny
+- **Dominant colors:** Deep indigo and powder blue, brushed silver foil, cream lemur face, navy bands
+- **Characters:** Pale blue-and-white lemur in striped pyjamas, asleep and stretched upside-down inside a
+  big silver foil circle
+- **Symbols:** Silver stars, "z z Z" sleep glyphs, the moon-like foil disc
+- **Typography:** White hand-lettered "LEMUR DREAMER" along the top, author name bottom right
+- **Visual storytelling:** The foil circle reads as a full moon the lemur hugs while falling asleep
+- **Marketing scene:** Dusk-blue studio floor; glowing silver stars, a small crescent moon, drifting "z"
+  glyphs; blurred night-sky bedroom behind
+- **Note:** Photo needed a 270° correction — the upload was rotated 90° counter-clockwise.
+
+## 42 — The Thief of Bracken Farm
+- **Title:** The Thief of Bracken Farm — Hannah Wood, illustrated by Emma Barnes
+- **Genre:** Countryside children's chapter book
+- **Theme:** Mischief on the farm, siblings, a missing-hen mystery
+- **Mood:** Bright, breezy, comic
+- **Dominant colors:** Spring green pasture, sky blue, buttery yellow path, red-brown hens, blue pond
+- **Characters:** Two children tumbling head-first down the hill, purple-headed sheep, ducks, hens, fish
+  in the sky band
+- **Symbols:** Winding farm path, ponds and dragonflies, floating red fish
+- **Typography:** White brush-script title on a blue sky band; "Emma Barnes" in red left, illustrator
+  credit bottom right
+- **Visual storytelling:** The tumble of the children carries the eye down the path to the pond
+- **Marketing scene:** Grass and warm turned earth; two glowing red hens, a golden feather, dandelion seed;
+  blurred hedgerows and a distant barn
+
+## 43 — Milly the Meerkat
+- **Title:** Milly the Meerkat — Oakley Graham
+- **Genre:** Desert-animal picture book
+- **Theme:** Curiosity, standing tall, life on the dunes
+- **Mood:** Warm, dry, sun-drunk
+- **Dominant colors:** Burnt orange, ochre sand, gold sky, olive-green branch
+- **Characters:** Tan meerkat perched alert on a sunlit rock, dark eye-mask, long tail
+- **Symbols:** Dune ridges, dry desert grasses, leafy branch overhead, shop price sticker and barcode
+- **Typography:** Bold rusty-orange stacked title top right, author beneath
+- **Visual storytelling:** The sentinel pose on the rock is the whole book — watching the horizon
+- **Marketing scene:** Sun-baked sand; glowing desert beetle, drifting sand motes, one green leaf;
+  blurred outback dunes with golden-hour bokeh
+- **Note:** The £1.00 price sticker and barcode sticker were photographed in place and are kept exactly
+  where they sit on the cover.
+
+## Compositing batch (04, 20, 24, 25, 34)
+These five Disney-linked covers were declined by the generator's content filter in batches 1–4 (one attempt
+each). Per request, they were finished by compositing instead of generation:
+1. the upload was rotated upright and lightly brightened,
+2. the physical cover was located by a background-colour edge walk and cut as a plate with a 2px feather,
+3. a bookless, genre-matched studio set was generated for each title (franchise names and characters left
+   out of the prompt so it would pass the filter), with the empty lit floor where the book belongs,
+4. the plate was scaled to 840px on the 1152px canvas, given a page-block edge on the right, a sheared soft
+   contact shadow and the upper-left light direction of the set, then flattened to 928×1152 (4:5).
+Cover artwork is therefore pixel-faithful to the photograph — nothing re-drawn, re-lettered or invented.
+
+## 17 re-roll
+Hooray for Wonderful Me! was re-generated from an upright reference (the original upload was already upright;
+the first pass over-rotated it 90°). The book now stands vertical with 100% of the cover readable.
