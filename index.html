@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#f7f7f5">
     <meta name="description" content="Browse and download book image folders, newest first.">
     <title>Book Storage</title>
@@ -18,53 +18,124 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" href="./site/fonts/space-grotesk-300.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./site/fonts/space-grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./site/fonts/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./site/styles.css">
+    <script>document.documentElement.classList.add('has-motion');setTimeout(()=>document.documentElement.classList.add('motion-ready'),700);</script>
     <script defer src="./site/vendor/jszip.min.js"></script>
     <script type="module" src="./site/app.js"></script>
   </head>
   <body>
-    <main class="archive" id="collections">
-      <div class="folder-toolbar">
-        <div class="folder-heading">
-          <h1>Folders</h1>
-          <span id="folder-total" class="folder-total" aria-label="Loading folder count">…</span>
-        </div>
-        <div class="search-box">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
-          <label class="visually-hidden" for="collection-search">Search folders</label>
-          <input id="collection-search" type="search" placeholder="Search folders" autocomplete="off">
-          <span class="search-shortcut" aria-hidden="true">/</span>
-        </div>
-      </div>
+    <a class="skip-link" href="#collection-list">Skip to folders</a>
 
-      <div class="listing-meta">
-        <p><span id="collection-count">ALL FOLDERS</span> <span id="visible-count" class="visible-count"></span></p>
-        <p class="order-label">NEWEST FIRST <span aria-hidden="true">↓</span></p>
+    <main class="archive" id="collections">
+      <div class="archive-shell">
+        <header class="archive-header" data-enter>
+          <div class="archive-eyebrow">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3.5 6.5h6l2 2h9v9.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"></path></svg>
+            </span>
+            <span class="brand-name">Book Storage</span>
+            <span class="eyebrow-sep" aria-hidden="true">·</span>
+            <span id="archive-totals" class="archive-totals">Loading archive…</span>
+          </div>
+
+          <div class="folder-toolbar">
+            <div class="folder-heading-block">
+              <div class="folder-heading">
+                <h1>Folders</h1>
+                <span id="folder-total" class="folder-total" aria-label="Loading folder count">…</span>
+              </div>
+              <p class="archive-lead">Inspect high-resolution book shoots by batch or download complete original ZIP folders.</p>
+            </div>
+
+            <div class="search-box">
+              <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+              <label class="visually-hidden" for="collection-search">Search folders</label>
+              <input id="collection-search" type="search" placeholder="Search folders or dates…" autocomplete="off">
+              <button id="clear-search" class="search-clear" type="button" aria-label="Clear search" hidden>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M7 7l10 10M17 7 7 17"></path></svg>
+              </button>
+              <span id="search-shortcut" class="search-shortcut" aria-hidden="true">/</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="listing-meta">
+          <div class="listing-meta-left">
+            <div id="theme-tabs" class="filter-tabs" role="group" aria-label="Filter folders by batch">
+              <span id="filter-pill" class="filter-pill" aria-hidden="true"></span>
+              <button class="filter-tab is-active" type="button" data-filter="all" aria-pressed="true">
+                <span>All</span>
+                <span class="filter-tab-count" data-count-for="all"></span>
+              </button>
+              <button class="filter-tab" type="button" data-filter="day" aria-pressed="false">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.3M12 19.2v2.3M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"></path></svg>
+                <span>Day</span>
+                <span class="filter-tab-count" data-count-for="day"></span>
+              </button>
+              <button class="filter-tab" type="button" data-filter="night" aria-pressed="false">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M20.2 14.7A7.8 7.8 0 0 1 9.3 3.8a8.2 8.2 0 1 0 10.9 10.9Z"></path></svg>
+                <span>Night</span>
+                <span class="filter-tab-count" data-count-for="night"></span>
+              </button>
+            </div>
+
+            <p class="listing-count"><span id="collection-count">ALL FOLDERS</span> <span id="visible-count" class="visible-count"></span></p>
+          </div>
+
+          <button id="sort-toggle" class="order-button" type="button" aria-label="Sort order: Newest first. Activate to change sort order.">
+            <span id="sort-label">NEWEST FIRST</span>
+            <span id="sort-arrow" class="order-arrow" aria-hidden="true">↓</span>
+          </button>
+        </div>
+
+        <div id="sync-status" class="sync-status" role="status" hidden></div>
+
+        <div id="collection-list" class="collection-grid" aria-live="polite" aria-busy="true">
+          <div class="loading-state"><span class="loading-dot" aria-hidden="true"></span> Loading folders…</div>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3.5 6.5h6l2 2h9v9.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"></path></svg>
+          <h2>No matching folders</h2>
+          <p>Try a different search term or reset the active batch filter.</p>
+          <button id="reset-filters" class="button button-secondary empty-reset" type="button">Show all folders</button>
+        </div>
+
+        <noscript><p class="noscript">Enable JavaScript to browse and download folders, or <a href="https://github.com/owaiskhan-ash/Storage-Books/tree/main">view them on GitHub</a>.</p></noscript>
       </div>
-      <div id="sync-status" class="sync-status" role="status" hidden></div>
-      <div id="collection-list" class="collection-grid" aria-live="polite" aria-busy="true">
-        <div class="loading-state"><span class="loading-dot" aria-hidden="true"></span> Loading folders…</div>
-      </div>
-      <div id="empty-state" class="empty-state" hidden>
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3.5 6.5h6l2 2h9v9.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"></path></svg>
-        <h2>No folders found</h2>
-        <p>Try a different search.</p>
-      </div>
-      <noscript><p class="noscript">Enable JavaScript to browse and download folders, or <a href="https://github.com/owaiskhan-ash/Storage-Books/tree/main">view them on GitHub</a>.</p></noscript>
     </main>
 
     <dialog id="preview-dialog" class="preview-dialog" aria-labelledby="preview-title">
       <div class="dialog-frame">
         <div class="dialog-heading">
           <div class="dialog-title-group">
-            <span class="dialog-kicker">FOLDER PREVIEW</span>
+            <span id="preview-kicker" class="dialog-kicker">FOLDER PREVIEW</span>
             <h2 id="preview-title">Folder contents</h2>
             <p id="preview-summary"></p>
           </div>
-          <button id="close-preview" class="icon-button dialog-close" type="button" aria-label="Close preview">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18"></path></svg>
-          </button>
+
+          <div class="dialog-controls">
+            <div id="dialog-search-wrap" class="dialog-search" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+              <label class="visually-hidden" for="dialog-file-search">Filter files in this folder</label>
+              <input id="dialog-file-search" type="search" placeholder="Filter titles…" autocomplete="off">
+            </div>
+            <button id="dialog-download" class="button button-primary dialog-download-btn" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3"></path></svg>
+              <span class="button-label">Download ZIP</span>
+            </button>
+            <button id="close-preview" class="icon-button dialog-close" type="button" aria-label="Close preview">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+            </button>
+          </div>
         </div>
+
+        <div id="dialog-download-bar" class="dialog-download-bar" hidden>
+          <div class="download-progress" aria-hidden="true"><span id="dialog-progress-fill" class="download-progress-fill"></span></div>
+          <p id="dialog-download-status" class="dialog-download-status" role="status"></p>
+        </div>
+
         <div id="preview-content" class="dialog-content"></div>
       </div>
     </dialog>
