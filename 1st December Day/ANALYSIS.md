@@ -206,7 +206,7 @@ no text overlays or watermarks.
 ## 12 — Dinosaurs (Touch and Feel Book)
 - **Title:** Dinosaurs — A Touch and Feel Book
 - **Genre:** Toddler tactile/sensory board book
-- **Theme:** Dinosaurs,母 mother-and-baby pairing, touch-and-name learning
+- **Theme:** Dinosaurs, mother-and-baby pairing, touch-and-name learning
 - **Mood:** Bold, cheerful, playful-prehistoric
 - **Dominant colors:** Cobalt blue, tomato red, lime green, lemon yellow, black ground
 - **Characters:** Red spotted mommy dinosaur with white spiky frill and a fuzzy cream belly patch; green baby dinosaur
