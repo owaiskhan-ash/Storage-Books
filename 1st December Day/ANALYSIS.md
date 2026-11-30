@@ -315,3 +315,141 @@ no text overlays or watermarks.
 - **Visual storytelling:** The spartan cloth frame and one small scene say "slow, read-aloud bedtime"
 - **Result:** Content filter declined the generation on the first attempt (Milne/Pooh character and
   E.H. Shepard artwork are protected IP). Skipped after 1 attempt, not retried, no image produced.
+
+---
+
+# Batch 3 (uploads 21–30) — generated 2026-11-30 (IST)
+
+Orientation corrected on the source photos first: +90° clockwise for 21, 22, 23, 24, 25, 26, 29, 30;
+180° for 27 and 28 (both photographed upside down). Same pipeline: one attempt per book, all 10
+generations fired in parallel, no duplicates, no compositing, 928x1152 (4:5).
+
+## 21 — Read Me a Book (Barbara Reid)
+- **Title:** Read Me a Book — written and illustrated by Barbara Reid (Scholastic)
+- **Genre:** Picture book in plasticine/clay relief art
+- **Theme:** Shared reading, bedtime, family closeness
+- **Mood:** Tender, homely, handcrafted warmth
+- **Dominant colors:** Sky blue border, sunny yellow quilt, clay orange book, plum lettering
+- **Characters:** Mother reading an orange picture book to two children in bed; tan bunny toy;
+  robin and small dog vignettes beside the title
+- **Symbols:** Flowered quilt, polka-dot blanket, raised sculpted relief panels
+- **Typography:** Rounded yellow "Read Me a Book", purple author name, red SCHOLASTIC box
+- **Visual storytelling:** The relief depth literally makes the cover a modelled scene — reading is
+  the thing you reach out and touch
+- **Marketing scene:** Patchwork quilt bedding; clay robin, open mini picture book, clay bunny
+
+## 22 — Becca's Bunch: B Is for Becca (An ABC Book)
+- **Title:** Becca's Bunch — B is for Becca: An ABC Book
+- **Genre:** TV tie-in soft-toy alphabet board book
+- **Theme:** Letters and names, woodland puppet friends
+- **Mood:** Cosy dusk, cheerful, tactile
+- **Dominant colors:** Periwinkle blue, knit red, mustard yellow, felt cream, acorn brown
+- **Characters:** Plush felt owl in a red knitted bobble hat with big blue eyes and stick legs
+- **Symbols:** Acorn-and-lightning pattern, stitched oval series logo, oversized letter B
+- **Typography:** Yellow stitched "B" + "Is for Becca", white "An ABC Book", multi-colour logo caps
+- **Visual storytelling:** The letter B hangs off the character's own name — alphabet learned through
+  a familiar face
+- **Marketing scene:** Mossy log with acorns and leaves; felt B, acorn, small brown owl
+
+## 23 — I Dreamt I Was a Dinosaur
+- **Title:** I Dreamt I Was a Dinosaur — Stella Blackstone and Claire Beaton
+- **Genre:** Fabric-collage / sensory picture book
+- **Theme:** Dreams, dinosaurs, texture and sparkle
+- **Mood:** Soft, imaginative, bedtime-quiet
+- **Dominant colors:** Lime green felt, orange, teal, grey, sequin silver
+- **Characters:** Three stitched felt dinosaurs (frilled grey, spiked orange, long-necked teal with
+  sequin scales); net-winged dragonfly with a jewelled eye
+- **Symbols:** Sequin lettering, seed-bead flowers, stitched grass, running-stitch borders
+- **Typography:** Silver sequin block caps on dark green stitched patches
+- **Visual storytelling:** Everything is sewn and beaded — the "dream" is a handmade soft world
+- **Marketing scene:** Felt meadow with beads, grass tufts, stitching pins; felt dino, sequin star, dragonfly
+
+## 24 — Disney Frozen II *(skipped)*
+- **Title:** Disney Frozen II (Disney Wonderful World of Reading)
+- **Genre:** Licensed film tie-in early reader
+- **Theme:** Ice magic, courage, sisterhood, the unknown forest
+- **Mood:** Moonlit, glittering, dramatic
+- **Dominant colors:** Midnight blue, ice blue, silver white, magenta gown
+- **Characters:** Blonde braided heroine in a magenta dress with raised arm; tiny figure in the lower corner
+- **Symbols:** Frozen ice-branch light, sparkles, glowing particles, yellow series box
+- **Typography:** White Disney script over icy serif "FROZEN II"
+- **Visual storytelling:** A single upward gesture against dark ice sells the whole "let the magic out" arc
+- **Result:** Content filter declined on the first attempt (Disney Frozen characters/film IP). Skipped.
+
+## 25 — Disney Tangled (Movie Collection) *(skipped)*
+- **Title:** Tangled — Disney Movie Collection, A Classic Disney Storybook Series
+- **Genre:** Licensed film tie-in storybook
+- **Theme:** Freedom, long hair as rope and ribbon, the tower and the lanterns
+- **Mood:** Twilight-romantic, golden, playful
+- **Dominant colors:** Lilac purple, glowing gold, white lettering, violet dress
+- **Characters:** Green-eyed heroine with enormous blonde braid holding a strand aloft
+- **Symbols:** Sparkle-flecked gown, hair as the composition's leading line, embossed cover texture
+- **Typography:** Flowing white "Tangled", spaced caps series line
+- **Visual storytelling:** The hair is the cover's graphic hook — it is the plot device and the frame
+- **Result:** Content filter declined on the first attempt (Disney Tangled character/film IP). Skipped.
+
+## 26 — My Pet Star
+- **Title:** My Pet Star — Corrinne Averiss, illustrated by Rosalind Beardshaw
+- **Genre:** Bedtime picture book
+- **Theme:** Kindness, a night-time errand, caring for something small and luminous
+- **Mood:** Hushed, glowing, gently magical
+- **Dominant colors:** Deep teal, midnight blue, star yellow, red hood
+- **Characters:** Brown child in star-print pyjamas and red hood holding a torch; a smiling star in a
+  knitted bobble hat
+- **Symbols:** Torch beam as a spotlight wedge, fireflies, leaf silhouettes, hill shapes
+- **Typography:** White chalk-handwritten title; pale credit line at the foot
+- **Visual storytelling:** The literal beam of light is the "pet" reveal — the cover is one quiet discovery
+- **Marketing scene:** Night grass with moonlight pool; star with hat, torch beam, fireflies
+
+## 27 — Paddington and the Christmas Surprise
+- **Title:** Paddington and the Christmas Surprise — Michael Bond, illustrated by R. W. Alley
+- **Genre:** Classic bear holiday picture book
+- **Theme:** Christmas giving, surprise, politeness and mischief
+- **Mood:** Warm, bustling, affectionate
+- **Dominant colors:** Warm red ground, cobalt blue coat, plaid greens, orange and gold ribbon
+- **Characters:** Bear in red wide-brim hat and blue duffle coat hugging a plaid parcel; second bear
+  behind; more gifts
+- **Symbols:** Bowed presents, fir branch with baubles, marmalade motif
+- **Typography:** Dark red author caps over white serif title and italic illustrator credit
+- **Visual storytelling:** A bear clutching presents IS the Christmas surprise promise
+- **Marketing scene:** Fireside rug with parcels; wrapped present, marmalade jar, red hat
+- **Source note:** photo was upside down; corrected with a 180° rotation before generation
+
+## 28 — The Wild Woods
+- **Title:** The Wild Woods — Jess and Grandad's woodland adventure, Simon James
+- **Genre:** Outdoor-adventure picture book
+- **Theme:** Grandparent bonding, wild play, pond-dipping and rock-hopping
+- **Mood:** Breezy, muddy, liberating
+- **Dominant colors:** Birch white, moss green, ochre orange, slate blue, grey stones
+- **Characters:** Older man in orange jacket with stick and wader-blue trousers; small child in blue
+- **Symbols:** Birch trunks, stepping stones, green pool, fox flash, bear-cub publisher mark
+- **Typography:** Blue spaced caps "SIMON JAMES"; rough red brush "The Wild Woods"; handwritten subtitle
+- **Visual storytelling:** Both figures caught mid-fall/stumble — the fun is the tumble, not the destination
+- **Marketing scene:** Damp riverbed stones and shallow water; river stone, curled leaf, tiny fox
+- **Source note:** photo was upside down; corrected with a 180° rotation before generation
+
+## 29 — Max Goes to the Beach (The Adventures of Max)
+- **Title:** Max Goes to the Beach — The Adventures of Max, words and pictures by Lauren A Stuart
+- **Genre:** Family road-trip picture book
+- **Theme:** Holidays, the seaside, a dog along for the ride
+- **Mood:** Sunny, retro, carefree
+- **Dominant colors:** Mustard yellow, teal van, sea blue, red accents, cream
+- **Characters:** Fluffy white dog and two blond children framed in the campervan's back window
+- **Symbols:** Roof luggage, red crab, striped towel and spade, seashells
+- **Typography:** Blue script "Max"/"Beach" with black caps "GOES TO" and a red ribbon banner
+- **Visual storytelling:** We view the family from behind — the story starts as you set off
+- **Marketing scene:** Golden sand with towel, spade, pebbles; red crab, seashell, mini surfboard
+
+## 30 — The Queen's Knickers
+- **Title:** The Queen's Knickers — Nicholas Allan
+- **Genre:** Humorous rhyming picture book
+- **Theme:** Curiosity about the royal everyday, comedy and affection for the monarchy
+- **Mood:** Cheeky, festive, jokey-pageant
+- **Dominant colors:** Sky blue, grass green, royal yellow, Union Jack red, gold title
+- **Characters:** Smiling queen in pink gown waving from a yellow coach; brown horse in blue
+  caparison; corgi in the coach window; cheering crowd with heart, fox and sheep banners
+- **Symbols:** Crowns, "ER" cypher, Union Jack flags, bunting, palace forecourt
+- **Typography:** Gold foil-style script-and-caps title with small blue author caps
+- **Visual storytelling:** A grand public spectacle built around a silly private question — the joke is
+  the scale mismatch
+- **Marketing scene:** Manicured lawn with bunting and a pennant; tiny crown, corgi, waving flag
