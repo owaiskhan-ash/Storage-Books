@@ -146,5 +146,13 @@ overlays, no watermarks, one single copy of the book.
 - **Visual storytelling:** A dog at the wheel of a car with a flap question — play and motion combined
 - **Marketing scene:** Bright green yard with a small flower; floating glowing red car wheel, yellow dog bone, tiny wooden signpost; blurred garage street with doors and windows
 
+## Orientation re-roll (fix)
+After review, three renders had the book not standing fully upright/vertical. They were re-generated once each from the same upright source photos with strict orientation instructions (book completely upright, perfectly vertical, facing straight forward, 100% of the cover visible/readable/undistorted, no tilt/rotation/skew):
+- 02 Peppa's Christmas
+- 05 Edgar Allan Crow
+- 07 Baby Bedtime
+
+All three re-rolls passed on the first attempt; no content-filter declines, no compositing required.
+
 ## Compositing batch
 None. All ten images were generated successfully on the first attempt; no compositing was required.
