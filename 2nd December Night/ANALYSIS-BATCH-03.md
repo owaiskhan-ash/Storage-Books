@@ -1,6 +1,7 @@
-# 4th December Night — Cover Analysis & Marketing Generation Notes
+# 2nd December Night — Batch 3 Cover Analysis & Generation Notes
 
 Batch 3 of 10 — generated 2026-12-01 from the third upload batch. Nine images were generated successfully; Finding Nemo was declined by the content filter on its single first attempt and is recorded in `SKIPPED-COPYRIGHT.md` (no retry).
+Batch-local cover numbers are retained below; use the combined `ANALYSIS.md` index for global item numbers and final filenames.
 
 ## Source preparation and image specifications
 Six photos had the cover turned sideways in the pixel data and were corrected by rotating 90 degrees clockwise before generation: 01 A Very Messy Christmas, 04 Finding Nemo, 05 Black Beauty, 06 My Monsters & Aliens Colouring Book, 07 Smiley Shark, and 10 Esme the Emerald Fairy. The other four references were already upright. Source covers were brightened slightly.
