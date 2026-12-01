@@ -1,6 +1,7 @@
-# 5th December Night — Cover Analysis & Marketing Generation Notes
+# 2nd December Night — Batch 4 Cover Analysis & Generation Notes
 
 Batch 4 of 10 — generated 2026-12-01 from the fourth upload batch. All ten covers generated successfully on their first attempt; none were declined and none were skipped.
+Batch-local cover numbers are retained below; use the combined `ANALYSIS.md` index for global item numbers and final filenames.
 
 ## Source preparation and output specifications
 Six source photos had the cover rotated sideways in the pixel data and were corrected 90 degrees clockwise before use: 01 A Christmas Carol, 02 Dr Mother Hubbard's Dog Needs a Doctor, 03 Hoppy Easter, Tooth Fairy!, 05 Charlie Chooses, 06 Arthur's Teacher Trouble and 07 Handsome Hog. Covers 04 The Bunged Up Trunk, 08 Stomp, Chomp, Big Roars! Here Come the Dinosaurs!, 09 Yuck! That's Not a Monster! and 10 Dinosaur Zoom! were already upright. All source references were brightened slightly.

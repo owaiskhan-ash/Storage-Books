@@ -1,18 +1,9 @@
 # Skipped by the generator
 
-Titles below were attempted exactly once, declined by the content filter, then skipped (no retries, no duplicate generations).
+Exactly one title from the 40-cover collection was not delivered. The single first attempt was declined by the content filter; it was not retried, as instructed.
 
-| # | Book title | First attempt | Final delivery |
-|---|------------|---------------|----------------|
-|—|—|—|—|
+| Item # | Book title | Attempt result | Final delivery |
+|---:|---|---|---|
+| 24 | Finding Nemo | Declined by the content filter on first attempt (copyright or similar restriction) | Skipped; no marketing image |
 
-## Batch summary
-- Batch 1 (01–10): 10 generated, 0 declined.
-
-## Other notes
-- All ten uploads passed the content filter on the first attempt, so no titles were skipped for copyright or any other reason.
-- Licensed-TV titles that passed the filter: Bluey: Mini Bluey (01), Peppa's Christmas (02). Only Disney-linked film IP has been declined in earlier batches of this project.
-- Non-Disney publisher marks (Usborne, Ahlberg, Wild Bios, Jill Howarth, Mem Fox, Michelle Medlock Adams, Scholastic, Claire Freedman) were accepted by the filter.
-
-## Completion
-All 10 uploads are in this folder: 10 marketing images (928x1152, 4:5) plus these notes. 0 titles left undelivered.
+**Collection count:** 40 submitted books = 39 generated marketing images + 1 skipped title.

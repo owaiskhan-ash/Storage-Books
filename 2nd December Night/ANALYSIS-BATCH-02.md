@@ -1,6 +1,7 @@
-# 3rd December Night — Cover Analysis & Marketing Generation Notes
+# 2nd December Night — Batch 2 Cover Analysis & Generation Notes
 
 Batch 2 of 10 (10 covers) — generated 2026-12-01 from the second upload batch.
+Batch-local cover numbers are retained below; use the combined `ANALYSIS.md` index for global item numbers and final filenames.
 
 ## Source preparation and generation
 All ten source photos were sideways, with the cover text rotated 90 degrees counterclockwise in the original pixel data and no usable EXIF orientation flag. Each source was rotated 90 degrees clockwise to make the cover upright, then brightened slightly before being used as the image reference. The generated marketing images use the corrected references and show one upright, front-facing book per image. All ten generations succeeded on the first attempt; no duplicate generation, compositing, or copyright-related skips.
