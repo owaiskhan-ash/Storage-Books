@@ -1,6 +1,6 @@
 # 7th Dec Night — generation report
 
-Total uploaded covers: 30. Generated: 29. Failed/skipped: 1.
+Total uploaded covers: 37. Generated: 36. Failed/skipped: 1.
 
 ## Failed / skipped
 
@@ -41,3 +41,14 @@ Total uploaded covers: 30. Generated: 29. Failed/skipped: 1.
 | 28 | Animal Music (Julia Donaldson & Nick Sharratt) | IMG20261201105154.jpg |
 | 29 | Special Delivery from Santa (Michi Fujimoto) | IMG20261201105203.jpg |
 | 30 | Fun to Find! Search the Page | IMG20261201105218.jpg |
+| 31 | Mr. Men Little Miss: The Easter Egg Hunt | IMG20261201105425.jpg |
+| 32 | Rapunzel (Fairytale Classics) | IMG20261201105433.jpg |
+| 33 | Little Raindrop (Nature Stories) | IMG20261201105446.jpg |
+| 34 | You're My Little Sunshine | IMG20261201105455.jpg |
+| 35 | Mr. Men: Adventure with Dinosaurs | IMG20261201105535.jpg |
+| 36 | Little Reindeer Wants to Play | IMG20261201105543.jpg |
+| 37 | Cinderella (Flip Up Fairy Tales) | IMG20261201105558.jpg |
+
+## Notes
+
+- 35 (Mr. Men: Adventure with Dinosaurs) was regenerated once: the first attempt kept the source photo's 90-degree rotation. The replacement has fully horizontal title text.
