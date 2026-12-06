@@ -1,6 +1,6 @@
 # 7th Dec Night — generation report
 
-Total uploaded covers: 20. Generated: 19. Failed/skipped: 1.
+Total uploaded covers: 30. Generated: 29. Failed/skipped: 1.
 
 ## Failed / skipped
 
@@ -31,3 +31,13 @@ Total uploaded covers: 20. Generated: 19. Failed/skipped: 1.
 | 18 | Tŷ Bach Twt i Miss Trwyn Smwt | IMG20261201105014.jpg |
 | 19 | Endangered Planet (Kingfisher) | IMG20261201105024.jpg |
 | 20 | Bluey Wackadoo! Activity Book | IMG20261201105034.jpg |
+| 21 | PAW Patrol First Spelling Activity Book | IMG20261201105043.jpg |
+| 22 | My Very First Nativity Play (Lois Rock) | IMG20261201105050.jpg |
+| 23 | Colours of God (Diana Murrie) | IMG20261201105058.jpg |
+| 24 | The Human Body (Science Fact Files) | IMG20261201105108.jpg |
+| 25 | It's First Christmas Sticker Activity Book | IMG20261201105117.jpg |
+| 26 | Angelina's First Day (Angelina Ballerina) | IMG20261201105126.jpg |
+| 27 | A Ladybird Christmas Collection | IMG20261201105137.jpg |
+| 28 | Animal Music (Julia Donaldson & Nick Sharratt) | IMG20261201105154.jpg |
+| 29 | Special Delivery from Santa (Michi Fujimoto) | IMG20261201105203.jpg |
+| 30 | Fun to Find! Search the Page | IMG20261201105218.jpg |
