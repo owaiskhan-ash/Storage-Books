@@ -1,24 +1,33 @@
 # 7th Dec Night — generation report
 
-Generated: 9 of 10 covers (4:5, front cover upright, horizontal text).
+Total uploaded covers: 20. Generated: 19. Failed/skipped: 1.
 
 ## Failed / skipped
 
 | # | Source photo | Book | Reason |
 |---|--------------|------|--------|
-| 1 | IMG20261201104839.jpg | Disney's Aladdin | `generate_image` declined by the content filter; retried once with the real cover as reference — declined again. Skipped permanently. |
-| 2 | — | (same Aladdin cover) | Image-generation cap of 10 calls per turn was also reached, so no further retry was possible this turn. |
+| 10 | IMG20261201104839.jpg | Disney's Aladdin | `generate_image` declined by the content filter; retries with the real cover as reference also declined, and the per-turn image cap (10 per turn) was reached. Skipped permanently. |
 
 ## Succeeded
 
-| NN | Book |
-|----|------|
-| 01 | Swar Kaushal (Hindi varnamala practice book) |
-| 02 | Art Valley 2 (Elite) |
-| 03 | What Does Baby See? (Begin Smart) |
-| 04 | Twinkle, Twinkle, Daytime Star (A Skytime Book) |
-| 05 | Little Bear's Big Adventure (Melissa Bukowski) |
-| 06 | The Tiny Tadpole (Little Scholastic) |
-| 07 | Wild Animals (First Explorers, push-pull) |
-| 08 | I Love You! I WILD (heart-felt books, Scholastic) |
-| 09 | Dooby Dooby Moo (Doreen Cronin & Betsy Lewin) |
+| NN | Book | Source photo |
+|----|------|--------------|
+| 01 | Swar Kaushal (Hindi varnamala practice) | IMG20261201104626.jpg |
+| 02 | Art Valley 2 (Elite) | IMG20261201104634.jpg |
+| 03 | What Does Baby See? (Begin Smart) | IMG20261201104700.jpg |
+| 04 | Twinkle, Twinkle, Daytime Star | IMG20261201104710.jpg |
+| 05 | Little Bear's Big Adventure | IMG20261201104727.jpg |
+| 06 | The Tiny Tadpole (Little Scholastic) | IMG20261201104759.jpg |
+| 07 | Wild Animals (First Explorers) | IMG20261201104810.jpg |
+| 08 | I Love You! I WILD (heart-felt books) | IMG20261201104819.jpg |
+| 09 | Dooby Dooby Moo | IMG20261201104831.jpg |
+| 11 | I'm Learning Numbers | IMG20261201104851.jpg |
+| 12 | 100 Classic Stories (Miles Kelly) | IMG20261201104913.jpg |
+| 13 | Munching Mike's Mistake (Letterland) | IMG20261201104925.jpg |
+| 14 | The Most Wonderful Gift in the World | IMG20261201104935.jpg |
+| 15 | Little Mouse's New Friend (Jo Parry) | IMG20261201104947.jpg |
+| 16 | Princess Mirror-Belle and the Dragon Pox | IMG20261201104955.jpg |
+| 17 | I'm Not Sleepy! (Jane Chapman) | IMG20261201105004.jpg |
+| 18 | Tŷ Bach Twt i Miss Trwyn Smwt | IMG20261201105014.jpg |
+| 19 | Endangered Planet (Kingfisher) | IMG20261201105024.jpg |
+| 20 | Bluey Wackadoo! Activity Book | IMG20261201105034.jpg |
