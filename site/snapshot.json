@@ -3069,6 +3069,26 @@
       "path": "7th december Day/39-yikes-stinkysaurus-marketing.jpg",
       "type": "blob",
       "size": 921875
+    },
+    {
+      "path": "frontend/components.json",
+      "type": "blob",
+      "size": 445
+    },
+    {
+      "path": "frontend/components/ui/glass-folder-cards-demo.tsx",
+      "type": "blob",
+      "size": 2491
+    },
+    {
+      "path": "frontend/components/ui/glass-folder-cards.tsx",
+      "type": "blob",
+      "size": 47079
+    },
+    {
+      "path": "frontend/README.md",
+      "type": "blob",
+      "size": 2556
     }
   ]
 }

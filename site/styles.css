@@ -105,6 +105,9 @@ a { color: inherit; }
   width: 100%;
   min-height: 100svh;
   padding: clamp(28px, 4vw, 58px) clamp(20px, 4.4vw, 68px) 96px;
+  /* the folders sit on a dotted desk, like objects rather than thumbnails */
+  background-image: radial-gradient(rgba(35, 36, 34, 0.09) 1.05px, transparent 1.4px);
+  background-size: 22px 22px;
 }
 .archive-shell {
   width: 100%;
@@ -419,6 +422,19 @@ h1 {
   font-size: 14px;
   line-height: 1;
 }
+.listing-meta-right {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.listing-hint {
+  color: #8a8c86;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
 
 .sync-status {
   margin: 0 0 22px;
@@ -444,8 +460,8 @@ h1 {
 /* Collection Grid & Cards */
 .collection-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 336px), 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 366px), 1fr));
+  gap: 26px;
   align-items: start;
 }
 .loading-state {
@@ -478,7 +494,7 @@ html.has-motion .collection-grid.is-loaded .collection-card {
   min-width: 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 14px;
   background: var(--surface);
   box-shadow: 0 2px 6px rgba(26, 27, 24, 0.03);
   transition:
@@ -488,11 +504,36 @@ html.has-motion .collection-grid.is-loaded .collection-card {
 }
 @media (hover: hover) and (pointer: fine) {
   .collection-card:hover {
-    transform: translateY(-2px);
     border-color: var(--line-strong);
-    box-shadow: 0 14px 32px rgba(26, 27, 24, 0.08);
+    box-shadow: 0 16px 36px rgba(26, 27, 24, 0.07);
   }
 }
+
+/* The folder sits on a soft plinth; the object itself does the lifting. */
+.glass-card { display: flex; flex-direction: column; }
+.glass-card .card-heading {
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 18px 13px;
+  border-bottom: 1px solid #edeeea;
+}
+.card-folder {
+  position: relative;
+  padding: 16px 16px 12px;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #fbfbf9 0%, #f4f4f1 62%, #efefeb 100%);
+}
+/* The grid's folders fan inside their own frame instead of over the card. */
+.glass-card .gf-root { font-family: inherit; }
+.glass-card .gf-root[data-open] { --gf-lift: -70px; --gf-stack: 22px; --gf-spread: 34px; --gf-fan: 4.2deg; }
+.glass-card .card-bottom { margin-top: auto; }
+.card-note {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+.card-folder .gf-root { margin: 0 auto; }
 
 .card-heading {
   display: flex;
@@ -603,255 +644,6 @@ html.has-motion .collection-grid.is-loaded .collection-card {
   transition-duration: var(--m-press);
 }
 .icon-button svg { width: 18px; height: 18px; }
-
-/* Card Preview Stage & Atmospheric Scenes */
-.card-preview {
-  position: relative;
-  display: flex;
-  width: 100%;
-  min-height: 184px;
-  align-items: center;
-  justify-content: center;
-  padding: 20px 18px;
-  overflow: hidden;
-  border: 0;
-  border-top: 1px solid #e6e7e3;
-  border-bottom: 1px solid #e6e7e3;
-  background: #eeeeeb;
-  transition: background 220ms var(--ease);
-}
-.card-preview:hover { background: #e7e8e4; }
-.card-image-grid, .preview-placeholder { position: relative; z-index: 2; }
-
-/* Night collections: starfield with crescent moon and shooting star */
-.card-theme-night .card-preview {
-  border-top-color: #1c2340;
-  border-bottom-color: #141a30;
-  background: radial-gradient(125% 95% at 78% 0%, #344272 0%, #232c50 44%, #171d38 78%, #101528 100%);
-}
-.card-theme-night .card-preview:hover {
-  background: radial-gradient(125% 95% at 78% 0%, #3c4b80 0%, #28335b 44%, #1a2140 78%, #12172c 100%);
-}
-.card-scene {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  display: block;
-  overflow: hidden;
-  pointer-events: none;
-}
-.card-stars { position: absolute; inset: 0; display: block; }
-.card-star {
-  position: absolute;
-  top: var(--y);
-  left: var(--x);
-  width: var(--size);
-  height: var(--size);
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 0 4px rgba(190, 214, 255, 0.85);
-  opacity: 0.25;
-  animation: card-twinkle var(--duration) ease-in-out infinite;
-  animation-delay: var(--delay);
-}
-.card-star.is-large {
-  background: #fffdf2;
-  box-shadow: 0 0 7px 1px rgba(255, 245, 205, 0.9);
-}
-.card-star.is-large::before,
-.card-star.is-large::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  border-radius: 2px;
-  background: linear-gradient(90deg, transparent, rgba(255, 253, 235, 0.95), transparent);
-  transform: translate(-50%, -50%);
-}
-.card-star.is-large::before { width: 9px; height: 1px; }
-.card-star.is-large::after { width: 1px; height: 9px; }
-.card-moon {
-  position: absolute;
-  top: 12%;
-  right: 10%;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 34% 32%, #fffdf1 0%, #f6eec9 58%, #e6d9a8 100%);
-  box-shadow: 0 0 16px 5px rgba(255, 246, 200, 0.36), inset -6px -3px 0 -1px rgba(214, 195, 138, 0.45);
-  transform: rotate(-18deg);
-}
-.card-shooting-star {
-  position: absolute;
-  top: 22%;
-  left: -22%;
-  width: 96px;
-  height: 1.6px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(214, 232, 255, 0.62) 55%, #fff 100%);
-  opacity: 0;
-  filter: drop-shadow(0 0 4px rgba(214, 232, 255, 0.8));
-  animation: card-shoot 8.5s ease-in 2.2s infinite;
-}
-@keyframes card-twinkle {
-  0%, 100% { opacity: 0.22; transform: scale(0.82); }
-  50% { opacity: 1; transform: scale(1.12); }
-}
-@keyframes card-shoot {
-  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(14deg) scaleX(0.35); }
-  3% { opacity: 1; }
-  11% { opacity: 0.95; }
-  22% { opacity: 0; transform: translate3d(340px, 96px, 0) rotate(14deg) scaleX(1); }
-  100% { opacity: 0; transform: translate3d(340px, 96px, 0) rotate(14deg) scaleX(1); }
-}
-
-/* Day collections: warm sun with drifting clouds */
-.card-theme-day .card-preview {
-  border-top-color: #cde1f3;
-  border-bottom-color: #b4d1eb;
-  background: linear-gradient(176deg, #8fc6ed 0%, #b7dbf5 46%, #dbf0fb 78%, #f3faff 100%);
-}
-.card-theme-day .card-preview:hover {
-  background: linear-gradient(176deg, #9bd0f2 0%, #c1e2f7 46%, #e3f4fd 78%, #f8fcff 100%);
-}
-.card-sun {
-  position: absolute;
-  top: -18px;
-  left: -12px;
-  width: 74px;
-  height: 74px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 50% 50%, #fffaf0 0%, #ffe9a8 34%, #ffd166 62%, #ffbb45 100%);
-  box-shadow: 0 0 26px 12px rgba(255, 214, 122, 0.48), 0 0 58px 26px rgba(255, 205, 108, 0.22);
-  animation: card-sun-pulse 7s ease-in-out infinite;
-}
-.card-cloud {
-  position: absolute;
-  top: var(--y);
-  left: 0;
-  width: 74px;
-  height: 22px;
-  margin-top: 4px;
-  border-radius: 999px;
-  background: linear-gradient(180deg, #ffffff 0%, #eef6fd 62%, #d9e9f7 100%);
-  box-shadow: 0 6px 14px rgba(72, 116, 158, 0.16);
-  opacity: 0.92;
-  transform: scale(var(--scale));
-  animation: card-drift var(--drift) linear infinite;
-  animation-delay: var(--delay);
-}
-.card-cloud::before,
-.card-cloud::after {
-  content: "";
-  position: absolute;
-  border-radius: 50%;
-  background: inherit;
-}
-.card-cloud::before { width: 38px; height: 38px; top: -16px; left: 10px; }
-.card-cloud::after { width: 27px; height: 27px; top: -11px; left: 39px; }
-@keyframes card-drift {
-  from { transform: translateX(-130px) scale(var(--scale)); }
-  to { transform: translateX(470px) scale(var(--scale)); }
-}
-@keyframes card-sun-pulse {
-  0%, 100% { box-shadow: 0 0 24px 10px rgba(255, 214, 122, 0.42), 0 0 54px 22px rgba(255, 205, 108, 0.2); }
-  50% { box-shadow: 0 0 32px 15px rgba(255, 214, 122, 0.58), 0 0 72px 32px rgba(255, 205, 108, 0.3); }
-}
-
-.card-theme-night .card-image,
-.card-theme-day .card-image {
-  box-shadow: 0 6px 15px rgba(18, 24, 42, 0.24);
-}
-.card-theme-night .folder-icon {
-  border-color: #3a4468;
-  background: linear-gradient(160deg, #2b3455 0%, #1d2440 100%);
-}
-.card-theme-night .folder-icon svg { stroke: #d5def7; }
-.card-theme-day .folder-icon {
-  border-color: #cfe0ef;
-  background: linear-gradient(160deg, #eaf6ff 0%, #d7ecfb 100%);
-}
-.card-theme-day .folder-icon svg { stroke: #35678f; }
-
-.card-preview:focus-visible { outline-offset: -4px; }
-
-.card-image-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  width: 100%;
-}
-.card-image {
-  display: block;
-  min-width: 0;
-  padding: 3px;
-  border-radius: 3px;
-  background: #fff;
-  box-shadow: 0 4px 10px rgba(32, 33, 30, 0.1);
-  transition: transform 220ms var(--ease), box-shadow 220ms var(--ease);
-}
-.card-image-frame {
-  display: block;
-  overflow: hidden;
-  border-radius: 1.5px;
-  background: #f4f4f1;
-}
-.card-image img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  transition: transform var(--m-image) var(--ease);
-}
-@media (hover: hover) and (pointer: fine) {
-  .card-preview:hover .card-image img {
-    transform: scale(1.035);
-  }
-  .card-image:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 9px 18px rgba(18, 24, 42, 0.28);
-  }
-}
-
-.card-inspect-pill {
-  position: absolute;
-  right: 11px;
-  bottom: 9px;
-  z-index: 3;
-  display: inline-flex;
-  align-items: center;
-  height: 22px;
-  padding: 0 8px;
-  border-radius: 999px;
-  background: rgba(25, 26, 24, 0.78);
-  color: #fff;
-  font-size: 10.5px;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  backdrop-filter: blur(6px);
-  transition: background var(--m-in) var(--ease), transform var(--m-in) var(--ease);
-}
-@media (hover: hover) and (pointer: fine) {
-  .card-preview:hover .card-inspect-pill {
-    background: rgba(20, 21, 19, 0.92);
-    transform: translateY(-1px);
-  }
-}
-
-.preview-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  color: var(--muted);
-  font-size: 12px;
-}
-.preview-placeholder svg {
-  width: 27px;
-  height: 27px;
-  stroke: #858781;
-}
 
 /* Card Footer & Buttons */
 .card-bottom {
@@ -1356,10 +1148,18 @@ html.has-motion .collection-grid.is-loaded .collection-card {
     justify-content: space-between;
     padding: 0 14px;
   }
+  .listing-meta-right {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.listing-hint { display: none; }
   .collection-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 18px;
   }
+  .card-folder { padding: 12px 10px 10px; }
   .preview-dialog {
     width: calc(100% - 20px);
     max-height: 90vh;
@@ -1392,15 +1192,10 @@ html.has-motion .collection-grid.is-loaded .collection-card {
   .button:hover,
   .icon-button:hover,
   .preview-file:hover,
-  .card-image:hover,
   .order-button:hover {
     transform: none;
   }
-  .card-preview:hover .card-image img,
   .preview-file:hover img {
     transform: none;
   }
-  .card-star { opacity: 0.6; }
-  .card-shooting-star { display: none; }
-  .card-cloud { animation: none; transform: translateX(30px) scale(var(--scale)); }
 }

@@ -3,6 +3,8 @@ import {
   formatFileSize, formatFolderDate,
 } from './catalog.js';
 import { createFolderZip } from './download.js';
+import { createGlassFolder } from './glass-folder.js';
+import { hashString } from './folder-art.js';
 
 const elements = {
   list: document.querySelector('#collection-list'),
@@ -37,7 +39,6 @@ const elements = {
 
 const treeUrl = `https://api.github.com/repos/${REPOSITORY}/git/trees/${encodeURIComponent(BRANCH)}?recursive=1`;
 const icons = {
-  folder: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3.5 6.5h6l2 2h9v9.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"></path></svg>',
   eye: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M2.5 12s3.4-5.5 9.5-5.5 9.5 5.5 9.5 5.5-3.4 5.5-9.5 5.5S2.5 12 2.5 12z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>',
   download: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3"></path></svg>',
   file: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M6 3.5h8l4 4V20H6zM14 3.5v4h4"></path></svg>',
@@ -59,71 +60,8 @@ const nameCollator = new Intl.Collator('en', { numeric: true, sensitivity: 'base
 let cards = [];
 let activeFilter = 'all';
 let sortModeIndex = 0;
-let sceneSeed = 0;
 let activeDialogCollection = null;
 let lightboxState = null;
-
-const SCENE_STARS = 26;
-const SCENE_CLOUDS = 5;
-
-function mulberry32(seed) {
-  return () => {
-    seed = (seed + 0x6d2b79f5) | 0;
-    let t = seed;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-function makeStarField() {
-  const random = mulberry32((sceneSeed = (sceneSeed + 1) | 0) * 7919 + 13);
-  const field = makeElement('span', 'card-stars');
-  field.setAttribute('aria-hidden', 'true');
-  for (let index = 0; index < SCENE_STARS; index += 1) {
-    const star = makeElement('i', 'card-star');
-    const size = (random() * 1.7 + 0.85).toFixed(2);
-    star.style.setProperty('--x', `${(random() * 100).toFixed(2)}%`);
-    star.style.setProperty('--y', `${(random() * 100).toFixed(2)}%`);
-    star.style.setProperty('--size', `${size}px`);
-    star.style.setProperty('--delay', `${(random() * 5.5).toFixed(2)}s`);
-    star.style.setProperty('--duration', `${(random() * 2.6 + 2.2).toFixed(2)}s`);
-    if (index % 7 === 0) star.classList.add('is-large');
-    field.append(star);
-  }
-  return field;
-}
-
-function makeCloudLayer() {
-  const random = mulberry32((sceneSeed = (sceneSeed + 1) | 0) * 5501 + 29);
-  const layer = makeElement('span', 'card-clouds');
-  layer.setAttribute('aria-hidden', 'true');
-  for (let index = 0; index < SCENE_CLOUDS; index += 1) {
-    const cloud = makeElement('i', 'card-cloud');
-    cloud.style.setProperty('--y', `${(random() * 52 + 4).toFixed(2)}%`);
-    cloud.style.setProperty('--scale', `${(random() * 0.5 + 0.6).toFixed(2)}`);
-    cloud.style.setProperty('--drift', `${(random() * 12 + 20).toFixed(1)}s`);
-    cloud.style.setProperty('--delay', `${(-random() * 26).toFixed(1)}s`);
-    layer.append(cloud);
-  }
-  return layer;
-}
-
-function makeCardScene(theme) {
-  if (theme !== 'night' && theme !== 'day') return null;
-  const scene = makeElement('span', `card-scene card-scene-${theme}`);
-  scene.setAttribute('aria-hidden', 'true');
-  scene.append(theme === 'night' ? makeStarField() : makeCloudLayer());
-  if (theme === 'night') {
-    const moon = makeElement('i', 'card-moon');
-    const shooting = makeElement('i', 'card-shooting-star');
-    scene.append(moon, shooting);
-  } else {
-    const sun = makeElement('i', 'card-sun');
-    scene.append(sun);
-  }
-  return scene;
-}
 
 function assetUrl(path) {
   return new URL(`./${encodePath(path)}`, document.baseURI).href;
@@ -180,74 +118,100 @@ function compareCollections(a, b, modeId) {
   return nameCollator.compare(a.name, b.name);
 }
 
+// Artwork follows the folder's name, so a folder keeps the same print across
+// reloads and sorts. Nights get the cold end of the palette, days the warm end.
+const FOLDER_ART = {
+  night: ['ember', 'glacier', 'dusk', 'aurora'],
+  day: ['aurora', 'verdant', 'glacier', 'dusk'],
+  plain: ['dusk', 'aurora', 'verdant', 'ember'],
+};
+
+function artForName(name, pool) {
+  return pool[hashString(name) % pool.length];
+}
+
+function fileArt(file, pool) {
+  return artForName(file.relativePath || file.path || '', pool);
+}
+
+/** A sheet gets a readable line: the title, and a size or an image count. */
+function fileLabel(file) {
+  const title = formatReadableFilename(file.relativePath || file.path || '');
+  const size = formatFileSize(file.size);
+  const first = title.length > 26 ? `${title.slice(0, 25)}…` : title;
+  return {
+    name: first || title,
+    meta: size || (file.isImage ? 'image' : 'file'),
+  };
+}
+
 function makeCard(collection, index) {
   const theme = collection.theme || 'plain';
-  const card = makeElement('article', `collection-card card-theme-${theme}`);
+  const pool = FOLDER_ART[theme] || FOLDER_ART.plain;
+  const imageCount = collection.images.length;
+  const previewFiles = collection.previews.slice();
+  const dateLabel = formatFolderDate(collection.date);
+
+  const card = makeElement('article', `collection-card card-theme-${theme} glass-card`);
   card.dataset.theme = theme;
-  card.dataset.search = `${collection.name} ${formatFolderDate(collection.date)} ${theme}`.toLocaleLowerCase();
+  card.dataset.search = `${collection.name} ${dateLabel} ${theme}`.toLocaleLowerCase();
+  card.dataset.collection = collection.name;
   card.style.setProperty('--card-index', String(Math.min(index, 11)));
 
   const heading = makeElement('div', 'card-heading');
-  const folderIcon = makeElement('span', 'folder-icon');
-  folderIcon.dataset.theme = theme;
-  folderIcon.innerHTML = icons.folder;
   const headingText = makeElement('div', 'card-heading-text');
+  // The name is the card's heading; the glass panel itself carries the date so
+  // the two never repeat each other.
   const title = makeElement('h2', 'card-title', collection.name);
   title.title = collection.name;
-  const details = [plural(collection.images.length, 'image'), formatFileSize(collection.bytes)].filter(Boolean);
-  const subtitle = makeElement('p', 'card-subtitle', details.join(' · '));
-  headingText.append(title, subtitle);
-  heading.append(folderIcon, headingText);
-
+  headingText.append(title);
   if (theme === 'day' || theme === 'night') {
     const badge = makeElement('span', `theme-badge theme-badge-${theme}`);
     badge.innerHTML = `${theme === 'day' ? icons.sun : icons.moon}<span>${theme === 'day' ? 'Day' : 'Night'}</span>`;
-    heading.append(badge);
-  }
-
-  // The preview area is a button too, so it works like opening a Drive folder.
-  const previewArea = makeElement('button', 'card-preview');
-  previewArea.type = 'button';
-  previewArea.setAttribute('aria-label', `Preview ${collection.name}`);
-  previewArea.addEventListener('click', () => openPreview(collection));
-  const scene = makeCardScene(theme);
-  if (scene) previewArea.append(scene);
-
-  const previews = choosePreviews(collection, 4);
-  if (previews.length) {
-    const grid = makeElement('div', 'card-image-grid');
-    grid.dataset.count = String(previews.length);
-    previews.forEach(file => {
-      const frame = makeElement('span', 'card-image');
-      const inner = makeElement('span', 'card-image-frame');
-      const image = document.createElement('img');
-      image.src = assetUrl(file.path);
-      image.alt = '';
-      image.loading = 'lazy';
-      image.decoding = 'async';
-      inner.append(image);
-      frame.append(inner);
-      grid.append(frame);
-    });
-    previewArea.append(grid);
-
-    const remaining = collection.images.length - previews.length;
-    const inspectBadge = makeElement('span', 'card-inspect-pill');
-    inspectBadge.setAttribute('aria-hidden', 'true');
-    inspectBadge.textContent = remaining > 0 ? `+${remaining} more` : 'Inspect';
-    previewArea.append(inspectBadge);
+    heading.append(headingText, badge);
   } else {
-    const placeholder = makeElement('span', 'preview-placeholder');
-    placeholder.innerHTML = icons.folder;
-    placeholder.append(document.createTextNode('No image preview'));
-    previewArea.append(placeholder);
+    heading.append(headingText);
   }
+
+  // The folder itself: generated print on the back panel, real sheets inside,
+  // frosted glass in front, and a menu key for preview / download / links.
+  const folder = createGlassFolder({
+    label: dateLabel,
+    meta: plural(imageCount || collection.files.length, 'image'),
+    tone: theme === 'night' ? 'dark' : 'light',
+    art: artForName(collection.name, pool),
+    seed: hashString(collection.name) % 997,
+    labelPlacement: theme === 'night' ? 'top-right' : 'top-left',
+    action: 'more',
+    defaultOpen: false,
+    files: previewFiles.map(file => ({ ...fileLabel(file), path: file.path, art: fileArt(file, pool) })),
+    menu: [
+      { label: 'Preview images', onSelect: () => openPreview(collection) },
+      { label: 'Download ZIP', onSelect: () => downloadCollection(collection) },
+      {
+        label: 'Open folder on GitHub',
+        onSelect: () => window.open(
+          `https://github.com/${REPOSITORY}/tree/${encodeURIComponent(BRANCH)}/${encodePath(collection.name)}`,
+          '_blank',
+          'noopener,noreferrer',
+        ),
+      },
+    ],
+    onFileSelect: (file) => {
+      const at = previewFiles.findIndex(item => item.path === file.path);
+      openPreview(collection);
+      if (at >= 0) requestAnimationFrame(() => openPreviewFile(collection, at));
+    },
+  });
+
+  const stage = makeElement('div', 'card-folder');
+  stage.append(folder.root);
 
   const bottom = makeElement('div', 'card-bottom');
   const meta = makeElement('div', 'card-meta');
   meta.append(
-    makeElement('span', 'card-date', formatFolderDate(collection.date)),
-    makeElement('span', 'card-file-count', plural(collection.files.length, 'file')),
+    makeElement('span', 'card-date', plural(imageCount, 'image')),
+    makeElement('span', 'card-file-count', [plural(collection.files.length, 'file'), formatFileSize(collection.bytes)].filter(Boolean).join(' · ')),
   );
   const actions = makeElement('div', 'card-actions');
   const preview = makeElement('button', 'button button-secondary');
@@ -275,11 +239,17 @@ function makeCard(collection, index) {
 
   const uiHandles = { button: download, status, progressWrap, progressFill };
   collection._cardDownloadUi = uiHandles;
+  collection._folder = folder;
 
   download.addEventListener('click', () => downloadCollection(collection));
   actions.append(preview, download);
   bottom.append(meta, actions, progressWrap, status);
-  card.append(heading, previewArea, bottom);
+
+  if (!collection.previews.length) {
+    const empty = makeElement('p', 'card-note', 'No image previews in this folder. Download it to see every file.');
+    bottom.insertBefore(empty, meta);
+  }
+  card.append(heading, stage, bottom);
   return card;
 }
 
@@ -509,6 +479,13 @@ function openPreview(collection) {
   if (typeof elements.dialog.showModal === 'function') elements.dialog.showModal();
   else elements.dialog.setAttribute('open', '');
   elements.closePreview.focus({ preventScroll: true });
+}
+
+/** Open the in-dialog lightbox at a given image, used when a sheet is chosen. */
+function openPreviewFile(collection, index) {
+  if (activeDialogCollection !== collection) return;
+  const links = elements.previewContent.querySelectorAll('.preview-file');
+  links[index]?.click();
 }
 
 function setDownloadUiState(collection, { busy, buttonText, statusText, isError = false, progress = null, showBar = false }) {

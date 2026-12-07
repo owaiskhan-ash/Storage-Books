@@ -19,6 +19,7 @@
     <link rel="preload" href="./site/fonts/space-grotesk-300.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./site/fonts/space-grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./site/fonts/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./site/glass-folder.css">
     <link rel="stylesheet" href="./site/styles.css">
     <script>document.documentElement.classList.add('has-motion');setTimeout(()=>document.documentElement.classList.add('motion-ready'),700);</script>
     <script defer src="./site/vendor/jszip.min.js"></script>
@@ -45,7 +46,7 @@
                 <h1>Folders</h1>
                 <span id="folder-total" class="folder-total" aria-label="Loading folder count">…</span>
               </div>
-              <p class="archive-lead">Inspect high-resolution book shoots by batch or download complete original ZIP folders.</p>
+              <p class="archive-lead">Open a glass folder to fan out its prints, then inspect a shoot or download the complete original ZIP.</p>
             </div>
 
             <div class="search-box">
@@ -83,10 +84,13 @@
             <p class="listing-count"><span id="collection-count">ALL FOLDERS</span> <span id="visible-count" class="visible-count"></span></p>
           </div>
 
-          <button id="sort-toggle" class="order-button" type="button" aria-label="Sort order: Newest first. Activate to change sort order.">
-            <span id="sort-label">NEWEST FIRST</span>
-            <span id="sort-arrow" class="order-arrow" aria-hidden="true">↓</span>
-          </button>
+          <div class="listing-meta-right">
+            <span class="listing-hint" aria-hidden="true">HOVER TO LEAN · OPEN TO FAN</span>
+            <button id="sort-toggle" class="order-button" type="button" aria-label="Sort order: Newest first. Activate to change sort order.">
+              <span id="sort-label">NEWEST FIRST</span>
+              <span id="sort-arrow" class="order-arrow" aria-hidden="true">↓</span>
+            </button>
+          </div>
         </div>
 
         <div id="sync-status" class="sync-status" role="status" hidden></div>
