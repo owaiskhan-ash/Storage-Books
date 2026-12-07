@@ -525,7 +525,7 @@ html.has-motion .collection-grid.is-loaded .collection-card {
 }
 /* The grid's folders fan inside their own frame instead of over the card. */
 .glass-card .gf-root { font-family: inherit; }
-.glass-card .gf-root[data-open] { --gf-lift: -70px; --gf-stack: 22px; --gf-spread: 34px; --gf-fan: 4.2deg; }
+.glass-card .gf-root[data-open] { --gf-lift: -40px; --gf-stack: 9px; --gf-spread: 12px; --gf-fan: 2.4deg; }
 .glass-card .card-bottom { margin-top: auto; }
 .card-note {
   margin-bottom: 12px;

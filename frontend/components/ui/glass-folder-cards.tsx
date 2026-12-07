@@ -737,11 +737,8 @@ export default function GlassFolder({
           </svg>
 
           {/* the frosted front panel, hinged on its bottom edge */}
-          <div
-            key={bump}
-            className={"gf-front" + (bump ? " gf-front--bump" : "")}
-            style={{ clipPath: "path('" + FRONT_PATH + "')" }}
-          >
+          <div key={bump} className={"gf-front" + (bump ? " gf-front--bump" : "")}>
+            <div className="gf-front-glass" style={{ clipPath: "path('" + FRONT_PATH + "')" }}>
             <div className="gf-tint" aria-hidden="true" />
             <div className="gf-spec" aria-hidden="true" />
             <svg className="gf-rim gf-front-rim" viewBox={"0 0 " + W + " " + FRONT_H} aria-hidden="true">
@@ -770,6 +767,7 @@ export default function GlassFolder({
               <span className="gf-meta" key={metaLine}>
                 {metaLine}
               </span>
+            </div>
             </div>
           </div>
 
@@ -939,25 +937,33 @@ const GF_CSS = `
   transition: transform .9s var(--gf-ease);
 }
 
+/* A soft contact shadow drawn as an ellipse, not a blurred box: a blur filter
+   on a rectangle leaks a hard band past the folder's rounded corners on some
+   engines, which makes the folder read as square. A radial falloff is rounded
+   by construction, so the corners always stay round. */
 .gf-shadow {
   position: absolute;
-  left: 18px;
-  right: 18px;
-  bottom: -6px;
-  height: 60px;
-  border-radius: 40px;
-  background: rgba(16, 18, 24, .34);
-  filter: blur(22px);
+  left: 14px;
+  right: 14px;
+  bottom: -16px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(16, 18, 24, .42) 0%, rgba(16, 18, 24, .2) 58%, rgba(16, 18, 24, 0) 100%);
   transform: translateX(calc(var(--gf-px) * -8px));
   transition: transform .9s var(--gf-ease), opacity .9s var(--gf-ease);
 }
-.gf-root[data-tone="dark"] .gf-shadow { background: rgba(0, 0, 0, .62); }
+.gf-root[data-tone="dark"] .gf-shadow {
+  background: radial-gradient(closest-side, rgba(0, 0, 0, .6) 0%, rgba(0, 0, 0, .3) 58%, rgba(0, 0, 0, 0) 100%);
+}
 
 .gf-back {
   position: absolute;
   inset: 0;
   overflow: hidden;
   background: linear-gradient(180deg, #f3f3f4 0%, #e3e3e6 100%);
+  /* keep the paint inside the traced panel outline */
+  contain: paint;
+  border-radius: 0 0 22px 22px;
 }
 .gf-root[data-tone="dark"] .gf-back { background: linear-gradient(180deg, #2a2a2e 0%, #121214 100%); }
 .gf-art {
@@ -1126,11 +1132,23 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   width: 340px;
   height: 198px;
   z-index: 10;
-  -webkit-backdrop-filter: blur(22px) saturate(1.5);
-  backdrop-filter: blur(22px) saturate(1.5);
   transform-origin: 50% 100%;
   transform: perspective(760px) rotateX(var(--gf-hinge));
   transition: transform .8s var(--gf-spring), translate 1s var(--gf-ease), opacity 1s var(--gf-ease);
+}
+
+/* The glass is its own layer so the blur is clipped by the container, never by
+   the element that owns the backdrop filter: Safari drops the clip-path off a
+   blurred backdrop, which lets the blur spill past the folder's corners. The
+   container carries the outline twice, as a clip-path and as matching radii,
+   so an engine that ignores one still gets the other. */
+.gf-front-glass {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-backdrop-filter: blur(22px) saturate(1.5);
+  backdrop-filter: blur(22px) saturate(1.5);
+  border-radius: 22px;
 }
 .gf-front--bump { animation: gf-bump .7s var(--gf-ease) .38s both; }
 @keyframes gf-bump {

@@ -149,6 +149,7 @@ export function createGlassFolder(options = {}) {
         </div>
         <svg class="gf-rim gf-back-rim" viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${BACK_PATH}"></path></svg>
         <div class="gf-front">
+         <div class="gf-front-glass">
           <div class="gf-tint" aria-hidden="true"></div>
           <div class="gf-spec" aria-hidden="true"></div>
           <svg class="gf-rim gf-front-rim" viewBox="0 0 ${W} ${FRONT_H}" aria-hidden="true">
@@ -166,6 +167,7 @@ export function createGlassFolder(options = {}) {
             <span class="gf-title"></span>
             <span class="gf-meta"></span>
           </div>
+         </div>
         </div>
         <div class="gf-files" role="list"></div>
         <button class="gf-key" type="button"></button>
@@ -186,8 +188,9 @@ export function createGlassFolder(options = {}) {
   const keyButton = root.querySelector('.gf-key');
   const menuEl = root.querySelector('.gf-menu');
 
+  const glassEl = root.querySelector('.gf-front-glass');
   backEl.style.clipPath = `path('${BACK_PATH}')`;
-  frontEl.style.clipPath = `path('${FRONT_PATH}')`;
+  glassEl.style.clipPath = `path('${FRONT_PATH}')`;
 
   // ---- files (the folder owns the list once mounted) ----------------------
   let files = initialFiles.map((file, index) => ({ ...file, id: index }));
