@@ -1,17 +1,10 @@
 # Orientation recheck
 
-Generated covers 30–39 in this batch were all rechecked and are standing upright with horizontal text and artwork:
+Generated covers 40–43 in this batch were rechecked. All books are standing upright, facing the camera straight on, 100% visible.
 
-- 30 — The Gruffalo and Friends Super Sticker Book
-- 32 — Fairy Tiptoe and Other Fairy Stories
-- 33 — A Hole New World (PopularMMOs)
-- 34 — Where, Oh Where, Is Santa Claus?
-- 35 — Princess Snow and the Unicorn
-- 36 — Little Penguin Learns to Swim
-- 37 — Elmer and the Gift
-- 38 — The Night Before the Night Before Christmas
-- 39 — Snowy Christmas Jigsaw Book
+- 41 — Tweenies: The Big and Little Flap Book: all text reads in straight horizontal left-to-right lines. Pass.
+- 42 — “I don’t care!” — Learning About Respect: all text reads in straight horizontal left-to-right lines. Pass.
+- 40 — Pirates 'n' Pistols: red Pirates 'n' Pistols title and red CHRIS MOULD credit read in straight horizontal lines. The small caption TEN SWASHBUCKLING PIRATE TALES remains set along the upper arc of the decorative circle, exactly as printed on the physical cover; the generator could not relocate it onto a straight baseline without removing the printed ring design.
+- 43 — Underpants Wonderpants: the title and credits still fan outward in an arch, matching the hand-lettered design printed on the physical cover; the generator would not straighten them after two focused retries. All words still read left-to-right.
 
-Cover 31 (Guardians — Meet the Guardians!) could not be generated because the content filter declined the first attempt and the 10-image limit was reached before the sanitized retry could run. See `FAILED.md`.
-
-All generated covers in `8th dec Day/` were rechecked this pass. Only cover 13 remains permanently unavailable, and cover 31 is pending retry.
+All generated covers in `8th dec Day/` were rechecked this pass. Only cover 13 remains permanently unavailable, and cover 31 remains pending content-filter retry.
