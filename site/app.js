@@ -652,6 +652,15 @@ function updateArchiveSummary(collections) {
   requestAnimationFrame(updateFilterPill);
 }
 
+function showInitialLoader() {
+  const loader = makeElement('div', 'initial-loader');
+  loader.setAttribute('role', 'status');
+  loader.setAttribute('aria-live', 'polite');
+  loader.setAttribute('aria-label', 'Loading folders');
+  loader.innerHTML = '<span class="initial-loader-spinner" aria-hidden="true"></span><span class="initial-loader-label">Loading your library</span><span class="initial-loader-track" aria-hidden="true"><span></span></span>';
+  elements.list.replaceChildren(loader);
+}
+
 function renderCollections(collections) {
   elements.folderTotal.textContent = String(collections.length).padStart(2, '0');
   elements.folderTotal.setAttribute('aria-label', plural(collections.length, 'folder'));
@@ -670,7 +679,7 @@ function renderCollections(collections) {
   elements.list.classList.add('is-loaded');
 
   if (!collections.length) {
-    const message = makeElement('div', 'loading-state', 'No folders yet.');
+    const message = makeElement('div', 'list-empty-state', 'No folders yet.');
     elements.list.append(message);
   }
   applyFiltersAndSort();
@@ -696,6 +705,7 @@ async function getTree(url, options = {}) {
 async function loadCollections() {
   elements.syncStatus.hidden = true;
   elements.list.setAttribute('aria-busy', 'true');
+  if (!cards.length) showInitialLoader();
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 10_000);
   try {
