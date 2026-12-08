@@ -1,29 +1,17 @@
 # Orientation recheck
 
-Corrected earlier so all cover lettering reads in straight horizontal left-to-right lines:
+Generated covers 30–39 in this batch were all rechecked and are standing upright with horizontal text and artwork:
 
-- 03 — Love, Mama
-- 04 — My First Book of Animals
-- 05 — The Paper Bag Princess
-- 06 — Opposites
-- 08 — Sleepy Lion
-- 12 — Time for Christmas
+- 30 — The Gruffalo and Friends Super Sticker Book
+- 32 — Fairy Tiptoe and Other Fairy Stories
+- 33 — A Hole New World (PopularMMOs)
+- 34 — Where, Oh Where, Is Santa Claus?
+- 35 — Princess Snow and the Unicorn
+- 36 — Little Penguin Learns to Swim
+- 37 — Elmer and the Gift
+- 38 — The Night Before the Night Before Christmas
+- 39 — Snowy Christmas Jigsaw Book
 
-Regenerated and verified after recheck:
+Cover 31 (Guardians — Meet the Guardians!) could not be generated because the content filter declined the first attempt and the 10-image limit was reached before the sanitized retry could run. See `FAILED.md`.
 
-- 14 — I'm Learning Letters
-- 20 — Going to the Dentist!
-- 21 — Incy Wincy Spider
-- 22 — Katie and the Sunflowers
-- 23 — The Best Christmas Ever!
-- 26 — The Hippopandamouse
-- 27 — Toffee in Trouble
-- 28 — Little Stowaway
-
-Generated covers verified upright with horizontal text:
-
-- 24 — 100 Facts Space Travel
-- 25 — Letters
-- 29 — Best of Friends!
-
-All generated covers in `8th dec Day` have been rechecked. Only cover 13 remains unavailable and is permanently skipped.
+All generated covers in `8th dec Day/` were rechecked this pass. Only cover 13 remains permanently unavailable, and cover 31 is pending retry.
