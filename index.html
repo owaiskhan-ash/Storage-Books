@@ -96,7 +96,11 @@
         <div id="sync-status" class="sync-status" role="status" hidden></div>
 
         <div id="collection-list" class="collection-grid" aria-live="polite" aria-busy="true">
-          <div class="loading-state"><span class="loading-dot" aria-hidden="true"></span> Loading folders…</div>
+          <div class="initial-loader" role="status" aria-live="polite" aria-label="Loading folders">
+            <span class="initial-loader-spinner" aria-hidden="true"></span>
+            <span class="initial-loader-label">Loading your library</span>
+            <span class="initial-loader-track" aria-hidden="true"><span></span></span>
+          </div>
         </div>
 
         <div id="empty-state" class="empty-state" hidden>
