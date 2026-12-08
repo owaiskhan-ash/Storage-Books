@@ -1,6 +1,6 @@
 # 9th dec Day — book marketing images
 
-40 marketing images generated from 43 submitted cover photos. All are JPG, 928×1152 (4:5 portrait), book standing upright, cover text horizontal, original artwork preserved with a slight saturation/brightness lift, dramatic upper-left studio light, blurred bokeh background, no text overlays or watermarks.
+40 marketing images generated from 43 submitted cover photos, plus the 3 untouched originals for the covers that could not be generated. All are JPG, 928×1152 (4:5 portrait), book standing upright, cover text horizontal, original artwork preserved with a slight saturation/brightness lift, dramatic upper-left studio light, blurred bokeh background, no text overlays or watermarks.
 
 ## Index
 
@@ -47,13 +47,23 @@
 | 42 | `42-little-monsters-marketing.jpg` | Little Monsters |
 | 43 | `43-targeting-numbers-marketing.jpg` | Targeting Numbers (0 to 100) |
 
-## Skip list — 3 covers not generated
+## Skip list — 3 covers with no generated marketing image
 
 Each was attempted twice (plain prompt, then reference-composite) and declined by the image content filter both times. Retries stopped there per the batch rules.
 
 - **29. Toy Story**
 - **30. Peter Pan**
 - **35. Where's Grogu? — A Galactic Search and Find Adventure**
+
+The untouched source photos for these three are included in this folder as-is, so the set is complete at the cover level even though no styled marketing render exists for them:
+
+| # | File | Notes |
+|---|------|-------|
+| 29 | `29-toy-story-original.jpg` | original upload, 3072×3072, unedited |
+| 30 | `30-peter-pan-original.jpg` | original upload, 3072×3072, unedited |
+| 35 | `35-wheres-grogu-original.jpg` | original upload, 3072×3072, unedited |
+
+These are the only files here that are not the 4:5 styled format.
 
 ## Method notes
 
