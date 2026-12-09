@@ -7,6 +7,6 @@ Skipped books
 
 - Olaf's Frozen Adventure (IMG20261203100217.jpg) — declined by the content filter on the initial attempt; the single allowed retry (cover as reference, IP names stripped) was also declined. Skipped permanently; no marketing image generated. Original cover photo uploaded unchanged as `33-olafs-frozen-adventure-original.jpg`.
 
-- Despicable Me Deluxe Picture Book (IMG20261203095911.jpg) — declined by the content filter on the initial attempt. The single allowed retry (cover as reference, IP names stripped) is still pending; it could not run because the per-turn image-generation limit was reached. Not yet skipped permanently and the original has not been uploaded as-is.
+- Despicable Me Deluxe Picture Book (IMG20261203095911.jpg) — declined by the content filter on the initial attempt and on the single allowed retry (cover as reference, IP names stripped). Skipped permanently; no marketing image generated. Original cover photo uploaded unchanged as `48-despicable-me-deluxe-picture-book-original.jpg`.
 
-- Ratatouille (IMG20261203100009.jpg) — declined by the content filter on the initial attempt. The single allowed retry (cover as reference, IP names stripped) is still pending; it could not run because the per-turn image-generation limit was reached. Not yet skipped permanently and the original has not been uploaded as-is.
+- Ratatouille (IMG20261203100009.jpg) — declined by the content filter on the initial attempt and on the single allowed retry (cover as reference, title words and character name replaced with generic description). Skipped permanently; no marketing image generated. Original cover photo uploaded unchanged as `52-ratatouille-original.jpg`.
