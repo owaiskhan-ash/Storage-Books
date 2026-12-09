@@ -1,0 +1,4 @@
+Skipped books
+=============
+
+- Little First Look and Find: Spidey and his Amazing Friends (IMG20261203095658.jpg) — initial image generation was declined by the content filter; the single allowed retry (cover as reference, IP names stripped) was also declined. Skipped permanently; no marketing image was generated and the original cover photo was not copied in.
