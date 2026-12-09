@@ -2,3 +2,7 @@ Skipped books
 =============
 
 - Little First Look and Find: Spidey and his Amazing Friends (IMG20261203095658.jpg) — initial image generation was declined by the content filter; the single allowed retry (cover as reference, IP names stripped) was also declined. Skipped permanently; no marketing image was generated and the original cover photo was not copied in.
+
+- MARVEL Avengers Times Tables KS1 (IMG20261203100204.jpg) — initial image generation was declined by the content filter; the single allowed retry (cover as reference, IP names and character names stripped) was also declined. Skipped permanently; no marketing image was generated and the original cover photo was not copied in.
+
+- Olaf's Frozen Adventure (IMG20261203100217.jpg) — initial image generation was declined by the content filter. The single allowed retry could not run because the per-turn image-generation limit was reached before it completed; retry is still pending (not a second content-filter verdict). No marketing image generated yet.
