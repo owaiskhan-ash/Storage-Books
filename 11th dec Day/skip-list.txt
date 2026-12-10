@@ -23,15 +23,12 @@ Batch 4 (slots 31-42): all twelve supplied covers represented.
    declined by content filter. Permanently skipped; original uploaded unchanged.
 38 Disney Baby Lift-a-Flap Peek-a-Boo: initial attempt and single reference-based
    retry declined by content filter. Permanently skipped; original uploaded unchanged.
-39 Turn and Learn Phonics: generation call blocked by the 10-attempt turn limit;
-   original uploaded unchanged, no generated image.
-40 My First Shapes Book: not attempted because turn limit was reached;
-   original uploaded unchanged, no generated image.
-41 My Dad Is a Grizzly Bear: not attempted because turn limit was reached;
-   original uploaded unchanged, no generated image.
-42 Mad About Dinosaurs!: not attempted because turn limit was reached;
-   original uploaded unchanged, no generated image.
+39 Turn and Learn Phonics: marketing image generated successfully in follow-up.
+40 My First Shapes Book: marketing image generated successfully in follow-up.
+41 My Dad Is a Grizzly Bear: marketing image generated successfully in follow-up.
+42 Mad About Dinosaurs!: marketing image generated successfully in follow-up.
+Slots 39-42 exported as 2048x2560 (4:5) JPGs, replacing fallback originals.
 
-Collection now contains 42 JPGs: 36 marketing images (including two reused)
-and six unmodified originals. Slots 39-42 can be generated in a later turn;
+Collection contains 42 JPGs: 40 marketing images (including two reused)
+and two unmodified originals (37-38). No pending generations remain.
 37-38 must not be retried again under the batch failure rules.
