@@ -1,4 +1,0 @@
-Skipped books
-=============
-
-- Minnie Knows Bows — initial image generation was declined by the content filter. The one retry could not run because the per-turn image-generation limit had been reached. Uploaded the original cover photo unchanged as `62-minnie-knows-bows-original.jpg`; no marketing image was generated.
