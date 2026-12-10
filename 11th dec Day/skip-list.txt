@@ -1,0 +1,30 @@
+11th dec Day - pending and skipped covers
+=========================================
+
+BATCH 2 (slots 11-20, uploaded 2026-12-04 09:50:45 to 09:52:52)
+10 of 10 marketing images generated successfully at 2048x2560 (4:5), upright.
+No content-filter declines and no retries were needed.
+
+BATCH 1 (slots 01-10, uploaded 2026-12-04 09:48:22 to 09:50:10)
+No marketing image was generated for these ten covers: the platform's
+10-image generation limit for the turn was used up by batch 2. They are
+PENDING for the next turn, not permanently skipped.
+
+  01  IMG20261204094822.jpg  Horns To Toes and In Between
+  02  IMG20261204094842.jpg  Group photo of four slim books: Mr. Bounce,
+                             Little Miss Bossy, Mr. Nosey, Mr. Christmas
+  03  IMG20261204094905.jpg  Paddington and the Tutti Frutti Rainbow
+  04  IMG20261204094917.jpg  Where Is Baby's Belly Button?
+  05  IMG20261204094930.jpg  Have You Heard Of? William Shakespeare
+  06  IMG20261204094940.jpg  You're My Little Chickadee
+  07  IMG20261204094946.jpg  Spot Plays Soccer
+  08  IMG20261204094954.jpg  Bye Bye Binky
+  09  IMG20261204095001.jpg  My Dad Is Amazing!
+  10  IMG20261204095010.jpg  Learn with Teddy ABC
+
+DO NOT REGENERATE these two: they are the same books already generated in
+7th december Day, and the batch rules say never generate the same book twice.
+  - 01  Horns To Toes and In Between
+         7th december Day/09-horns-to-toes-and-in-between-marketing.jpg
+  - 05  Have You Heard Of? William Shakespeare
+         7th december Day/31-have-you-heard-of-william-shakespeare-marketing.jpg
