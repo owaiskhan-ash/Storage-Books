@@ -21,3 +21,23 @@ marketing images were already present in this or another dated collection for:
 New unique generated covers retained from this batch:
 - Time for Bed, Little One
 - Jason and the Argonauts
+
+Additional upload batch (7 covers)
+==================================
+
+New unique images retained:
+- Princess Stories
+- Wild Animals
+- Happy Birthday (Baby Touch and Feel)
+- 'Arry and Bert
+
+Failed or not regenerated in this run:
+- Touch and Feel Fall: the generated cover crop omitted the lower edge, so it
+  was discarded to honor the full-cover-visible requirement. No retry remained
+  within this turn's image-generation limit.
+- Mr. Men: The Night Before Christmas: the first output used the wrong cover
+  reference and was discarded. The correct cover still needs generation.
+
+Duplicate skipped:
+- The Tale of Jemima Puddle-Duck: an existing matching marketing image is
+  already present in 15th Dec Day/meet-jemima-puddle-duck-marketing.jpg.
