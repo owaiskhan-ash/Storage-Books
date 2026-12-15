@@ -1,7 +1,7 @@
 16th Dec Night - failed or skipped books
 
-- Princess Surprises: skipped permanently. The first image request was declined by the content filter, and the single permitted retry using the real cover as the reference image with all brand and character names stripped was declined as well. No image generated.
-- The Ultimate Survival Guide to Monsters Under the Bed: resolved. The previous batch hit the per-turn image generation limit; the marketing image was generated successfully in the following batch.
-- Disney Ultimate Family Treasury: skipped permanently. Both the first image request and the single permitted retry using the real cover as the reference image with all brand and character names stripped were declined by the content filter. No image generated.
-- Look Up!: resolved. The previous batch hit the per-turn image generation limit; the marketing image was generated successfully in the following batch.
-- Toy Story: skipped permanently. The first image request was declined by the content filter, and the single permitted retry using the real cover as the reference image with all brand and character names stripped was declined as well. No image generated.
+- Princess Surprises: the content filter declined the initial image request and the single permitted retry using the real cover as reference with all brand and character names stripped. Uploaded as-is instead: -princess-surprises-marketing.jpg is the original cover photo, unchanged.
+- Disney Ultimate Family Treasury: the content filter declined the initial image request and the single permitted retry using the real cover as reference with all brand and character names stripped. Uploaded as-is instead: -ultimate-family-treasury-marketing.jpg is the original cover photo, unchanged.
+- Toy Story: the content filter declined the initial image request and the single permitted retry using the real cover as reference with all brand and character names stripped. Uploaded as-is instead: -toy-story-marketing.jpg is the original cover photo, unchanged.
+- The Ultimate Survival Guide to Monsters Under the Bed: resolved. An earlier batch hit the per-turn image generation limit; the marketing image was generated successfully in the following batch.
+- Look Up!: resolved. An earlier batch hit the per-turn image generation limit; the marketing image was generated successfully in the following batch.
