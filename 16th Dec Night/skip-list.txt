@@ -1,0 +1,4 @@
+16th Dec Night - failed or skipped books
+
+- Princess Surprises: skipped permanently. The first image request was declined by the content filter, and the single permitted retry using the real cover as the reference image with all brand and character names stripped was declined as well. No image generated.
+- The Ultimate Survival Guide to Monsters Under the Bed: failed in this batch. The per-turn image generation limit of 10 was reached before this cover could be generated, so no image was produced. Retry in the next batch.
