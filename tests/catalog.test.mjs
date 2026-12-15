@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { collectionsFromTree, encodePath, folderTheme, formatFolderDate, parseFolderDate, choosePreviews } from '../site/catalog.js';
+import { collectionsFromTree, encodePath, folderTheme, formatFolderDate, parseFolderDate, choosePreviews, isReservedDirectory } from '../site/catalog.js';
 
 test('parses the existing folder convention and dates with an explicit year', () => {
   assert.deepEqual(parseFolderDate('7th Nov Day'), {
@@ -34,6 +34,7 @@ test('sorts collections newest first, keeps nested files, and ignores site infra
     { path: 'site/fonts/ignore.png', type: 'blob', size: 200 },
     { path: '.github/ignore.jpg', type: 'blob', size: 200 },
     { path: 'scripts/ignore.jpg', type: 'blob', size: 200 },
+    { path: 'frontend/components/ui/glass-folder-cards.tsx', type: 'blob', size: 200 },
     { path: 'README.md', type: 'blob', size: 10 },
   ];
   const collections = collectionsFromTree(tree);
@@ -42,6 +43,18 @@ test('sorts collections newest first, keeps nested files, and ignores site infra
   assert.equal(collections[2].images.length, 1);
   assert.equal(collections[2].bytes, 40);
   assert.equal(collections[1].files[0].relativePath, 'nested/01.PNG');
+});
+
+test('the frontend source folder is hidden from the archive', () => {
+  assert.ok(isReservedDirectory('frontend'));
+  assert.ok(isReservedDirectory('FRONTEND'));
+  assert.equal(isReservedDirectory('16th Dec Night'), false);
+  const collections = collectionsFromTree([
+    { path: 'frontend/components.json', type: 'blob', size: 445 },
+    { path: 'frontend/components/ui/glass-folder-cards.tsx', type: 'blob', size: 48110 },
+    { path: '16th Dec Night/-wishes-marketing.jpg', type: 'blob', size: 100 },
+  ]);
+  assert.deepEqual(collections.map(item => item.name), ['16th Dec Night']);
 });
 
 test('URL-encodes paths and chooses lightweight, naturally ordered previews', () => {

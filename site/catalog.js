@@ -5,7 +5,8 @@ export const BRANCH = 'main';
 // New folders should include the year so they remain unambiguous over time.
 export const LEGACY_YEAR = 2026;
 
-const RESERVED_DIRECTORIES = new Set(['site', 'scripts', 'tests', 'test', 'node_modules', 'dist', 'build']);
+// Source-code and tooling folders are not book batches, so they never become cards.
+const RESERVED_DIRECTORIES = new Set(['site', 'scripts', 'tests', 'test', 'frontend', 'node_modules', 'dist', 'build']);
 const MONTHS = {
   jan: 1, january: 1, feb: 2, february: 2, mar: 3, march: 3,
   apr: 4, april: 4, may: 5, jun: 6, june: 6, jul: 7, july: 7,
