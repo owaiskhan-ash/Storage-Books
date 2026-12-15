@@ -439,21 +439,6 @@
       "path": "16th december Day/skip-list.txt",
       "type": "blob",
       "size": 714
-    },
-    {
-      "path": "frontend/components.json",
-      "type": "blob",
-      "size": 445
-    },
-    {
-      "path": "frontend/components/ui/glass-folder-cards-demo.tsx",
-      "type": "blob",
-      "size": 2491
-    },
-    {
-      "path": "frontend/components/ui/glass-folder-cards.tsx",
-      "type": "blob",
-      "size": 48110
     }
   ]
 }
