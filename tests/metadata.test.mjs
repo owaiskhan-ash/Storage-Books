@@ -53,6 +53,20 @@ test('folder discovery and the fallback link use the renamed repository', () => 
   assert.ok(html.includes(`href="https://github.com/${REPOSITORY}/tree/${BRANCH}"`));
 });
 
+test('the book-library landing feature links to real local cover images', async () => {
+  assert.match(html, /Stories for every shelf\./);
+  assert.ok(html.includes('href="#collection-list">Explore the archive'));
+  const coverUrls = [
+    '16th%20december%20Day/-time-for-bed-little-one-marketing.jpg',
+    '16th%20december%20Day/-jason-and-the-argonauts-marketing.jpg',
+    '16th%20december%20Day/wizard-of-oz-marketing.jpg',
+  ];
+  for (const coverUrl of coverUrls) {
+    assert.ok(html.includes(coverUrl), `landing page should reference ${coverUrl}`);
+    await readFile(new URL(coverUrl, root));
+  }
+});
+
 test('share image has the advertised dimensions and no extra JPEG metadata', async () => {
   const image = await readFile(new URL('site/share-card.jpg', root));
   const { dimensions, extraMetadata } = jpegSizeAndMetadata(image);
