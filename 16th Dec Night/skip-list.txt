@@ -1,4 +1,7 @@
 16th Dec Night - failed or skipped books
 
 - Princess Surprises: skipped permanently. The first image request was declined by the content filter, and the single permitted retry using the real cover as the reference image with all brand and character names stripped was declined as well. No image generated.
-- The Ultimate Survival Guide to Monsters Under the Bed: failed in this batch. The per-turn image generation limit of 10 was reached before this cover could be generated, so no image was produced. Retry in the next batch.
+- The Ultimate Survival Guide to Monsters Under the Bed: resolved. The previous batch hit the per-turn image generation limit; the marketing image was generated successfully in the following batch.
+- Disney Ultimate Family Treasury: skipped permanently. Both the first image request and the single permitted retry using the real cover as the reference image with all brand and character names stripped were declined by the content filter. No image generated.
+- Look Up!: not generated in this batch. The 10-image per-turn generation limit was reached before this cover could be generated. Retry in the next batch.
+- Toy Story: not generated in this batch. The 10-image per-turn generation limit was reached before this cover could be generated. Retry in the next batch.
