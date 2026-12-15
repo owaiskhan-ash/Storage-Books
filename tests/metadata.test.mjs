@@ -59,7 +59,7 @@ test('the book-library landing feature links to real local cover images', async 
   const coverUrls = [
     '16th%20december%20Day/-time-for-bed-little-one-marketing.jpg',
     '16th%20december%20Day/-jason-and-the-argonauts-marketing.jpg',
-    '16th%20december%20Day/wizard-of-oz-marketing.jpg',
+    '16th%20december%20Day/-wizard-of-oz-marketing.jpg',
   ];
   for (const coverUrl of coverUrls) {
     assert.ok(html.includes(coverUrl), `landing page should reference ${coverUrl}`);
