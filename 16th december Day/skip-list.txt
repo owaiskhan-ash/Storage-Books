@@ -1,0 +1,6 @@
+16th December Day - failed or skipped books
+
+- 101 Dalmatians Twin Tales: no valid cover was available in this batch. An earlier attempt was declined by the content filter; the archived file with this title contained Dinosaur Dot-to-Dots instead and was not reused.
+- Jemima Puddle-Duck: skipped because a matching marketing image already exists in 15th Dec Day.
+- Touch and Feel Fall: skipped as duplicate of the previously retained cover in an earlier batch. (The earlier attempt was discarded because it cropped the cover.)
+- Mr. Men: The Night Before Christmas: skipped as duplicate of the previously retained cover in an earlier batch. (The earlier attempt was discarded because it used the wrong reference.)
