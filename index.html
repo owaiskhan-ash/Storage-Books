@@ -4,17 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#f7f7f5">
-    <meta name="description" content="Browse and download book image folders, newest first.">
+    <meta name="description" content="A growing home for storybooks, picture books, and the little discoveries worth keeping.">
     <title>Book Storage</title>
     <link rel="canonical" href="https://bookstorage.justsimpleapps.online/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Book Storage">
-    <meta property="og:description" content="Browse and download book image folders, newest first.">
+    <meta property="og:description" content="Browse storybook collections, preview their covers, and keep each complete batch together.">
     <meta property="og:url" content="https://bookstorage.justsimpleapps.online/">
     <meta property="og:image" content="https://bookstorage.justsimpleapps.online/site/share-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Book Storage, with a charcoal folder holding photo prints on a light background.">
+    <meta property="og:image:alt" content="Book Storage archive, with a charcoal folder holding book-cover prints on a light background.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" href="./site/fonts/space-grotesk-300.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./site/fonts/space-grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -26,7 +26,7 @@
     <script type="module" src="./site/app.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#collection-list">Skip to folders</a>
+    <a class="skip-link" href="#collection-list">Skip to collections</a>
 
     <main class="archive" id="collections">
       <div class="archive-shell">
@@ -43,10 +43,10 @@
           <div class="folder-toolbar">
             <div class="folder-heading-block">
               <div class="folder-heading">
-                <h1>Folders</h1>
+                <h1>Your library</h1>
                 <span id="folder-total" class="folder-total" aria-label="Loading folder count">…</span>
               </div>
-              <p class="archive-lead">Open a glass folder to fan out its prints, then inspect a shoot or download the complete original ZIP.</p>
+              <p class="archive-lead">Browse each day’s growing collection, open a folder to preview its covers, or download the complete batch.</p>
             </div>
 
             <div class="search-box">
@@ -60,6 +60,27 @@
             </div>
           </div>
         </header>
+
+        <section class="shelf-story" aria-labelledby="shelf-story-title">
+          <div class="shelf-story-copy">
+            <span class="shelf-story-kicker">A LITTLE ROOM FOR BIG STORIES</span>
+            <h2 id="shelf-story-title">Stories for every shelf.</h2>
+            <p>Picture books, bedtime favorites, playful learning, and the covers that make you stop and look. Find them by collection, then keep the full batch close.</p>
+            <a class="shelf-story-link" href="#collection-list">Explore the archive <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="shelf-story-covers" aria-label="A few books in the collection">
+            <figure class="shelf-cover shelf-cover-one">
+              <img src="./16th%20december%20Day/-time-for-bed-little-one-marketing.jpg" alt="Time for Bed, Little One, featuring a fox and her cub" loading="lazy">
+            </figure>
+            <figure class="shelf-cover shelf-cover-two">
+              <img src="./16th%20december%20Day/-jason-and-the-argonauts-marketing.jpg" alt="Jason and the Argonauts, an illustrated Greek myth" loading="lazy">
+            </figure>
+            <figure class="shelf-cover shelf-cover-three">
+              <img src="./16th%20december%20Day/wizard-of-oz-marketing.jpg" alt="The Wizard of Oz, illustrated storybook edition" loading="lazy">
+            </figure>
+          </div>
+          <span class="shelf-story-note" aria-hidden="true">READ · DISCOVER · KEEP</span>
+        </section>
 
         <div class="listing-meta">
           <div class="listing-meta-left">

@@ -1,0 +1,23 @@
+16th December Day - generation status
+======================================
+
+Failed requested re-render:
+- 101 Dalmatians Twin Tales (uploaded cover: Twin Tales / 101 Dalmatians)
+  Initial image request declined by the content filter. The single reference-based
+  retry could not run because the image-generation limit for this turn was reached.
+  An existing matching marketing cover, 101-dalmatians-twin-tales-marketing.jpg,
+  is already in this collection; it was kept and not regenerated.
+
+Duplicate titles were not retained as additional outputs. Existing matching
+marketing images were already present in this or another dated collection for:
+- The Wizard of Oz
+- Dear Santa
+- Dinosaur Dot-to-Dots
+- The Enchanted Tree
+- Wriggle and Roar
+- Dig and Sow
+- Wallace & Gromit: Anoraknophobia
+
+New unique generated covers retained from this batch:
+- Time for Bed, Little One
+- Jason and the Argonauts
