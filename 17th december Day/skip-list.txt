@@ -1,1 +1,1 @@
-Mama Hook Knows Best — declined by the content filter on the initial generation and one retry; skipped per instruction.
+Mama Hook Knows Best — marketing-image generation was declined by the content filter on the initial attempt and one retry. Per user request, the original cover photo was added as-is at `-mama-hook-knows-best-marketing.jpg` (not a generated marketing render).
