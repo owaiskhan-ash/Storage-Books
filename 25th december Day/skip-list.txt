@@ -2,3 +2,4 @@
 
 - Brother Bear: Koda in the Snow — marketing-image generation declined by content filter. Per user instruction, original cover photo uploaded as-is at `-brother-bear-koda-in-the-snow-marketing.jpg` (not a generated marketing render).
 - Pinocchio — marketing-image generation declined by content filter. Per user instruction, original cover photo uploaded as-is at `-pinocchio-marketing.jpg` (not a generated marketing render).
+- The Little Mermaid — marketing-image generation declined by content filter. Per user instruction, original cover photo uploaded as-is at `-the-little-mermaid-marketing.jpg` (not a generated marketing render).
