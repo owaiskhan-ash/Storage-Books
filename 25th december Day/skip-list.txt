@@ -1,4 +1,4 @@
-25th December Day - batch 1 (of 44) failed / pending
+25th December Day - failed / uploaded as-is
 
-- Brother Bear: Koda in the Snow — declined by content filter on first attempt (reference cover used). One retry pending (blocked this turn by 10-image generation limit, retry calls counted against limit). Retry once next turn with stripped prompt + reference; if declined again, skip permanently.
-- Pinocchio — declined by content filter on first attempt (reference cover used). One retry pending (blocked this turn by 10-image generation limit). Retry once next turn with stripped prompt + reference; if declined again, skip permanently.
+- Brother Bear: Koda in the Snow — marketing-image generation declined by content filter. Per user instruction, original cover photo uploaded as-is at `-brother-bear-koda-in-the-snow-marketing.jpg` (not a generated marketing render).
+- Pinocchio — marketing-image generation declined by content filter. Per user instruction, original cover photo uploaded as-is at `-pinocchio-marketing.jpg` (not a generated marketing render).
