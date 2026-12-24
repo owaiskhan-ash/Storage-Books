@@ -1,5 +1,5 @@
 import { asc, eq, sql } from "drizzle-orm";
-import { db } from "@/db";
+import { db, hasDatabase } from "@/db";
 import { books, keeps } from "@/db/schema";
 import catalogue from "@/data/library.json";
 import type { Book } from "./types";
@@ -8,8 +8,20 @@ export const VISITOR_COOKIE = "bs_visitor";
 const seedRows = (catalogue as Book[]).map((b, position) => ({ ...b, position }));
 let seeded: Promise<unknown> | null = null;
 
+/** Used when DATABASE_URL is absent so "keep" still works for the life of the process. */
+const memoryKeeps = new Map<string, Set<string>>();
+
+/** Records a keep without a database, so the site behaves the same in a preview. */
+export function setMemoryKeep(visitorId: string, bookId: string, kept: boolean) {
+  const mine = memoryKeeps.get(visitorId) ?? new Set<string>();
+  if (kept) mine.add(bookId);
+  else mine.delete(bookId);
+  memoryKeeps.set(visitorId, mine);
+}
+
 /** Fresh databases start empty, so create the tables from src/db/schema.ts if nobody has pushed them yet. */
 async function createTables() {
+  if (!db) return;
   await db.execute(sql`
     create table if not exists books (
       id text primary key, batch text not null, position integer not null, title text not null,
@@ -26,8 +38,10 @@ async function createTables() {
 
 /** The catalogue file is the source of truth; mirror it into Postgres once per process. */
 export function ensureSeeded() {
+  const database = db;
+  if (!database) return Promise.resolve();
   seeded ??= createTables()
-    .then(() => db.insert(books)
+    .then(() => database.insert(books)
     .values(seedRows)
     .onConflictDoUpdate({
       target: books.id,
@@ -46,12 +60,18 @@ export function ensureSeeded() {
   return seeded;
 }
 
+const memoryLibrary = (visitorId?: string) => ({
+  books: catalogue as Book[],
+  kept: visitorId ? [...(memoryKeeps.get(visitorId) ?? [])] : [],
+});
+
 export async function getLibrary(visitorId?: string): Promise<{ books: Book[]; kept: string[] }> {
+  if (!hasDatabase) return memoryLibrary(visitorId);
   try {
     await ensureSeeded();
     const [rows, mine] = await Promise.all([
-      db.select().from(books).orderBy(asc(books.position)),
-      visitorId ? db.select({ id: keeps.bookId }).from(keeps).where(eq(keeps.visitorId, visitorId)) : [],
+      db!.select().from(books).orderBy(asc(books.position)),
+      visitorId ? db!.select({ id: keeps.bookId }).from(keeps).where(eq(keeps.visitorId, visitorId)) : [],
     ]);
     // Atlas tiles are indexed by catalogue order, so ignore rows the atlas does not contain.
     const known = new Set(seedRows.map((b) => b.id));
@@ -61,6 +81,6 @@ export async function getLibrary(visitorId?: string): Promise<{ books: Book[]; k
     };
   } catch (e) {
     console.error("Library database unavailable, serving the bundled catalogue", e);
-    return { books: catalogue as Book[], kept: [] };
+    return memoryLibrary(visitorId);
   }
 }
