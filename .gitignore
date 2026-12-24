@@ -1,12 +1,4 @@
 node_modules/
-.next/
-next-env.d.ts
-.env
-.env.*
-
-# Source photo folders: the web-ready copies live in public/library
-25th dec night/
-25th december Day/
-
-# build info
-tsconfig.tsbuildinfo
+dist/
+.DS_Store
+.source-covers/
