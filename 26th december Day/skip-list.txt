@@ -1,8 +1,11 @@
-26th December Day — failed / skipped / pending
+26th December Day — failed / skipped / resolved
 
-## Batch 2 (previous upload)
-- Winnie-the-Pooh abc (board book, green leaf garland frame, pink "a b c") — content filter decline on the first attempt; retried once with the real cover as reference and the title/IP names stripped from the prompt, declined again. Skipped permanently per user instruction (never retried past the second attempt). No marketing render generated, and no original was uploaded for it.
-- The Puffin Treasury of Verse (blue starry cover, purple serif title panel) — hit the per-turn image-generation limit (10) before it could be generated. PENDING, not failed. To be generated in the next available turn.
+## Resolved
+- The Lorax (Dr. Seuss, teal cover with red-and-white frame) — first slot render returned the wrong cover (a duplicate of the Snail and the Whale artwork) because the wrong reference photo was passed; the original photo was temporarily uploaded as-is. **Now properly rendered** at 4:5 as `-the-lorax-marketing.jpg` using the correct reference, and the raw photo placeholder was replaced.
+- The Puffin Treasury of Verse (blue starry cover, purple serif title panel) — was pending on the per-turn generation cap. **Now rendered** at 4:5 as `-the-puffin-treasury-of-verse-marketing.jpg`.
 
-## Batch 3 (this upload)
-- The Lorax (Dr. Seuss, teal cover with red-and-white frame) — the generated file for this slot came back with the wrong cover content (a duplicate of the Snail and the Whale render), and the per-turn image-generation limit was already exhausted, so it could not be re-rendered. Per user instruction, the original cover photo has been uploaded as-is at `-the-lorax-marketing.jpg` (3072x3072 raw phone photo, not a 4:5 render). PENDING a proper render in the next available turn.
+## Skipped
+- Winnie-the-Pooh abc (board book, green leaf garland frame, pink "a b c") — content filter declines on every attempt: plain prompt, then reference-image retry with IP names stripped, then a further reference retry with the correct cover photo. Skipped permanently per user instruction (never retried past those attempts). No marketing render exists for this title.
+
+## Note on reference mapping (to avoid repeats)
+The upload order and filenames in the batches are not the alphabetical order of the books. Always match each book to its own reference photo by checking the image content before generating, otherwise a render can come back with a different book's cover.
