@@ -1,0 +1,7 @@
+# Optional production tools only. Use Python 3.11 and install FFmpeg separately.
+bpy==4.3.0
+numpy==1.26.4
+scipy==1.17.1
+Pillow==13.0.0
+opencv-python-headless==4.10.0.84
+fonttools[woff]==4.69.1

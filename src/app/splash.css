@@ -1,0 +1,149 @@
+@import "../art/cinema-title.css";
+@import "../art/cinema-wide-cover.css";
+@import "../art/cinema-wide-leaf.css";
+@import "../art/cinema-wide-town.css";
+@import "../art/cinema-portrait-cover.css";
+@import "../art/cinema-portrait-leaf.css";
+@import "../art/cinema-portrait-town.css";
+
+/* The player takes up the entire visual viewport. It uses actual cast letters
+   and a separate portrait composition, so neither text nor book is stretched. */
+html:has(.cinematic), body:has(.cinematic) { overflow: hidden; overscroll-behavior: none; }
+.cinematic {
+  --bg: var(--cinema-wide-cover);
+  --leaf: var(--cinema-wide-leaf);
+  --town: var(--cinema-wide-town);
+  --edge: clamp(24px, 3.8vw, 82px);
+  --controls-h: clamp(46px, 5.6svh, 58px);
+  position: fixed; inset: 0; overflow: hidden; isolation: isolate; z-index: 100;
+  background: #071630; color: #fff5db; pointer-events: auto; user-select: none;
+  font-family: var(--text); touch-action: manipulation;
+}
+.app .cinematic:focus { outline: 0; }
+/* Keep the page prepared but do not paint moving objects or filters under the
+   movie. Handoff makes it visible again before the first frame of the dissolve. */
+.app:has(> .cinematic:not([data-phase="handoff"])) > :is(.world,.page) { visibility: hidden; transition: none; }
+.app:has(> .cinematic:not([data-phase="handoff"])) > :is(.world,.page) * { animation-play-state: paused; transition: none; }
+.cinematic[data-playing] :is(.film-still, .film-glints) { visibility: hidden; }
+.film-screen, .film-screen::before, .film-screen::after, .film-cut, .film-video, .film-still, .film-glints, .film-dissolve { position: absolute; inset: 0; pointer-events: none; }
+.film-screen { overflow: hidden; }
+.film-cut { max-width: 178dvh; margin: auto; }
+.film-still { background-position: center; background-size: cover; background-repeat: no-repeat; }
+.still-arrival { background-image: var(--bg); }
+.still-turn { background-image: var(--leaf); opacity: 0; }
+.still-reveal { background-image: var(--town); opacity: 0; }
+.film-video { display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.cinematic[data-playing] .film-video { opacity: 1; }
+.film-video::-webkit-media-controls { display: none !important; }
+.film-screen::after {
+  content: ""; background: radial-gradient(ellipse 68% 80% at 50% 53%, transparent 52%, rgba(1,6,22,.38) 100%), linear-gradient(180deg,#0207182e,transparent 25%,transparent 80%,#040c237d);
+}
+.cinematic[data-running] .still-arrival { animation: plate-drift var(--duration) ease both; }
+.cinematic[data-running] .still-turn { animation: plate-leaf var(--duration) ease both,plate-drift var(--duration) ease both; }
+.cinematic[data-running] .still-reveal { animation: plate-town var(--duration) ease both; }
+@keyframes plate-drift { 0% { transform: scale(1); } 25% { transform: scale(1.065) translateY(-.5%); } 62% { transform: scale(1.01); } 100% { transform: scale(1.045); } }
+@keyframes plate-leaf { 0%,21% { opacity: 0; } 29%,52% { opacity: 1; } 60%,100% { opacity: 0; } }
+@keyframes plate-town { 0%,50% { opacity: 0; transform: scale(1.085); } 61%,100% { opacity: 1; transform: scale(1); } }
+.film-glints { z-index: 1; }
+.film-glints i { position: absolute; aspect-ratio: 1; background-color: #fff5c0; border-radius: 50%; box-shadow: 0 0 5px #fff8ac,0 0 13px 4px #fa923b85; animation: firelight ease-in-out alternate infinite; }
+.film-glints i:nth-child(5n+1) { border-radius: 0; clip-path: polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%); }
+@keyframes firelight { 0% { opacity: 0; transform: translate(-10px,4vh) scale(.55); } 45% { opacity: .94; } 100% { opacity: .08; transform: translate(7px,-7vh) scale(.86); } }
+
+/* Film title: lights on the extruded metal, and two live 3D constellations. */
+.film-heading {
+  position: absolute; top: 11.55%; left: 50%; width: min(60vw, 73svh); transform: translate(-50%,-50%);
+  aspect-ratio: 2157 / 302; perspective: 1200px; pointer-events: none;
+}
+.film-emblem { position: absolute; inset: 0; transform-style: preserve-3d; animation: logotype-cast 1s cubic-bezier(.2,.76,.18,1.08) both; }
+.film-letters { position: absolute; inset: 0; background: var(--cinema-title) no-repeat center/contain; filter: drop-shadow(0 3px 2px #170a02af) drop-shadow(0 8px 14px #02091aab); }
+.film-sheen { position: absolute; inset: 0; mask: var(--cinema-title) no-repeat center/contain; overflow: hidden; }
+.film-sheen::after {
+  content: ''; position: absolute; inset: 0; background: linear-gradient(110deg,transparent 31%,#fffbd178 45%,#fffbe5e6 50%,#fff4b44a 56%,transparent 69%);
+  animation: logotype-sheen 1.65s .2s ease-in-out both;
+}
+.film-ornaments { position: absolute; left: -23%; top: -58%; width: 146%; height: 216%; }
+@keyframes logotype-cast { 0% { transform: translate3d(0,-7%,-68px) rotateX(8deg) scale(.975); } 100% { transform: none; } }
+@keyframes logotype-sheen { from { transform: translateX(-85%); } to { transform: translateX(85%); } }
+
+/* Real five-second running time. No loading messages; playback is never a
+   gate on a network request and can be skipped even before the first frame. */
+.film-controls {
+  position: absolute; inset-inline: max(var(--edge), env(safe-area-inset-left)) max(var(--edge), env(safe-area-inset-right));
+  bottom: max(4.6svh, 18px, calc(env(safe-area-inset-bottom) + 12px)); height: var(--controls-h);
+  display: flex; align-items: center; z-index: 2;
+}
+.film-key {
+  display: inline-flex; align-items: center; justify-content: center; color: #fff5db; white-space: nowrap;
+  height: 100%; border-radius: 99px; background: linear-gradient(150deg,#ffffff13,transparent 84%), #0b132795;
+  border: 1px solid #ffe3a956; box-shadow: inset 0 1px #fff5d91c,0 4px 14px #01081754;
+  transition: background .25s,transform .28s var(--out),border-color .28s;
+}
+.splash-skip { margin-left: auto; gap: .64rem; padding-inline: 1.38em 1.17em; font-size: clamp(.94rem,1.1vw,1.05rem); line-height: 1; font-weight: 580; letter-spacing: .012em; }
+.splash-skip svg { color: #ffdb92; width: 1.04em; height: auto; transition: transform .28s var(--out); }
+.film-sound { width: var(--controls-h); flex: 0 0 auto; }
+@media (hover:hover) {
+  .film-key:hover { transform: translateY(-2px); border-color: #ffe5a9b8; background-color: #59432c9c; }
+  .splash-skip:hover svg { transform: translateX(3px); }
+}
+.film-key:active { transform: scale(.96); }
+.app .cinematic .film-key:focus-visible { outline: 2px solid #ffda85; outline-offset: 4px; }
+.film-rail { position: absolute; left: 50%; top: 50%; width: clamp(170px, 24vw, 396px); display: flex; align-items: center; gap: .82rem; transform: translate(-50%,-50%); pointer-events: none; }
+.rail-tip { flex: none; display: block; width: 7px; height: 7px; background: linear-gradient(135deg,#ffefb9,#edab59); box-shadow: 0 0 8px #ffa32880; transform: rotate(45deg); }
+.film-track { position: relative; display: block; height: 3px; flex: 1; background: #fff3d63b; border-radius: 4px; box-shadow: 0 1px 3px #0008; }
+.film-fill { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg,#f4ae46,#ffeab0); transform: scaleX(0); transform-origin: left center; box-shadow: 0 0 10px #ffbf509c; }
+.film-cursor { position: absolute; inset: 0; transform: translateX(-100%); }
+.cinematic[data-running] .film-fill { animation: trace-progress var(--duration) linear forwards; }
+.cinematic[data-running] .film-cursor { animation: trace-comet var(--duration) linear forwards; }
+@keyframes trace-progress { to { transform: scaleX(1); } }
+@keyframes trace-comet { to { transform: translateX(0); } }
+.film-star { width: 29px; height: 29px; position: absolute; left: 100%; top: 50%; transform: translate(-50%,-50%); }
+.film-star::before, .film-star::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center,#fff3aacc, #ffa8265e 28%,transparent 70%); }
+.film-star::after { inset: 3px; background: #fffdcc; clip-path: polygon(50% 0,58% 37%,100% 50%,58% 63%,50% 100%,42% 63%,0 50%,42% 37%); }
+.film-dissolve { z-index: 3; background: radial-gradient(ellipse 56% 74% at 50% 60%, #fff4ca94, #ffb55d35 35%, transparent 76%); opacity: 0; pointer-events: none; }
+.cinematic[data-running] { animation: film-cut-out var(--duration) linear both; }
+.cinematic[data-running] .film-dissolve { animation: film-gate var(--duration) ease-in-out both; }
+@keyframes film-gate { 0%,90% { opacity: 0; transform: scale(.42); } 95% { opacity: .95; } 100% { opacity: .1; transform: scale(1.35); } }
+@keyframes film-cut-out { 0%,92% { opacity: 1; } 96% { opacity: .76; } 100% { opacity: 0; } }
+.cinematic[data-phase="handoff"] .film-emblem { transition: opacity .34s; opacity: 0; }
+
+/* Keep the unmodified camera aspect ratio in the middle at every size. On
+   ultrawide or extra-tall displays we extend the defocused set at the edges. */
+@media (min-aspect-ratio: 16/9), (max-aspect-ratio: 9/16) {
+  .film-screen::before { content: ''; background: var(--bg) no-repeat center / cover; filter: blur(18px) brightness(.65); transform: scale(1.15); }
+}
+@media (min-aspect-ratio: 16/9) { .film-cut { mask-image: linear-gradient(90deg, transparent,#000 7%,#000 93%,transparent); } }
+@media (max-aspect-ratio: 1/1) {
+  .cinematic { --bg: var(--cinema-portrait-cover); --leaf: var(--cinema-portrait-leaf); --town: var(--cinema-portrait-town); }
+  .film-cut { max-height: 181vw; }
+  .film-heading { top: 15.25%; width: min(74vw,64svh); }
+  .film-ornaments { left: -20%; width: 140%; }
+}
+@media (max-aspect-ratio: 9/16) { .film-cut { mask-image: linear-gradient(transparent,#000 9%,#000 91%,transparent); } }
+@media (max-width: 700px) {
+  .cinematic { --controls-h: 44px; --edge: 5.3vw; }
+  .film-controls { bottom: max(4.8svh,calc(env(safe-area-inset-bottom) + 14px)); }
+  .splash-skip { font-size: .925rem; gap: .38rem; padding-inline: 1rem .88rem; }
+  .film-rail { min-width: 0; width: min(38vw,202px,calc(100% - 190px)); left: calc(50% - 36px); gap: .6rem; }
+  .rail-tip { width: 5px; height: 5px; }
+  .film-star { width: 22px; height: 22px; }
+}
+@media (max-width: 300px) { .film-rail { display: none; } }
+@media (min-aspect-ratio: 4/5) and (max-aspect-ratio: 1/1) { .film-heading { top: 11.25%; width: 61vw; } }
+@media (max-height: 410px) and (orientation:landscape) {
+  .film-controls .film-rail { transform: translate(-50%,2px); }
+}
+@media (max-height:525px) and (orientation:landscape) {
+  .cinematic { --controls-h: 42px; }
+  .film-heading { width: min(56vw,72svh); }
+  .film-controls { bottom: max(3.4svh,env(safe-area-inset-bottom)); }
+  .splash-skip { font-size: .865rem; }
+}
+@media (prefers-reduced-motion: reduce) { .cinematic[data-auto="true"] { display: none; } }
+
+/* Direct render files are available on the development preview only. */
+.edition-films { border-top: 1px solid #d8efff2b; margin-top: 1.4rem; padding-top: .68rem; display: flex; align-items: center; gap: 1rem; font-size: .925rem; }
+.edition-films span { font-weight: 600; margin-right:auto; }
+.edition-films a { display: inline-flex; align-items: center; gap: .27rem; color: #ffda89; min-height: 40px; text-decoration: underline; text-underline-offset: 3px; }
+.edition-films a:hover { color: #fff; }
+.edition-films .ico { width: .96rem; }
+@media (max-width:390px) { .edition-films { gap: .65rem; font-size: .86rem; } .edition-films .ico { display: none; } }
