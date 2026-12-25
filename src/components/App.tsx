@@ -247,10 +247,7 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
                   <Icon name="cube" /><span>3D</span>
                 </Btn>
               )}
-              <Btn variant="plate" size="sm" className="calm" pressed={calm} aria-label={calm ? "Play motion" : "Pause motion"}
-                onClick={() => { const next = !calm; saveSetting("calm", next ? "1" : "0"); setCalm(next); }}>
-                <Icon name={calm ? "play" : "pause"} /><span className="wide-only">{calm ? "Play motion" : "Pause motion"}</span>
-              </Btn>
+              <LatestFolder onNote={setNote} compact />
             </div>
           </header>
           <main>
@@ -260,7 +257,6 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
                 <div className="hero-description">
                   <p>Catch a cover in flight or browse all {books.length} picture books on the day and night shelves.</p>
                   <div className="actions">
-                    <LatestFolder onNote={setNote} />
                     <Btn size="lg" className="explore-key" onClick={() => go("library")}>Browse library<Icon name="right" /></Btn>
                     {releases ? <WebsiteFiles releases={releases} count={books.length} /> : <Btn variant="plate" size="lg" className="site-download" onClick={() => pick(books[Math.floor(Math.random() * books.length)])}><Icon name="shuffle" />Surprise me</Btn>}
                   </div>

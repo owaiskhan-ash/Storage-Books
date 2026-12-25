@@ -1,14 +1,14 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Btn, Icon } from "./Btn";
-import { fetchLatestFolder, fileUrl, type DatedFolder } from "@/lib/latest-folder";
+import { fetchLatestFolder, fileUrl, formatBytes, type DatedFolder } from "@/lib/latest-folder";
 
 /**
  * The newest dated folder in the repository, offered as one ZIP at the top of
  * the page. It stays hidden when the tree cannot be read (offline copies), so
  * the library itself never depends on it.
  */
-export function LatestFolder({ onNote }: { onNote: (message: string) => void }) {
+export function LatestFolder({ onNote, compact = false }: { onNote: (message: string) => void; compact?: boolean }) {
   const [folder, setFolder] = useState<DatedFolder | null>(null);
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(0);
@@ -66,10 +66,12 @@ export function LatestFolder({ onNote }: { onNote: (message: string) => void }) 
 
   if (!folder) return null;
   return (
-    <Btn size="lg" className="latest-folder" disabled={busy} onClick={save}
-      title={`Download every file in "${folder.name}" (${folder.images} images)`}>
+    <Btn size={compact ? "sm" : "lg"} className="latest-folder" disabled={busy} onClick={save}
+      title={`Download every file in "${folder.name}" (${folder.images} images, ${formatBytes(folder.bytes)})`}>
       <Icon name="download" />
-      {busy ? `Packing ${done}/${folder.files.length}` : `Download latest folder (${folder.label})`}
+      {busy ? `Packing ${done}/${folder.files.length}`
+        : compact ? <>Download <span className="wide-only">latest folder (</span>{folder.label}<span className="wide-only">)</span></>
+          : `Download latest folder (${folder.label})`}
     </Btn>
   );
 }
