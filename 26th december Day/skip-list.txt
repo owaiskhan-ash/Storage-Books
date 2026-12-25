@@ -1,7 +1,8 @@
-26th December Day — failed / skipped
+26th December Day — failed / skipped / pending
 
-- Winnie-the-Pooh abc (board book, cover framed with green leaf garland, pink "a b c") — marketing-image generation declined by content filter on the first attempt; retried once with the real cover as reference and the title/IP names stripped from the prompt, declined again. Skipped permanently per user instruction (never retried past the second attempt). No marketing render generated.
+## Batch 2 (previous upload)
+- Winnie-the-Pooh abc (board book, green leaf garland frame, pink "a b c") — content filter decline on the first attempt; retried once with the real cover as reference and the title/IP names stripped from the prompt, declined again. Skipped permanently per user instruction (never retried past the second attempt). No marketing render generated, and no original was uploaded for it.
+- The Puffin Treasury of Verse (blue starry cover, purple serif title panel) — hit the per-turn image-generation limit (10) before it could be generated. PENDING, not failed. To be generated in the next available turn.
 
-Pending, not failed:
-
-- The Puffin Treasury of Verse (blue starry cover, purple serif title panel) — hit the per-turn image-generation limit before it could be generated. To be generated in the next turn; do not count as a failure.
+## Batch 3 (this upload)
+- The Lorax (Dr. Seuss, teal cover with red-and-white frame) — the generated file for this slot came back with the wrong cover content (a duplicate of the Snail and the Whale render), and the per-turn image-generation limit was already exhausted, so it could not be re-rendered. Per user instruction, the original cover photo has been uploaded as-is at `-the-lorax-marketing.jpg` (3072x3072 raw phone photo, not a 4:5 render). PENDING a proper render in the next available turn.
