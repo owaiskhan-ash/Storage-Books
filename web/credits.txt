@@ -1247,7 +1247,7 @@ SOFTWARE.
 
 ---
 
-scheduler 0.27.0 · MIT
+scheduler 0.28.0 · MIT
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.

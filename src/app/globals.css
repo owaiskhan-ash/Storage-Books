@@ -121,6 +121,11 @@ button:disabled { cursor: default; }
 .pin p { max-width: min(37ch,38vw); margin-top: 1.65rem; font-size: clamp(1.1rem,1.5vw,1.4rem); line-height: 1.5; color: var(--text-ink); text-wrap: balance; }
 .explore-key .ico { stroke-width: 2.5; width: 1.32em; height: 1.32em; transition: translate .35s var(--out); }
 .explore-key:hover .ico { translate: 3px 0; }
+/* The newest dated folder, offered as one ZIP at the top of the page. */
+.latest-folder .b3 { --face: linear-gradient(175deg,#c6f6b4,#6bcb74 88%); --edge: #2c7d46; --back: #14401f; --label: #07240f; }
+.latest-folder .b3-face { box-shadow: inset 0 1px 1px 1px #eaffdf9f, inset 0 -3px 6px #2f7d3d3c; }
+@media (hover: hover) { .latest-folder .b3:not(:disabled):hover .b3-back { box-shadow: 0 18px 34px -9px #63c96f7a; } }
+.latest-folder .ico { stroke-width: 2.4; }
 .site-download .b3.plate { --face: linear-gradient(160deg,#264a67,#143350); --edge: #0a233a; --back: #041429; }
 .journey { position: absolute; bottom: clamp(20px,4vh,62px); left: var(--page-pad); display: inline-flex; align-items: center; min-height: 44px; gap: .8rem; color: #d6e8f8; text-transform: uppercase; font: 600 .74rem/1.2 var(--text); letter-spacing: .15em; }
 .scroll-wheel { position: relative; display: inline-block; width: 19px; height: 29px; border: 1.6px solid #b0ccdfc7; border-radius: 14px; }

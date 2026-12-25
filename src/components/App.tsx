@@ -10,6 +10,7 @@ import { Shelf, type Filter } from "./Shelf";
 import { useKeeps } from "./useKeeps";
 import { WebsiteFiles } from "./WebsiteFiles";
 import { BookMark, IllustratedStage, PaperViewer } from "./IllustratedStage";
+import { LatestFolder } from "./LatestFolder";
 
 const World = lazy(() => import("./scene/World"));
 const CHAPTERS = [
@@ -259,6 +260,7 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
                 <div className="hero-description">
                   <p>Catch a cover in flight or browse all {books.length} picture books on the day and night shelves.</p>
                   <div className="actions">
+                    <LatestFolder onNote={setNote} />
                     <Btn size="lg" className="explore-key" onClick={() => go("library")}>Browse library<Icon name="right" /></Btn>
                     {releases ? <WebsiteFiles releases={releases} count={books.length} /> : <Btn variant="plate" size="lg" className="site-download" onClick={() => pick(books[Math.floor(Math.random() * books.length)])}><Icon name="shuffle" />Surprise me</Btn>}
                   </div>

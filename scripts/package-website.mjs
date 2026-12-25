@@ -24,9 +24,9 @@ const approvedSources = [
   'original-repo/README.md', 'public/library/manifest.json', 'src/standalone.tsx', 'src/data/library.json',
   'src/app/layout.tsx', 'src/app/page.tsx', 'src/app/globals.css', 'src/app/stages.css',
   'src/app/api/health/route.ts', 'src/app/api/keeps/route.ts', 'src/db/index.ts', 'src/db/schema.ts',
-  ...['library','world','types','media','zip'].map(x=>`src/lib/${x}.ts`),
+  ...['library','world','types','media','zip','latest-folder'].map(x=>`src/lib/${x}.ts`),
   ...['dusk','night','day'].map(x=>`src/art/${x}.css`),
-  ...['App.tsx','Btn.tsx','Shelf.tsx','WebsiteFiles.tsx','useKeeps.ts','IllustratedStage.tsx'].map(x=>`src/components/${x}`),
+  ...['App.tsx','Btn.tsx','Shelf.tsx','WebsiteFiles.tsx','useKeeps.ts','IllustratedStage.tsx','LatestFolder.tsx'].map(x=>`src/components/${x}`),
   ...['Books.tsx','GiantBook.tsx','Paper.tsx','Viewer.tsx','World.tsx','bookArt.ts','bookMaterial.ts'].map(x=>`src/components/scene/${x}`),
 ];
 
