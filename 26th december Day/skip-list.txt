@@ -11,4 +11,7 @@
 The upload order and filenames in the batches are not the alphabetical order of the books. Always match each book to its own reference photo by checking the image content before generating, otherwise a render can come back with a different book's cover.
 
 ## Batch 4
-- 101 Dalmatians (Disney, sky-blue cover, nine spotted dogs and two people on a red armchair) — content filter decline on the first attempt. Per user instruction the **original cover photo is uploaded as-is** at `-101-dalmatians-marketing.jpg` (3072x3072 raw phone photo, not a 4:5 render). The per-turn generation limit was already spent so the single allowed retry could not run; retry is PENDING for the next turn.
+- 101 Dalmatians (Disney, sky-blue cover, nine spotted dogs and two people on a red armchair) — content filter decline on the first attempt. Per user instruction the **original cover photo is uploaded as-is** at `-101-dalmatians-marketing.jpg` (3072x3072 raw phone photo, not a 4:5 render). Retried once with the real cover as reference and all names stripped from the prompt — declined again. Now permanently skipped per user instruction; the original photo stays in place as-is.
+
+## Batch 5
+- Animals — A first words carry-along book (Learn & Go!, Rebecca Weerasekera) — rendered fine at 4:5 as `-animals-first-words-carry-along-marketing.jpg`; shaped handle and die-cut window preserved. No failures.
