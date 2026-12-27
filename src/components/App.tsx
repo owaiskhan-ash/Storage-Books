@@ -261,7 +261,10 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
                 <div className="hero-description">
                   <p>Catch a cover in flight or browse all {books.length} picture books on the day and night shelves.</p>
                   <div className="actions">
-                    <BtnLink size="lg" variant="primary" className="dec28-download" href="/api/download/28th-december-day" download="28th-december-day.zip"><Icon name="download" />Download 28th December Day</BtnLink>
+                    <div className="dec28-downloads">
+                      <BtnLink size="lg" variant="primary" className="dec28-download" href="/api/download/28th-december-day" download="28th-december-day.zip"><Icon name="download" />Download 28th December Day</BtnLink>
+                      <BtnLink size="lg" variant="plate" className="dec28-download dec28-night-download" href="/api/download/28th-december-night" download="28th-december-night.zip"><Icon name="download" />Download 28th December Night</BtnLink>
+                    </div>
                     <Btn size="lg" className="explore-key" onClick={() => go("library")}>Browse library<Icon name="right" /></Btn>
                     {releases ? <WebsiteFiles releases={releases} count={books.length} /> : <Btn variant="plate" size="lg" className="site-download" onClick={() => pick(books[Math.floor(Math.random() * books.length)])}><Icon name="shuffle" />Surprise me</Btn>}
                   </div>
