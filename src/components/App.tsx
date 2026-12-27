@@ -10,7 +10,6 @@ import { Shelf, type Filter } from "./Shelf";
 import { useKeeps } from "./useKeeps";
 import { WebsiteFiles } from "./WebsiteFiles";
 import { BookMark, IllustratedStage, PaperViewer } from "./IllustratedStage";
-import Splash from "./Splash";
 
 const World = lazy(() => import("./scene/World"));
 const CHAPTERS = [
@@ -85,21 +84,6 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
 }) {
   const [engine, setEngine] = useState<Renderer>("checking");
   const [ready, setReady] = useState(false);
-  // Identical initial markup on the server and client. Motion preferences are
-  // checked before playback so the library never flashes before the film.
-  const [opening, setOpening] = useState<"first" | "replay" | null>("first");
-  const splash = opening !== null;
-  const replayFocus = useRef<HTMLElement | null>(null);
-  const replayIntro = () => {
-    replayFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-    setOpening("replay");
-  };
-  const dismissIntro = useCallback(() => {
-    setOpening(null);
-    const target = replayFocus.current;
-    replayFocus.current = null;
-    if (target) requestAnimationFrame(() => target.focus({preventScroll: true}));
-  }, []);
   const [economy, setEconomy] = useState(false);
   const [sky, setSky] = useState<Sky>("dusk");
   const [chapter, setChapter] = useState<Chapter>("top");
@@ -134,13 +118,11 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
     window.addEventListener("pointermove", move, { passive: true });
     return () => { cancelAnimationFrame(init); window.removeEventListener("pointermove", move); };
   }, []);
-  // Start GPU work only once the introductory shot has left the screen.
-  // On a replay keep the existing scene and pause its render loop instead.
   useEffect(() => {
-    if (splash || engine !== "checking") return;
+    if (engine !== "checking") return;
     const frame = requestAnimationFrame(() => setEngine(renderer(calm, setEconomy)));
     return () => cancelAnimationFrame(frame);
-  }, [splash, engine, calm]);
+  }, [engine, calm]);
   useEffect(() => { world.motion = calm ? 0 : 1; }, [calm]);
   useEffect(() => {
     document.body.style.cursor = hover ? "pointer" : "";
@@ -242,25 +224,24 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
     <MotionConfig reducedMotion={calm ? "always" : "never"}>
       <div className="app" data-sky={live ? sky : illustratedSky} data-chapter={chapter} data-renderer={live ? "webgl" : "paper"}
         data-calm={calm || undefined} data-viewing={viewing ? "" : undefined}>
-        <div className="world" ref={stage} inert={splash || !!viewing}>
+        <div className="world" ref={stage} inert={!!viewing}>
           <IllustratedStage books={books} scene={illustratedSky} enabled={!isLibrary && !viewing && !live} pick={pick} />
           {engine === "webgl" && (
             <div className="webgl-world" aria-hidden="true">
               <SceneBoundary onFail={fail}>
                 <Suspense fallback={null}>
-                  <World economy={economy} paused={splash} books={books} viewing={viewing?.book ?? null} coverOpen={coverOpen} onPick={pick} onHover={setHover} onSky={setSky} onReady={onReady} onLost={fail} />
+                  <World economy={economy} paused={false} books={books} viewing={viewing?.book ?? null} coverOpen={coverOpen} onPick={pick} onHover={setHover} onSky={setSky} onReady={onReady} onLost={fail} />
                 </Suspense>
               </SceneBoundary>
             </div>
           )}
         </div>
-        <div className="page" inert={!!viewing || splash}>
+        <div className="page" inert={!!viewing}>
           <a className="skip" href="#library">Skip to the books</a>
           <header className="bar">
             <button type="button" className="brand" onClick={() => go("top")} aria-label="Book Storage home"><BookMark />Book Storage</button>
             <nav className="nav" aria-label="Chapters">{tabs(false)}</nav>
             <div className="display-tools">
-              <Btn variant="plate" size="sm" className="intro-key" aria-label="Replay opening" title="Replay the five-second opening" onClick={replayIntro}><Icon name="replay" /></Btn>
               {engine !== "unavailable" && (
                 <Btn variant="plate" size="sm" className={`render-key ${engine === "webgl" && !ready ? "initializing" : ""}`} pressed={engine === "webgl"}
                   title={engine === "webgl" ? "Switch to illustrated view" : "Play the full 3D scene"} aria-label="3D view" onClick={toggleEngine}>
@@ -280,6 +261,7 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
                 <div className="hero-description">
                   <p>Catch a cover in flight or browse all {books.length} picture books on the day and night shelves.</p>
                   <div className="actions">
+                    <BtnLink size="lg" variant="primary" className="dec28-download" href="/api/download/28th-december-day" download="28th-december-day.zip"><Icon name="download" />Download 28th December Day</BtnLink>
                     <Btn size="lg" className="explore-key" onClick={() => go("library")}>Browse library<Icon name="right" /></Btn>
                     {releases ? <WebsiteFiles releases={releases} count={books.length} /> : <Btn variant="plate" size="lg" className="site-download" onClick={() => pick(books[Math.floor(Math.random() * books.length)])}><Icon name="shuffle" />Surprise me</Btn>}
                   </div>
@@ -294,14 +276,12 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
               <Shelf key={shelfKey} books={books} kept={kept} filter={filter} setFilter={setFilter} onOpen={open} onKeep={keep} onZip={makeZip} zipLabel={zip} />
               <div className="shelf-end">
                 <Btn variant="plate" size="sm" onClick={() => go("top")}><Icon name="book" />Back to the cover</Btn>
-                <Btn variant="plate" size="sm" onClick={replayIntro}><Icon name="replay" />Replay intro</Btn>
               </div>
             </section>
           </main>
           <nav className="dock" aria-label="Jump to a chapter"><div className="dock-inner">{tabs(true)}</div></nav>
         </div>
-        <div ref={tag} className="tag" data-on={hover && !viewing && !splash ? "" : undefined} aria-hidden="true"><span>{hover?.title}</span></div>
-        {splash && <Splash replay={opening === "replay"} onDone={dismissIntro} />}
+        <div ref={tag} className="tag" data-on={hover && !viewing ? "" : undefined} aria-hidden="true"><span>{hover?.title}</span></div>
         <AnimatePresence>
           {viewing && (
             <Reader key="reader" book={viewing.book} list={viewing.list} flat={!live} kept={kept.has(viewing.book.id)} coverOpen={coverOpen}

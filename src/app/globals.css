@@ -1,6 +1,5 @@
 @import "tailwindcss" source("..");
 @import "./stages.css";
-@import "./splash.css";
 
 @property --h { syntax: "<length>"; inherits: true; initial-value: 8px; }
 @property --rx { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
@@ -95,9 +94,6 @@ button:disabled { cursor: default; }
 .display-tools .b3 { --h: 5px; --face: linear-gradient(#243d54e8,#122c42df); font-size: .925rem; padding-inline: 1rem; }
 .display-tools .b3-label { gap: .4rem; }
 .display-tools .render-key .b3 { padding-inline: .87rem; }
-.display-tools .intro-key .b3.sm { min-height: 44px; width: 44px; padding-inline: 0; }
-.display-tools .intro-key .ico { width: 18px; height: 18px; transition: rotate .5s var(--out); }
-@media (hover:hover) { .display-tools .intro-key:hover .ico { rotate: -55deg; } }
 .display-tools .render-key .b3[aria-pressed="true"] { --label: #ffdb75; }
 .initializing .ico { animation: turn-cube 1.4s linear infinite; }
 @keyframes turn-cube { to { transform: rotateY(360deg); } }
@@ -125,6 +121,8 @@ button:disabled { cursor: default; }
 .pin p { max-width: min(37ch,38vw); margin-top: 1.65rem; font-size: clamp(1.1rem,1.5vw,1.4rem); line-height: 1.5; color: var(--text-ink); text-wrap: balance; }
 .explore-key .ico { stroke-width: 2.5; width: 1.32em; height: 1.32em; transition: translate .35s var(--out); }
 .explore-key:hover .ico { translate: 3px 0; }
+.dec28-download .b3.lg { min-height: 68px; padding-inline: 2.2rem; font-size: clamp(1.05rem,1.4vw,1.3rem); --h: 12px; }
+.dec28-download .ico { stroke-width: 2.5; width: 1.32em; height: 1.32em; }
 .site-download .b3.plate { --face: linear-gradient(160deg,#264a67,#143350); --edge: #0a233a; --back: #041429; }
 .journey { position: absolute; bottom: clamp(20px,4vh,62px); left: var(--page-pad); display: inline-flex; align-items: center; min-height: 44px; gap: .8rem; color: #d6e8f8; text-transform: uppercase; font: 600 .74rem/1.2 var(--text); letter-spacing: .15em; }
 .scroll-wheel { position: relative; display: inline-block; width: 19px; height: 29px; border: 1.6px solid #b0ccdfc7; border-radius: 14px; }
