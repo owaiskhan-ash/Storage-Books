@@ -1,4 +1,4 @@
 28th December Day - failed / uploaded as-is
 
-- IMG20261217105654 - marketing-image generation declined by the content filter on the first attempt and again on the single retry (IP names stripped). Per user instruction, the original cover photo was uploaded as-is at `-IMG20261217105654-marketing.jpg` (not a generated marketing render).
-- IMG20261217105811 - marketing-image generation declined by the content filter on the first attempt; the single retry could not run because the per-turn image limit (10) was reached. Per user instruction, the original cover photo was uploaded as-is at `-IMG20261217105811-marketing.jpg` (not a generated marketing render). May be retried in a later turn.
+- IMG20261217105654 - marketing-image generation declined by the content filter on the first attempt and again on the single retry (IP names stripped). Skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-IMG20261217105654-marketing.jpg` (not a generated marketing render).
+- IMG20261217105811 - marketing-image generation declined by the content filter on the first attempt; the retry (IP names stripped) was also declined. Skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-IMG20261217105811-marketing.jpg` (not a generated marketing render).
