@@ -14,10 +14,11 @@ export default function config(phase: string): NextConfig {
   }
   return {
     poweredByHeader: false,
-    // The 28th December Day download endpoint reads that folder at request
-    // time; without this, serverless tracing would leave it out of the bundle.
+    // The day and night download endpoints read their folders at request time;
+    // without this, serverless tracing would leave them out of the bundle.
     outputFileTracingIncludes: {
       "/api/download/28th-december-day": ["28th december Day/**/*"],
+      "/api/download/28th-december-night": ["28th december Night/**/*"],
     },
     env: {
       NEXT_PUBLIC_BOOK_FILM: ["wide", "portrait"].every(file => existsSync(`public/splash/${file}.mp4`)) ? "on" : "off",

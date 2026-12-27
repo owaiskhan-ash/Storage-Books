@@ -123,6 +123,8 @@ button:disabled { cursor: default; }
 .explore-key:hover .ico { translate: 3px 0; }
 .dec28-download .b3.lg { min-height: 68px; padding-inline: 2.2rem; font-size: clamp(1.05rem,1.4vw,1.3rem); --h: 12px; }
 .dec28-download .ico { stroke-width: 2.5; width: 1.32em; height: 1.32em; }
+.dec28-downloads { display: grid; gap: .85rem; }
+.dec28-downloads .b3w,.dec28-downloads .b3 { width: 100%; }
 .site-download .b3.plate { --face: linear-gradient(160deg,#264a67,#143350); --edge: #0a233a; --back: #041429; }
 .journey { position: absolute; bottom: clamp(20px,4vh,62px); left: var(--page-pad); display: inline-flex; align-items: center; min-height: 44px; gap: .8rem; color: #d6e8f8; text-transform: uppercase; font: 600 .74rem/1.2 var(--text); letter-spacing: .15em; }
 .scroll-wheel { position: relative; display: inline-block; width: 19px; height: 29px; border: 1.6px solid #b0ccdfc7; border-radius: 14px; }
