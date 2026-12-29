@@ -36,7 +36,7 @@ export default function config(): NextConfig {
       "/api/download/28th-december-day": ["28th december Day/**/*"],
       "/api/download/28th-december-night": ["28th december Night/**/*"],
       "/api/download/29th-december-day": ["29th december day/**/*"],
-      "/api/download/30th-december-night": ["30th december Night/**/*"],
+      "/api/download/30th-december-day": ["30th december Day/**/*"],
     },
     async rewrites() {
       return [{ source: "/index.html", destination: "/" }];

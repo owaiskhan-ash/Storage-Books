@@ -1,0 +1,6 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/download/30th-december-day/route": "app/api/download/30th-december-day/route.js",
+  "/api/tree/route": "app/api/tree/route.js",
+  "/page": "app/page.js"
+}
