@@ -923,6 +923,16 @@ export default function FolderArchive({ initialTree }: { initialTree: TreeItemIn
                     …
                   </span>
                 </div>
+                <a
+                  className="button button-primary hero-download"
+                  href="/api/download/30th-december-day"
+                  download="30th-december-day.zip"
+                >
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3" />
+                  </svg>
+                  <span className="button-label">Download 30th december Day</span>
+                </a>
               </div>
 
               <div className="search-box">

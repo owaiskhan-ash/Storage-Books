@@ -2,3 +2,5 @@ Snow White (First Stories, Campbell) - declined twice by content filter, uploade
 Winnie the Pooh: Five Little Bees (Disney) - declined twice by content filter, uploaded original cover as-is (-winnie-the-pooh-five-little-bees-marketing.jpg) per user instruction
 Winnie-the-Pooh's Opposites (A. A. Milne / Ernest H. Shepard) - declined twice by content filter, uploaded original cover as-is (-winnie-the-poohs-opposites-marketing.jpg) per user instruction
 Disney Princess Cinderella: Read-Along Story - declined twice by content filter, uploaded original cover as-is (-disney-princess-cinderella-marketing.jpg) per user instruction
+Disney Princess Cinderella (Wonderful World of Reading) - declined twice by content filter (second attempt: IP names stripped, real cover as reference), uploaded original cover as-is (-disney-cinderella-wonderful-world-marketing.jpg) per user instruction
+Disney Puppy Dog Pals: Don't Rain on my Pug-Rade - declined by content filter; the allowed retry could not run because the 10-images-per-turn cap was hit, so the original cover was uploaded as-is (-puppy-dog-pals-pug-rade-marketing.jpg) per user instruction

@@ -148,6 +148,9 @@ html.has-motion .archive-header {
 .folder-heading-block {
   min-width: 0;
 }
+.hero-download {
+  margin-top: 16px;
+}
 .folder-heading {
   display: flex;
   align-items: center;
@@ -1112,6 +1115,7 @@ html.has-motion .collection-grid.is-loaded .collection-card {
     flex-direction: column;
     gap: 20px;
   }
+  .hero-download { width: 100%; }
   .search-box { width: 100%; }
   .preview-gallery {
     grid-template-columns: repeat(3, minmax(0, 1fr));
