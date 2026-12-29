@@ -923,16 +923,28 @@ export default function FolderArchive({ initialTree }: { initialTree: TreeItemIn
                     …
                   </span>
                 </div>
-                <a
-                  className="button button-primary hero-download"
-                  href="/api/download/30th-december-day"
-                  download="30th-december-day.zip"
-                >
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3" />
-                  </svg>
-                  <span className="button-label">Download 30th december Day</span>
-                </a>
+                <div className="hero-downloads">
+                  <a
+                    className="button button-primary hero-download"
+                    href="/api/download/30th-december-day"
+                    download="30th-december-day.zip"
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                      <path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3" />
+                    </svg>
+                    <span className="button-label">Download 30th december Day</span>
+                  </a>
+                  <a
+                    className="button button-secondary hero-download"
+                    href="/api/download/30th-december-night"
+                    download="30th-december-night.zip"
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                      <path d="M20.2 14.7A7.8 7.8 0 0 1 9.3 3.8a8.2 8.2 0 1 0 10.9 10.9Z" />
+                    </svg>
+                    <span className="button-label">Download 30th december Night</span>
+                  </a>
+                </div>
               </div>
 
               <div className="search-box">
