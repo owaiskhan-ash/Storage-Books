@@ -1,39 +1,45 @@
-import { existsSync } from "node:fs";
-import { execFileSync } from "node:child_process";
-import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD } from "next/constants";
+import { readdirSync } from "node:fs";
 import type { NextConfig } from "next";
 
-export default function config(phase: string): NextConfig {
-  // A code-only export can lose public/ and all the original JPEGs. Check before
-  // Next snapshots its static files, never from an API handler or at runtime.
-  if (phase === PHASE_PRODUCTION_BUILD || phase === PHASE_DEVELOPMENT_SERVER) {
-    execFileSync(process.execPath, ["scripts/verify-library.mjs", "--repair"], { stdio: "inherit" });
-    if (["book-storage.js", "book-storage.css", "book.svg", "credits.txt"].some(f => !existsSync(`web/${f}`))) {
-      execFileSync(process.execPath, ["scripts/package-website.mjs", "--web-only"], { stdio: "inherit" });
-    }
-  }
+const RESERVED = new Set([
+  "site",
+  "scripts",
+  "tests",
+  "test",
+  "frontend",
+  "node_modules",
+  "dist",
+  "build",
+  "out",
+  "src",
+  "public",
+  "web",
+  "film",
+  "original-repo",
+  "storage-books-github",
+]);
+
+function getBookFolderGlobs(): string[] {
+  return readdirSync(process.cwd(), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith(".") && !RESERVED.has(entry.name.toLowerCase()))
+    .map((entry) => `${entry.name}/**/*`);
+}
+
+export default function config(): NextConfig {
+  const folderGlobs = getBookFolderGlobs();
   return {
     poweredByHeader: false,
-    // The day and night download endpoints read their folders at request time;
-    // without this, serverless tracing would leave them out of the bundle.
     outputFileTracingIncludes: {
+      "/": folderGlobs,
+      "/api/tree": folderGlobs,
+      "/api/file/[...path]": folderGlobs,
       "/api/download/28th-december-day": ["28th december Day/**/*"],
       "/api/download/28th-december-night": ["28th december Night/**/*"],
       "/api/download/29th-december-day": ["29th december day/**/*"],
       "/api/download/30th-december-night": ["30th december Night/**/*"],
     },
-    env: {
-      NEXT_PUBLIC_BOOK_FILM: ["wide", "portrait"].every(file => existsSync(`public/splash/${file}.mp4`)) ? "on" : "off",
-    },
-    async rewrites() { return [{ source: "/index.html", destination: "/" }]; },
-    async headers() {
-      return [{
-        source: "/downloads/:file",
-        headers: [
-          { key: "Content-Disposition", value: "attachment" },
-          { key: "X-Content-Type-Options", value: "nosniff" },
-        ],
-      }];
+    async rewrites() {
+      return [{ source: "/index.html", destination: "/" }];
     },
   };
 }
