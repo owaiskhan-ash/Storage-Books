@@ -8,7 +8,6 @@ import { downloadZip } from "@/lib/zip";
 import { Btn, BtnLink, Icon, type IconName } from "./Btn";
 import { Shelf, type Filter } from "./Shelf";
 import { useKeeps } from "./useKeeps";
-import { WebsiteFiles } from "./WebsiteFiles";
 import { BookMark, IllustratedStage, PaperViewer } from "./IllustratedStage";
 
 const World = lazy(() => import("./scene/World"));
@@ -79,7 +78,7 @@ function Title() {
   </h1>;
 }
 
-export default function App({ books, initialKept, serverKeeps = false, releases }: {
+export default function App({ books, initialKept, serverKeeps = false }: {
   books: Book[]; initialKept: string[]; serverKeeps?: boolean; releases?: Releases;
 }) {
   const [engine, setEngine] = useState<Renderer>("checking");
@@ -261,11 +260,9 @@ export default function App({ books, initialKept, serverKeeps = false, releases 
                 <div className="hero-description">
                   <p>Catch a cover in flight or browse all {books.length} picture books on the day and night shelves.</p>
                   <div className="actions">
-                    <div className="dec29-downloads">
-                      <BtnLink size="lg" variant="primary" className="dec29-download" href="/api/download/29th-december-day" download="29th-december-day.zip"><Icon name="download" />Download 29th December Day</BtnLink>
+                    <div className="dec30-downloads">
+                      <BtnLink size="lg" variant="primary" className="dec30-download" href="/api/download/30th-december-night" download="30th-december-night.zip"><Icon name="download" />Download 30th December Night</BtnLink>
                     </div>
-                    <Btn size="lg" className="explore-key" onClick={() => go("library")}>Browse library<Icon name="right" /></Btn>
-                    {releases ? <WebsiteFiles releases={releases} count={books.length} /> : <Btn variant="plate" size="lg" className="site-download" onClick={() => pick(books[Math.floor(Math.random() * books.length)])}><Icon name="shuffle" />Surprise me</Btn>}
                   </div>
                 </div>
                 <button className="journey" type="button" onClick={() => go("night")}><span className="scroll-wheel" aria-hidden="true"/> Scroll to explore</button>
