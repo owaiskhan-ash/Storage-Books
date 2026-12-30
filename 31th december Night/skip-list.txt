@@ -13,3 +13,5 @@ Batch 3 (9 covers): 7 generated successfully; 2 declined by content filter.
 Batch 4 (9 covers): 8 generated successfully; 1 declined by content filter.
 
 - Disney Pixar Toy Story (IMG_20261230_104917) - declined twice by content filter (second attempt: franchise/IP names stripped, real cover as reference), skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-toy-story-marketing.jpg` (not a generated marketing render).
+
+Batch 5 (6 covers): all 6 generated successfully; no failures.
