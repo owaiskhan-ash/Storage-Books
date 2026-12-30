@@ -260,8 +260,8 @@ export default function App({ books, initialKept, serverKeeps = false }: {
                 <div className="hero-description">
                   <p>Catch a cover in flight or browse all {books.length} picture books on the day and night shelves.</p>
                   <div className="actions">
-                    <div className="dec30-downloads">
-                      <BtnLink size="lg" variant="primary" className="dec30-download" href="/api/download/30th-december-day" download="30th-december-day.zip"><Icon name="download" />Download 30th December Day</BtnLink>
+                    <div className="folder-downloads">
+                      <BtnLink size="lg" variant="primary" className="folder-download" href="/api/download/31th-december-night" download="31th-december-night.zip"><Icon name="download" />Download 31th December Night</BtnLink>
                     </div>
                   </div>
                 </div>
