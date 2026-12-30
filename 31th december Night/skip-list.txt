@@ -4,3 +4,8 @@ Batch 1 (9 covers): all 9 generated successfully; no failures.
 Batch 2 (9 covers): 8 generated successfully; 1 failed.
 
 - Disney Frozen: Magical Colouring (IMG_20261230_104342) - declined twice by content filter (second attempt: franchise/IP names stripped, real cover as reference), skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-frozen-magical-colouring-marketing.jpg` (not a generated marketing render).
+
+Batch 3 (9 covers): 7 generated successfully; 2 declined by content filter.
+
+- Cinderella II: Dreams Come True (IMG_20261230_104827) - declined twice by content filter (second attempt: franchise/IP names stripped, real cover as reference), skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-cinderella-ii-marketing.jpg` (not a generated marketing render).
+- Disney On the Farm Touch-and-Feel (IMG_20261230_104841) - declined by content filter on the first attempt; the allowed retry could not run because the 10-images-per-turn limit was reached. Skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-on-the-farm-touch-and-feel-marketing.jpg` (not a generated marketing render).
