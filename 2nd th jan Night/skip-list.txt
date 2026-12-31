@@ -72,3 +72,18 @@ Batch 1 renders (continuation): the 10 covers first uploaded as-is (limit reache
 - Mr. OctoPOP's School (IMG_20261231_121656) -> -mr-octopops-school-marketing.jpg
 - My First Letters Book (IMG_20261231_121712) -> -my-first-letters-book-marketing.jpg
 - Animals of Lakes & Rivers (IMG_20261231_121729) -> -animals-of-lakes-and-rivers-marketing.jpg
+
+Batch 5 (10 covers, IMG_20261231_122006-122314): 8 generated successfully; 2 declined by content filter.
+
+- Trolls: We're All Awesome! (IMG_20261231_122129) - declined by content filter on the first attempt (real cover used as reference, franchise/character names stripped from the prompt); the allowed retry could not run because the 10-images-per-turn limit was reached. Per user instruction, the original cover photo was uploaded as-is unchanged at `-trolls-were-all-awesome-marketing.jpg` (not a generated marketing render).
+- Mary Poppins (IMG_20261231_122253) - declined by content filter on the first attempt (real cover used as reference, franchise/character names stripped from the prompt); the allowed retry could not run because the 10-images-per-turn limit was reached. Per user instruction, the original cover photo was uploaded as-is unchanged at `-mary-poppins-marketing.jpg` (not a generated marketing render).
+
+Generated successfully this batch:
+- LEGO City: Building Site (IMG_20261231_122006) -> -lego-city-building-site-marketing.jpg
+- Do You Know Noses? (IMG_20261231_122025) -> -do-you-know-noses-marketing.jpg
+- Simon Says... Roar Like a Lion! (IMG_20261231_122035) -> -roar-like-a-lion-marketing.jpg
+- Fairy Tea Party (IMG_20261231_122112) -> -fairy-tea-party-marketing.jpg
+- Always in My Heart (IMG_20261231_122146) -> -always-in-my-heart-marketing.jpg
+- The Usborne Book of Art Skills (IMG_20261231_122158) -> -the-usborne-book-of-art-skills-marketing.jpg
+- The Birthday Duck (IMG_20261231_122238) -> -the-birthday-duck-marketing.jpg
+- Read It Yourself Level 2: The Three Little Pigs (IMG_20261231_122314) -> -the-three-little-pigs-marketing.jpg
