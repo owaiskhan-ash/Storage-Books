@@ -6,6 +6,8 @@ Batch 1 (10 covers): 9 generated successfully; 1 generated version did not match
 
 Batch 2 (10 covers): all 10 generated successfully; no failures.
 
+Batch 5 (3 covers): all 3 generated successfully, no fallbacks.
+
 Batch 4 (7 covers): 6 generated successfully; 1 declined by content filter.
 
 - Home on the Range (IMG_20261231_103346) - declined twice by content filter (second attempt: real cover as reference, franchise/character names and descriptions stripped from the prompt), skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-home-on-the-range-marketing.jpg` (not a generated marketing render).
