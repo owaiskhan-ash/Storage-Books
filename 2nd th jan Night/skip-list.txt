@@ -49,3 +49,13 @@ Generated successfully this batch:
 - Bumps in the Night (IMG_20261231_122623) -> -bumps-in-the-night-marketing.jpg
 - Swar Lekhan / Foundation Stage (IMG_20261231_122647) -> -swar-lekhan-foundation-stage-marketing.jpg
 - Bad Dog, Marley! (IMG_20261231_122704) -> -bad-dog-marley-marketing.jpg
+
+Batch 4 (5 photos, IMG_20261231_122726-122832): 4 generated successfully; no failures.
+
+- The First Snow appears in two photos (IMG_20261231_122743 and IMG_20261231_122752) - duplicate photo of the same book, generated only once (IMG_20261231_122743) per the never-generate-the-same-book-twice rule.
+
+Generated:
+- Icky Doo Dah (IMG_20261231_122726) -> -icky-doo-dah-marketing.jpg
+- The First Snow (IMG_20261231_122743; duplicate photo IMG_20261231_122752 not generated) -> -the-first-snow-marketing.jpg
+- Jeremy Worried About the Wind (IMG_20261231_122804) -> -jeremy-worried-about-the-wind-marketing.jpg
+- All Aboard the Bus! (IMG_20261231_122832) -> -all-aboard-the-bus-marketing.jpg
