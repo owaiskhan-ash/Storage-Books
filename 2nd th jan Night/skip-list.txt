@@ -34,3 +34,18 @@ Batch 2 (10 covers, IMG_20261231_121751-121954): all 10 generated successfully; 
 - Baby at the Farm (IMG_20261231_121919) -> -baby-at-the-farm-marketing.jpg
 - Little Days Out: At the Pool (IMG_20261231_121936) -> -little-days-out-at-the-pool-marketing.jpg
 - ABC Zoo (IMG_20261231_121954) -> -abc-zoo-marketing.jpg
+
+Batch 3 (10 covers, IMG_20261231_122325-122704): 9 generated successfully; 1 declined by content filter.
+
+- Hey Duggee: The Mystery Badge + Hey Duggee: The Future Badge + Robin Hood: Christmas for Everyone (IMG_20261231_122441, three books in one photo) - declined by content filter on the first attempt (real covers used as reference, franchise/character names stripped from the prompt); the allowed retry could not run because the 10-images-per-turn limit was reached. Per user instruction, the original photo was uploaded as-is unchanged at `-hey-duggee-badges-robin-hood-christmas-marketing.jpg` (not a generated marketing render), with all three books kept together in the same image exactly as-is.
+
+Generated successfully this batch:
+- Five-minute Stories (IMG_20261231_122325) -> -five-minute-stories-marketing.jpg
+- Peppa's Christmas (IMG_20261231_122338) -> -peppas-christmas-marketing.jpg
+- 'Twas the Night Before Christmas (IMG_20261231_122401) -> -twas-the-night-before-christmas-marketing.jpg
+- 101 First Words (IMG_20261231_122528) -> -101-first-words-marketing.jpg
+- The Bravest Ever Bear (IMG_20261231_122558) -> -the-bravest-ever-bear-marketing.jpg
+- This Is My Book (IMG_20261231_122613) -> -this-is-my-book-marketing.jpg
+- Bumps in the Night (IMG_20261231_122623) -> -bumps-in-the-night-marketing.jpg
+- Swar Lekhan / Foundation Stage (IMG_20261231_122647) -> -swar-lekhan-foundation-stage-marketing.jpg
+- Bad Dog, Marley! (IMG_20261231_122704) -> -bad-dog-marley-marketing.jpg
