@@ -6,6 +6,8 @@ Batch 1 (10 covers): 9 generated successfully; 1 generated version did not match
 
 Batch 2 (10 covers): all 10 generated successfully; no failures.
 
+Batch 6 (8 covers): all 8 generated successfully, no fallbacks.
+
 Batch 5 (3 covers): all 3 generated successfully, no fallbacks.
 
 Batch 4 (7 covers): 6 generated successfully; 1 declined by content filter.
