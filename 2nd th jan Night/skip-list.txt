@@ -59,3 +59,16 @@ Generated:
 - The First Snow (IMG_20261231_122743; duplicate photo IMG_20261231_122752 not generated) -> -the-first-snow-marketing.jpg
 - Jeremy Worried About the Wind (IMG_20261231_122804) -> -jeremy-worried-about-the-wind-marketing.jpg
 - All Aboard the Bus! (IMG_20261231_122832) -> -all-aboard-the-bus-marketing.jpg
+
+Batch 1 renders (continuation): the 10 covers first uploaded as-is (limit reached that turn) have now been generated successfully, replacing the as-is copies with generated upright studio marketing renders (928x1152, 4:5). No failures.
+
+- I Love You, Little One (IMG_20261231_121520) -> -i-love-you-little-one-marketing.jpg
+- Twinkle, Twinkle, You're My Star (IMG_20261231_121529) -> -twinkle-twinkle-youre-my-star-marketing.jpg
+- Forest Adventure (IMG_20261231_121539) -> -forest-adventure-marketing.jpg
+- Farm Animals / Mirror Mirror (IMG_20261231_121548) -> -farm-animals-mirror-mirror-marketing.jpg
+- Funny Face (IMG_20261231_121557) -> -funny-face-marketing.jpg
+- My First Touch and Find: Farm (IMG_20261231_121607) -> -my-first-touch-and-find-farm-marketing.jpg
+- The Magical Toy Box (IMG_20261231_121625) -> -the-magical-toy-box-marketing.jpg
+- Mr. OctoPOP's School (IMG_20261231_121656) -> -mr-octopops-school-marketing.jpg
+- My First Letters Book (IMG_20261231_121712) -> -my-first-letters-book-marketing.jpg
+- Animals of Lakes & Rivers (IMG_20261231_121729) -> -animals-of-lakes-and-rivers-marketing.jpg
