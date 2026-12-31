@@ -21,3 +21,16 @@ Batch (10 covers): 0 generated; 10 uploaded as-is.
 Note: these are the original cover photos as-is, NOT generated marketing
 renders. The generated upright studio versions still need to be produced in
 the next batch (reference-based, one call per cover).
+
+Batch 2 (10 covers, IMG_20261231_121751-121954): all 10 generated successfully; no failures, no as-is fallbacks.
+
+- Everybody Needs a Buddy (IMG_20261231_121751) -> -everybody-needs-a-buddy-marketing.jpg
+- Friendly Snowman (IMG_20261231_121758) -> -friendly-snowman-marketing.jpg
+- Magical Sleigh? Snow Way! (IMG_20261231_121810) -> -magical-sleigh-snow-way-marketing.jpg
+- Princess Cleanhair and The Head Louse Family (IMG_20261231_121823) -> -princess-cleanhair-and-the-head-louse-family-marketing.jpg
+- Underpants Wonderpants (IMG_20261231_121836) -> -underpants-wonderpants-marketing.jpg
+- What Does Baby See? (IMG_20261231_121850) -> -what-does-baby-see-marketing.jpg
+- The Bedtime Bear (IMG_20261231_121903) -> -the-bedtime-bear-marketing.jpg
+- Baby at the Farm (IMG_20261231_121919) -> -baby-at-the-farm-marketing.jpg
+- Little Days Out: At the Pool (IMG_20261231_121936) -> -little-days-out-at-the-pool-marketing.jpg
+- ABC Zoo (IMG_20261231_121954) -> -abc-zoo-marketing.jpg
