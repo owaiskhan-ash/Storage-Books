@@ -51,7 +51,7 @@ const MONTH_PATTERN =
   "(?:january|jan|february|feb|march|mar|april|apr|may|june|jun|july|jul|august|aug|september|sept|sep|october|oct|november|nov|december|dec)";
 const NIGHT_NAME = /\bnight\b/i;
 const DAY_NAME = /\bday\b/i;
-const dayFirst = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?[\\s._-]+(${MONTH_PATTERN})\\b`, "i");
+const dayFirst = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th|s[\\s._-]*th)?[\\s._-]+(${MONTH_PATTERN})\\b`, "i");
 const monthFirst = new RegExp(`\\b(${MONTH_PATTERN})[\\s._-]+(\\d{1,2})(?:st|nd|rd|th)?\\b`, "i");
 const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
 const IMAGE_EXTENSION = /\.(?:avif|bmp|gif|heic|heif|jpe?g|png|svg|tiff?|webp)$/i;

@@ -1,0 +1,5 @@
+1s th jan Night - batch results
+
+Batch 1 (10 covers): 9 generated successfully; 1 generated version did not match the real cover.
+
+- The Gruffalo — Push, Pull and Slide Book (IMG_20261231_102406) - the generated render redesigned the cover (different badge, slider position and extra animals), so it was not kept. Per user instruction, the original cover photo was uploaded as-is at `-the-gruffalo-push-pull-marketing.jpg` (not a generated marketing render), so the book cover is exactly matching / unchanged.
