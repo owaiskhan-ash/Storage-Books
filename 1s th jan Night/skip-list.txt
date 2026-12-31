@@ -5,3 +5,9 @@ Batch 1 (10 covers): 9 generated successfully; 1 generated version did not match
 - The Gruffalo — Push, Pull and Slide Book (IMG_20261231_102406) - the generated render redesigned the cover (different badge, slider position and extra animals), so it was not kept. Per user instruction, the original cover photo was uploaded as-is at `-the-gruffalo-push-pull-marketing.jpg` (not a generated marketing render), so the book cover is exactly matching / unchanged.
 
 Batch 2 (10 covers): all 10 generated successfully; no failures.
+
+Batch 3 (10 covers): 7 generated successfully; 3 declined by content filter.
+
+- Toy Story 4 (IMG_20261231_103135) - declined by content filter on the first attempt (real cover used as reference, franchise/character names stripped from the prompt); the allowed retry could not run because the 10-images-per-turn limit was reached. Skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-toy-story-4-marketing.jpg` (not a generated marketing render).
+- Marvel Avengers: Battle in the Big Apple (IMG_20261231_103145) - declined by content filter on the first attempt (real cover used as reference, franchise/character names stripped from the prompt); the allowed retry could not run because the 10-images-per-turn limit was reached. Skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-avengers-battle-in-the-big-apple-marketing.jpg` (not a generated marketing render).
+- Marvel Avengers: Shuri (IMG_20261231_103157) - declined by content filter on the first attempt (real cover used as reference, franchise/character names stripped from the prompt); the allowed retry could not run because the 10-images-per-turn limit was reached. Skipped permanently per the failure rules. Per user instruction, the original cover photo was uploaded as-is at `-avengers-shuri-marketing.jpg` (not a generated marketing render).
