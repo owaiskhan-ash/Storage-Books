@@ -1,0 +1,23 @@
+2nd th jan Night - batch results
+
+Batch (10 covers): 0 generated; 10 uploaded as-is.
+
+- The per-turn image generation limit (10) was already exhausted by an earlier
+  attempt, so the studio marketing renders could not run this turn. Per user
+  instruction ("upload it as it is on the folder and dont change book cover"),
+  each original cover photo was uploaded unchanged (byte-identical) under its
+  marketing filename:
+  - I Love You, Little One (IMG_20261231_121520) -> -i-love-you-little-one-marketing.jpg
+  - Twinkle, Twinkle, You're My Star (IMG_20261231_121529) -> -twinkle-twinkle-youre-my-star-marketing.jpg
+  - Forest Adventure (IMG_20261231_121539) -> -forest-adventure-marketing.jpg
+  - Farm Animals / Mirror Mirror (IMG_20261231_121548) -> -farm-animals-mirror-mirror-marketing.jpg
+  - Funny Face (IMG_20261231_121557) -> -funny-face-marketing.jpg
+  - My First Touch and Find: Farm (IMG_20261231_121607) -> -my-first-touch-and-find-farm-marketing.jpg
+  - The Magical Toy Box (IMG_20261231_121625) -> -the-magical-toy-box-marketing.jpg
+  - Mr. OctoPOP's School (IMG_20261231_121656) -> -mr-octopops-school-marketing.jpg
+  - My First Letters Book (IMG_20261231_121712) -> -my-first-letters-book-marketing.jpg
+  - Animals of Lakes & Rivers (IMG_20261231_121729) -> -animals-of-lakes-and-rivers-marketing.jpg
+
+Note: these are the original cover photos as-is, NOT generated marketing
+renders. The generated upright studio versions still need to be produced in
+the next batch (reference-based, one call per cover).
