@@ -1,4 +1,0 @@
-28th December Night - failed / skipped
-
-- Winnie-the-Pooh's Opposites (IMG20261225110226) - marketing-image generation declined by the content filter on the first attempt and again on the single retry with IP names stripped. Skipped permanently per the failure rules. No file written.
-- Walt Disney's 101 Dalmatians (IMG20261225110432) - marketing-image generation declined by the content filter on the first attempt and again on the single retry with IP names stripped. Skipped permanently per the failure rules. No file written.

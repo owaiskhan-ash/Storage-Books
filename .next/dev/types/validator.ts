@@ -69,40 +69,20 @@ type RouteHandlerConfig<Route extends AppRouteHandlerRoutes = AppRouteHandlerRou
   type __Unused = __Check
 }
 
-// Validate ../../../src/app/api/download/28th-december-day/route.ts
+// Validate ../../../src/app/api/download/1s-th-jan-night/route.ts
 {
-  type __IsExpected<Specific extends RouteHandlerConfig<"/api/download/28th-december-day">> = Specific
-  const handler = {} as typeof import("../../../src/app/api/download/28th-december-day/route.js")
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/download/1s-th-jan-night">> = Specific
+  const handler = {} as typeof import("../../../src/app/api/download/1s-th-jan-night/route.js")
   type __Check = __IsExpected<typeof handler>
   
   // @ts-ignore
   type __Unused = __Check
 }
 
-// Validate ../../../src/app/api/download/28th-december-night/route.ts
+// Validate ../../../src/app/api/download/31th-december-night/route.ts
 {
-  type __IsExpected<Specific extends RouteHandlerConfig<"/api/download/28th-december-night">> = Specific
-  const handler = {} as typeof import("../../../src/app/api/download/28th-december-night/route.js")
-  type __Check = __IsExpected<typeof handler>
-  
-  // @ts-ignore
-  type __Unused = __Check
-}
-
-// Validate ../../../src/app/api/download/29th-december-day/route.ts
-{
-  type __IsExpected<Specific extends RouteHandlerConfig<"/api/download/29th-december-day">> = Specific
-  const handler = {} as typeof import("../../../src/app/api/download/29th-december-day/route.js")
-  type __Check = __IsExpected<typeof handler>
-  
-  // @ts-ignore
-  type __Unused = __Check
-}
-
-// Validate ../../../src/app/api/download/30th-december-day/route.ts
-{
-  type __IsExpected<Specific extends RouteHandlerConfig<"/api/download/30th-december-day">> = Specific
-  const handler = {} as typeof import("../../../src/app/api/download/30th-december-day/route.js")
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/download/31th-december-night">> = Specific
+  const handler = {} as typeof import("../../../src/app/api/download/31th-december-night/route.js")
   type __Check = __IsExpected<typeof handler>
   
   // @ts-ignore
